@@ -1,0 +1,307 @@
+{
+  "created_at_utc": "2026-10-16T09:49:44.478467+00:00",
+  "archive": "/Users/octobercity/Desktop/Bern/study/2026 Fall/Urban Computing/explainable-reliable-transit-routing/data/raw/gtfs/GTFS_FP2026_20260916.zip",
+  "timetable": "/Users/octobercity/Desktop/Bern/study/2026 Fall/Urban Computing/explainable-reliable-transit-routing/data/processed/gtfs/scheduled_timetable_20260917.csv",
+  "service_date": "20260917",
+  "seed": 42,
+  "requested_sample_size": 15,
+  "service_selection": {
+    "weekday": "thursday",
+    "calendar_rows": 83204,
+    "calendar_dates_rows": 10997812,
+    "base_active_services": 45534,
+    "addition_records": 95,
+    "removal_records": 36166,
+    "new_services_added": 95,
+    "base_services_removed": 36166,
+    "active_services": 9463
+  },
+  "automatic_verdict": "WARN",
+  "manual_review_status": "PENDING",
+  "row_count": 3569,
+  "sampled_trip_ids": [
+    ".ojp-91-1-E.1.TA.602.j26",
+    ".ojp-91-14-C.1.TA.294.j26",
+    ".ojp-91-15-B.1.TA.153.j26",
+    ".ojp-91-15-C.1.TA.1116.j26",
+    ".ojp-91-16-A.1.TA.533.j26",
+    ".ojp-91-2-B.1.TA.798.j26",
+    ".ojp-91-23-B.1.TA.12.j26",
+    ".ojp-91-2A-Y.1.TA.345.j26",
+    ".ojp-91-6-D.1.TA.1222.j26",
+    ".ojp-91-65.1.TA.107.j26",
+    ".ojp-91-7-A.1.TA.515.j26",
+    ".ojp-91-7-C.1.TA.2547.j26",
+    ".ojp-91-8-B.1.TA.684.j26",
+    ".ojp-91-8-B.1.TA.710.j26",
+    ".ojp-91-8-B.1.TA.718.j26"
+  ],
+  "checks": [
+    {
+      "check": "nonempty_timetable",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 1,
+      "explanation": "The extracted timetable must contain records."
+    },
+    {
+      "check": "service_date_labels",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 3569,
+      "explanation": "Every service_date must equal the requested GTFS operating date."
+    },
+    {
+      "check": "missing.trip_id",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 3569,
+      "explanation": "Blank values are reported without modifying or imputing source data."
+    },
+    {
+      "check": "missing.stop_id",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 3569,
+      "explanation": "Blank values are reported without modifying or imputing source data."
+    },
+    {
+      "check": "missing.service_id",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 3569,
+      "explanation": "Blank values are reported without modifying or imputing source data."
+    },
+    {
+      "check": "missing.route_id",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 3569,
+      "explanation": "Blank values are reported without modifying or imputing source data."
+    },
+    {
+      "check": "missing.station_stop_id",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 3569,
+      "explanation": "Blank values are reported without modifying or imputing source data."
+    },
+    {
+      "check": "missing.route_short_name",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 3569,
+      "explanation": "Blank values are reported without modifying or imputing source data."
+    },
+    {
+      "check": "missing.platform_code",
+      "status": "WARN",
+      "affected": 1,
+      "checked": 3569,
+      "explanation": "Blank values are reported without modifying or imputing source data."
+    },
+    {
+      "check": "missing.stop_name",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 3569,
+      "explanation": "Blank values are reported without modifying or imputing source data."
+    },
+    {
+      "check": "missing.arrival_time",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 3569,
+      "explanation": "Blank values are reported without modifying or imputing source data."
+    },
+    {
+      "check": "missing.departure_time",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 3569,
+      "explanation": "Blank values are reported without modifying or imputing source data."
+    },
+    {
+      "check": "format.arrival_time",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 3569,
+      "explanation": "Valid GTFS time required when present; hours >=24 are supported."
+    },
+    {
+      "check": "derived.arrival_seconds",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 3569,
+      "explanation": "When supplied, seconds must agree with original time strings; missing times require blank seconds."
+    },
+    {
+      "check": "format.departure_time",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 3569,
+      "explanation": "Valid GTFS time required when present; hours >=24 are supported."
+    },
+    {
+      "check": "derived.departure_seconds",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 3569,
+      "explanation": "When supplied, seconds must agree with original time strings; missing times require blank seconds."
+    },
+    {
+      "check": "station_coverage.Zürich HB",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 1926,
+      "explanation": "At least one valid arrival/departure pair required; valid pairs found: 1926."
+    },
+    {
+      "check": "station_coverage.Bern",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 1643,
+      "explanation": "At least one valid arrival/departure pair required; valid pairs found: 1643."
+    },
+    {
+      "check": "expected_station_names",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 3569,
+      "explanation": "Only the two target stations are expected."
+    },
+    {
+      "check": "frequency_templates",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 3569,
+      "explanation": "Frequency template times need expansion before interpretation as individual departures."
+    },
+    {
+      "check": "extracted.valid_sequence",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 3569,
+      "explanation": "Sequences must be nonnegative integers."
+    },
+    {
+      "check": "extracted.unique_trip_sequence",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 3569,
+      "explanation": "Duplicate numeric (trip_id, stop_sequence) keys; repeated visits with different sequences are allowed."
+    },
+    {
+      "check": "extracted.source_row_order",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 3425,
+      "explanation": "Trips with out-of-order CSV records. Sort numerically by stop_sequence before routing."
+    },
+    {
+      "check": "extracted.chronology",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 3569,
+      "explanation": "Decreasing known arrival/departure times after sorting by sequence. Sequence gaps are allowed."
+    },
+    {
+      "check": "feed_date_coverage",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 1,
+      "explanation": "Feed coverage should be available and contain the target date."
+    },
+    {
+      "check": "original_trip_membership",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 3425,
+      "explanation": "Every extracted trip_id must exist unchanged in original trips.txt."
+    },
+    {
+      "check": "original_service_active",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 3425,
+      "explanation": "Original service_id must be active after applying weekly calendars and target-date exceptions."
+    },
+    {
+      "check": "source.trip_metadata",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 3569,
+      "explanation": "Service, route, and original-trip metadata must agree with the original trip_id."
+    },
+    {
+      "check": "source.route_metadata",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 3569,
+      "explanation": "Route names and types must agree with original routes.txt."
+    },
+    {
+      "check": "source.rail_route_type",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 3569,
+      "explanation": "Original route types must be 2 or 100-117."
+    },
+    {
+      "check": "source.stop_metadata",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 3569,
+      "explanation": "Original stop IDs and station/platform metadata must agree with stops.txt."
+    },
+    {
+      "check": "source.station_ancestry",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 3569,
+      "explanation": "Follow original parent_station links to the expected named station."
+    },
+    {
+      "check": "sample_size",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 15,
+      "explanation": "Sample 10-20 distinct trips when available; never duplicate trips to fill the sample."
+    },
+    {
+      "check": "sample.original_stop_times",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 15,
+      "explanation": "Compare sampled extracted IDs, sequences, and arrival/departure strings with the original ZIP."
+    },
+    {
+      "check": "sample_full_trip.valid_sequence",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 185,
+      "explanation": "Sequences must be nonnegative integers."
+    },
+    {
+      "check": "sample_full_trip.unique_trip_sequence",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 185,
+      "explanation": "Duplicate numeric (trip_id, stop_sequence) keys; repeated visits with different sequences are allowed."
+    },
+    {
+      "check": "sample_full_trip.source_row_order",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 15,
+      "explanation": "Trips with out-of-order CSV records. Sort numerically by stop_sequence before routing."
+    },
+    {
+      "check": "sample_full_trip.chronology",
+      "status": "PASS",
+      "affected": 0,
+      "checked": 185,
+      "explanation": "Decreasing known arrival/departure times after sorting by sequence. Sequence gaps are allowed."
+    }
+  ]
+}

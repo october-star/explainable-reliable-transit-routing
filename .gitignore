@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+._*
+
+# Python
+*.pyc
+__pycache__/
+
+data/raw/
+data/processed/
+
+outputs/**/*.csv
+outputs/**/*.parquet
+

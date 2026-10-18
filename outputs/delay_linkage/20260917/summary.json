@@ -1,0 +1,188 @@
+{
+  "service_date": "20260917",
+  "feed_directory": "/Users/octobercity/Desktop/Bern/study/2026 Fall/Urban Computing/explainable-reliable-transit-routing/data/raw/gtfs/gtfs_fp2026_20260916",
+  "ist_file": "/Users/octobercity/Desktop/Bern/study/2026 Fall/Urban Computing/explainable-reliable-transit-routing/data/raw/gtfs/istdaten/2026-09-17_istdaten.csv",
+  "stop_times_scanned": 36233985,
+  "raw_ist": {
+    "all_rows": 2602166
+  },
+  "existing_timetable_reextraction_equal": true,
+  "active_services": 9463,
+  "target_stations": {
+    "rows": 3569,
+    "trips": 3425,
+    "match_status": {
+      "exact": 3551,
+      "schedule_mismatch": 18
+    },
+    "identity_unique": 3569,
+    "cancelled": 41,
+    "arrival_REAL_usable": 2619,
+    "departure_REAL_usable": 2600,
+    "arrival_status": {
+      "REAL": 2632,
+      "": 880,
+      "UNBEKANNT": 41,
+      "PROGNOSE": 16
+    },
+    "departure_status": {
+      "REAL": 2605,
+      "": 903,
+      "UNBEKANNT": 42,
+      "PROGNOSE": 19
+    },
+    "planned_arrival_present": 2677,
+    "planned_arrival_equal": 2666,
+    "planned_departure_present": 2657,
+    "planned_departure_equal": 2650
+  },
+  "all_three_stations": {
+    "rows": 4381,
+    "trips": 3968,
+    "match_status": {
+      "exact": 4363,
+      "schedule_mismatch": 18
+    },
+    "identity_unique": 4381,
+    "cancelled": 46,
+    "arrival_REAL_usable": 3221,
+    "departure_REAL_usable": 3199,
+    "arrival_status": {
+      "REAL": 3234,
+      "": 1085,
+      "UNBEKANNT": 46,
+      "PROGNOSE": 16
+    },
+    "departure_status": {
+      "REAL": 3204,
+      "": 1110,
+      "UNBEKANNT": 47,
+      "PROGNOSE": 20
+    },
+    "planned_arrival_present": 3284,
+    "planned_arrival_equal": 3273,
+    "planned_departure_present": 3261,
+    "planned_departure_equal": 3254
+  },
+  "by_station": {
+    "Bern": {
+      "rows": 1643,
+      "trips": 1643,
+      "match_status": {
+        "exact": 1636,
+        "schedule_mismatch": 7
+      },
+      "identity_unique": 1643,
+      "cancelled": 10,
+      "arrival_REAL_usable": 1057,
+      "departure_REAL_usable": 1049,
+      "arrival_status": {
+        "REAL": 1062,
+        "": 562,
+        "UNBEKANNT": 10,
+        "PROGNOSE": 9
+      },
+      "departure_status": {
+        "": 567,
+        "REAL": 1051,
+        "PROGNOSE": 14,
+        "UNBEKANNT": 11
+      },
+      "planned_arrival_present": 1081,
+      "planned_arrival_equal": 1079,
+      "planned_departure_present": 1076,
+      "planned_departure_equal": 1071
+    },
+    "Zürich HB": {
+      "rows": 1926,
+      "trips": 1926,
+      "match_status": {
+        "exact": 1915,
+        "schedule_mismatch": 11
+      },
+      "identity_unique": 1926,
+      "cancelled": 31,
+      "arrival_REAL_usable": 1562,
+      "departure_REAL_usable": 1551,
+      "arrival_status": {
+        "REAL": 1570,
+        "": 318,
+        "UNBEKANNT": 31,
+        "PROGNOSE": 7
+      },
+      "departure_status": {
+        "REAL": 1554,
+        "": 336,
+        "UNBEKANNT": 31,
+        "PROGNOSE": 5
+      },
+      "planned_arrival_present": 1596,
+      "planned_arrival_equal": 1587,
+      "planned_departure_present": 1581,
+      "planned_departure_equal": 1579
+    },
+    "Olten": {
+      "rows": 812,
+      "trips": 812,
+      "match_status": {
+        "exact": 812
+      },
+      "identity_unique": 812,
+      "cancelled": 5,
+      "arrival_REAL_usable": 602,
+      "departure_REAL_usable": 599,
+      "arrival_status": {
+        "": 205,
+        "REAL": 602,
+        "UNBEKANNT": 5
+      },
+      "departure_status": {
+        "REAL": 599,
+        "": 207,
+        "UNBEKANNT": 5,
+        "PROGNOSE": 1
+      },
+      "planned_arrival_present": 607,
+      "planned_arrival_equal": 607,
+      "planned_departure_present": 604,
+      "planned_departure_equal": 604
+    }
+  },
+  "raw_ist_target_rows": 3636,
+  "unmatched_ist_by_station": {
+    "Olten": 7,
+    "Zürich HB": 39,
+    "Bern": 28
+  },
+  "unmatched_ist_reasons": {
+    "no_unique_scheduled_station_visit": 15,
+    "journey_id_not_in_active_rail_trips": 59
+  },
+  "transfer_rows_target_stations_all_dates": {
+    "2": 8075,
+    "4": 2971
+  },
+  "transfer_rows_three_stations_all_dates": {
+    "2": 8456,
+    "4": 3097
+  },
+  "candidate_counts": {
+    "direct": 64,
+    "one_transfer": 207
+  },
+  "route_replay_counts": {
+    "feasible": 256,
+    "disrupted": 8,
+    "insufficient_transfer_time": 7
+  },
+  "transfer_replay_counts": {
+    "feasible": 195,
+    "insufficient_time": 7,
+    "cancelled": 5
+  },
+  "candidate_exclusions": {
+    "no_explicit_rule": 66,
+    "below_minimum": 32
+  },
+  "scope": "Bern to Zürich HB, direct or via Olten, 06:00<=departure<22:00, <=180min journey, <=60min transfer; explicit active type-2 transfer rules only; schedule-first enumeration; REAL-only historical replay using planned platforms."
+}
