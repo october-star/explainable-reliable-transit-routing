@@ -1,0 +1,30 @@
+{
+  "experiment_id": "od_screening_v1_20260917",
+  "service_date": "20260917",
+  "feed_directory": "data/raw/gtfs/gtfs_fp2026_20260916",
+  "ist_file": "data/raw/gtfs/istdaten/2026-09-17_istdaten.csv",
+  "output_directory": "outputs/od_screening/20260917",
+  "origins": [
+    {"name": "Biel/Bienne", "station_id": null},
+    {"name": "Neuchâtel", "station_id": null}
+  ],
+  "destination": {"name": "Luzern", "station_id": null},
+  "departure_start": "06:00:00",
+  "departure_end_exclusive": "22:00:00",
+  "windows_minutes": [30, 60, 90],
+  "primary_window_minutes": 60,
+  "request_step_seconds": 60,
+  "request_lead_minutes": 10,
+  "max_journey_minutes": 180,
+  "max_transfer_minutes": 60,
+  "chunksize": 250000,
+  "selection": {
+    "minimum_nonempty_request_rate": 0.8,
+    "minimum_nd_real_event_coverage": 0.8,
+    "minimum_nd_transfer_label_coverage": 0.8,
+    "minimum_tradeoff_requests": 1
+  },
+  "feed_available_at": null,
+  "ist_available_at": null,
+  "evaluation_mode": "retrospective_schedule_based"
+}

@@ -1,0 +1,48 @@
+{
+  "analysis_version": "decision-opportunity-v1",
+  "specification_version": "risk-v1.1",
+  "model_fitted": false,
+  "source_candidate_sha256": "b6261c8fc7122ef707281897d974db6dfd47d313ee29c0252e9fccc7486251a9",
+  "files": [
+    {
+      "path": "src/evaluation/decision_opportunity.py",
+      "bytes": 14882,
+      "sha256": "31eb3c319d76e684adcbe394c73e2b9ae2764ec65ec7d93bf2c844428864c4f0"
+    },
+    {
+      "path": "tests/test_decision_opportunity.py",
+      "bytes": 3588,
+      "sha256": "1f8001c12091f30c2823c75e21307602c2097f8dcb93f42b268edf35776353ae"
+    },
+    {
+      "path": "docs/risk_model_specification_v1_1_zh.md",
+      "bytes": 23213,
+      "sha256": "c8eaa2da5e52602b610c2f43581bfe7727cf1459214639893f987a1482d94317"
+    },
+    {
+      "path": "outputs/decision_opportunity/20260917/boundary_requests.csv",
+      "bytes": 319581,
+      "sha256": "d3b5430fe5236f430c156cb0efa275106d77af1fa3906e1b968758a3122fc6b0"
+    },
+    {
+      "path": "outputs/decision_opportunity/20260917/report_zh.md",
+      "bytes": 3699,
+      "sha256": "3b409091a1c7154361ff9c4e9b5b04c90d1c532fb8a0e1c644b073abc2d20e7d"
+    },
+    {
+      "path": "outputs/decision_opportunity/20260917/request_grid.csv",
+      "bytes": 800927,
+      "sha256": "592ef9f030e01a135984011e8b3fdf7f133aada1ead1ce912cf57c749dc89ef0"
+    },
+    {
+      "path": "outputs/decision_opportunity/20260917/summary.json",
+      "bytes": 4003,
+      "sha256": "53c038a070185b0777369346d630b7c28069ed0e7fdb23e36c2dc56b34ca6c02"
+    },
+    {
+      "path": "outputs/decision_opportunity/20260917/test_results.json",
+      "bytes": 391,
+      "sha256": "0202a90dc2b9ba9e06a5c26c568846b3a13120cc106a5696b71e31de49f5635a"
+    }
+  ]
+}

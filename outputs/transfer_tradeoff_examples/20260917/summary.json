@@ -1,0 +1,25 @@
+{
+  "service_date": "20260917",
+  "origin": "Biel/Bienne",
+  "destination": "Luzern",
+  "candidate_rows_used": 304,
+  "candidate_exclusions": {},
+  "request_count": 901,
+  "nonempty_requests": 901,
+  "requests_with_planned_time_slack_tradeoff": 901,
+  "tradeoff_pairs_in_full_request_grid_after_thresholds": 8382,
+  "unique_route_pairs_after_thresholds": 503,
+  "representative_pair_count": 3,
+  "selection_used_historical_outcomes": false,
+  "risk_probability_estimated": false,
+  "evaluation_mode": "retrospective_schedule_based",
+  "tradeoff_definition": "Both Pareto-nondominated; A arrives earlier, A has less planned transfer slack",
+  "history_labels_are": "strict historical replay annotations; never predicted risks",
+  "parameters": {
+    "window_minutes": 60,
+    "step_seconds": 60,
+    "min_time_gap_minutes": 0,
+    "max_time_gap_minutes": 120,
+    "min_slack_gap_seconds": 0
+  }
+}

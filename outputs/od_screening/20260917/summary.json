@@ -1,0 +1,244 @@
+{
+  "experiment_id": "od_screening_v1_20260917",
+  "operating_date": "20260917",
+  "config": {
+    "experiment_id": "od_screening_v1_20260917",
+    "service_date": "20260917",
+    "feed_directory": "data/raw/gtfs/gtfs_fp2026_20260916",
+    "ist_file": "data/raw/gtfs/istdaten/2026-09-17_istdaten.csv",
+    "output_directory": "outputs/od_screening/20260917",
+    "origins": [
+      {
+        "name": "Biel/Bienne",
+        "station_id": null
+      },
+      {
+        "name": "Neuchâtel",
+        "station_id": null
+      }
+    ],
+    "destination": {
+      "name": "Luzern",
+      "station_id": null
+    },
+    "departure_start": "06:00:00",
+    "departure_end_exclusive": "22:00:00",
+    "windows_minutes": [
+      30,
+      60,
+      90
+    ],
+    "primary_window_minutes": 60,
+    "request_step_seconds": 60,
+    "request_lead_minutes": 10,
+    "max_journey_minutes": 180,
+    "max_transfer_minutes": 60,
+    "chunksize": 250000,
+    "selection": {
+      "minimum_nonempty_request_rate": 0.8,
+      "minimum_nd_real_event_coverage": 0.8,
+      "minimum_nd_transfer_label_coverage": 0.8,
+      "minimum_tradeoff_requests": 1
+    },
+    "feed_available_at": null,
+    "ist_available_at": null,
+    "evaluation_mode": "retrospective_schedule_based"
+  },
+  "feed_info": {
+    "feed_publisher_name": "SBB",
+    "feed_publisher_url": "https://sbb.ch",
+    "feed_lang": "DE",
+    "feed_start_date": "20251214",
+    "feed_end_date": "20261212",
+    "feed_version": "20260916"
+  },
+  "resolved_station_ids": {
+    "Biel/Bienne": "Parentch:1:sloid:4300",
+    "Neuchâtel": "Parentch:1:sloid:4221",
+    "Luzern": "Parentch:1:sloid:5000"
+  },
+  "schedule_scan": {
+    "all_stop_times_scanned": 36233985,
+    "active_nonfrequency_rail_stop_times": 207139,
+    "active_service_ids": 9463,
+    "active_nonfrequency_rail_trips": 19859,
+    "endpoint_trip_ids": 1816,
+    "valid_endpoint_trips": 1816,
+    "excluded_endpoint_trips": 0
+  },
+  "transfer_rules": {
+    "scanned": 1046400,
+    "retained_active_relevant": 2647
+  },
+  "candidate_exclusions": {
+    "below_min_transfer": 32,
+    "loop_rejected": 43
+  },
+  "history_scan": {
+    "raw_rows_scanned": 2602166,
+    "relevant_ist_rows": 650
+  },
+  "ods": {
+    "Biel/Bienne": {
+      "origin_id": "Parentch:1:sloid:4300",
+      "scheduled_candidates": 304,
+      "candidate_kind_counts": {
+        "one_transfer": 304
+      },
+      "transfer_station_counts": {
+        "Bern": 71,
+        "Olten": 141,
+        "Zürich HB": 51,
+        "Basel SBB": 41
+      },
+      "primary_requests": 901,
+      "nonempty_request_rate": 1.0,
+      "mean_nd_transfer_profiles": 4.825749167591565,
+      "mean_nd_transfer_routes": 4.825749167591565,
+      "tradeoff_requests": 901,
+      "tradeoff_request_rate": 1.0,
+      "multiple_nd_transfer_profile_requests": 901,
+      "transfer_faster_than_direct_requests": 0,
+      "all_candidate_coverage": {
+        "unique_required_events": 552,
+        "strict_match_count": 552,
+        "strict_match_coverage": 1.0,
+        "usable_REAL_count": 533,
+        "real_event_coverage": 0.9655797101449275,
+        "known_event_count": 549,
+        "known_event_coverage": 0.9945652173913043,
+        "cancelled_event_count": 16,
+        "not_stopping_event_count": 0,
+        "unique_transfer_pairs": 304,
+        "transfer_pair_status_counts": {
+          "usable_REAL_pair": 275,
+          "unknown": 5,
+          "cancelled": 24
+        },
+        "transfer_label_coverage": 0.9835526315789473
+      },
+      "primary_candidate_coverage": {
+        "unique_required_events": 552,
+        "strict_match_count": 552,
+        "strict_match_coverage": 1.0,
+        "usable_REAL_count": 533,
+        "real_event_coverage": 0.9655797101449275,
+        "known_event_count": 549,
+        "known_event_coverage": 0.9945652173913043,
+        "cancelled_event_count": 16,
+        "not_stopping_event_count": 0,
+        "unique_transfer_pairs": 304,
+        "transfer_pair_status_counts": {
+          "usable_REAL_pair": 275,
+          "unknown": 5,
+          "cancelled": 24
+        },
+        "transfer_label_coverage": 0.9835526315789473
+      },
+      "nd_transfer_candidate_coverage": {
+        "unique_required_events": 326,
+        "strict_match_count": 326,
+        "strict_match_coverage": 1.0,
+        "usable_REAL_count": 314,
+        "real_event_coverage": 0.9631901840490797,
+        "known_event_count": 324,
+        "known_event_coverage": 0.9938650306748467,
+        "cancelled_event_count": 10,
+        "not_stopping_event_count": 0,
+        "unique_transfer_pairs": 159,
+        "transfer_pair_status_counts": {
+          "usable_REAL_pair": 139,
+          "unknown": 4,
+          "cancelled": 16
+        },
+        "transfer_label_coverage": 0.9748427672955975
+      }
+    },
+    "Neuchâtel": {
+      "origin_id": "Parentch:1:sloid:4221",
+      "scheduled_candidates": 96,
+      "candidate_kind_counts": {
+        "one_transfer": 96
+      },
+      "transfer_station_counts": {
+        "Fribourg/Freiburg": 16,
+        "Olten": 47,
+        "Zürich HB": 16,
+        "Bern": 17
+      },
+      "primary_requests": 901,
+      "nonempty_request_rate": 1.0,
+      "mean_nd_transfer_profiles": 3.469478357380688,
+      "mean_nd_transfer_routes": 3.469478357380688,
+      "tradeoff_requests": 751,
+      "tradeoff_request_rate": 0.8335183129855716,
+      "multiple_nd_transfer_profile_requests": 751,
+      "transfer_faster_than_direct_requests": 0,
+      "all_candidate_coverage": {
+        "unique_required_events": 288,
+        "strict_match_count": 288,
+        "strict_match_coverage": 1.0,
+        "usable_REAL_count": 268,
+        "real_event_coverage": 0.9305555555555556,
+        "known_event_count": 287,
+        "known_event_coverage": 0.9965277777777778,
+        "cancelled_event_count": 19,
+        "not_stopping_event_count": 0,
+        "unique_transfer_pairs": 96,
+        "transfer_pair_status_counts": {
+          "usable_REAL_pair": 81,
+          "unknown": 1,
+          "cancelled": 14
+        },
+        "transfer_label_coverage": 0.9895833333333334
+      },
+      "primary_candidate_coverage": {
+        "unique_required_events": 288,
+        "strict_match_count": 288,
+        "strict_match_coverage": 1.0,
+        "usable_REAL_count": 268,
+        "real_event_coverage": 0.9305555555555556,
+        "known_event_count": 287,
+        "known_event_coverage": 0.9965277777777778,
+        "cancelled_event_count": 19,
+        "not_stopping_event_count": 0,
+        "unique_transfer_pairs": 96,
+        "transfer_pair_status_counts": {
+          "usable_REAL_pair": 81,
+          "unknown": 1,
+          "cancelled": 14
+        },
+        "transfer_label_coverage": 0.9895833333333334
+      },
+      "nd_transfer_candidate_coverage": {
+        "unique_required_events": 192,
+        "strict_match_count": 192,
+        "strict_match_coverage": 1.0,
+        "usable_REAL_count": 181,
+        "real_event_coverage": 0.9427083333333334,
+        "known_event_count": 191,
+        "known_event_coverage": 0.9947916666666666,
+        "cancelled_event_count": 10,
+        "not_stopping_event_count": 0,
+        "unique_transfer_pairs": 64,
+        "transfer_pair_status_counts": {
+          "usable_REAL_pair": 56,
+          "unknown": 1,
+          "cancelled": 7
+        },
+        "transfer_label_coverage": 0.984375
+      }
+    }
+  },
+  "selection": {
+    "status": "opportunity_coverage_tradeoff_requires_review",
+    "recommended_origin": null,
+    "gate_failures": {
+      "Biel/Bienne": [],
+      "Neuchâtel": []
+    },
+    "selection_scope": "provisional_discovery_day; require new held-out dates before formal evaluation claims"
+  },
+  "historical_outcomes_used_for_candidate_generation_or_frontier": false,
+  "risk_probability_estimated": false
+}

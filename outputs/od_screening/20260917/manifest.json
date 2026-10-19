@@ -1,0 +1,174 @@
+{
+  "status": "complete",
+  "started_at_utc": "2026-10-18T14:01:12.066408+00:00",
+  "config": {
+    "experiment_id": "od_screening_v1_20260917",
+    "service_date": "20260917",
+    "feed_directory": "data/raw/gtfs/gtfs_fp2026_20260916",
+    "ist_file": "data/raw/gtfs/istdaten/2026-09-17_istdaten.csv",
+    "output_directory": "outputs/od_screening/20260917",
+    "origins": [
+      {
+        "name": "Biel/Bienne",
+        "station_id": null
+      },
+      {
+        "name": "Neuchâtel",
+        "station_id": null
+      }
+    ],
+    "destination": {
+      "name": "Luzern",
+      "station_id": null
+    },
+    "departure_start": "06:00:00",
+    "departure_end_exclusive": "22:00:00",
+    "windows_minutes": [
+      30,
+      60,
+      90
+    ],
+    "primary_window_minutes": 60,
+    "request_step_seconds": 60,
+    "request_lead_minutes": 10,
+    "max_journey_minutes": 180,
+    "max_transfer_minutes": 60,
+    "chunksize": 250000,
+    "selection": {
+      "minimum_nonempty_request_rate": 0.8,
+      "minimum_nd_real_event_coverage": 0.8,
+      "minimum_nd_transfer_label_coverage": 0.8,
+      "minimum_tradeoff_requests": 1
+    },
+    "feed_available_at": null,
+    "ist_available_at": null,
+    "evaluation_mode": "retrospective_schedule_based"
+  },
+  "config_file": "/Users/octobercity/Desktop/Bern/study/2026 Fall/Urban Computing/explainable-reliable-transit-routing/experiments/configs/od_screening_v1.json",
+  "model_fitted": false,
+  "completed_at_utc": "2026-10-18T14:02:03.564214+00:00",
+  "inputs": [
+    {
+      "path": "/Users/octobercity/Desktop/Bern/study/2026 Fall/Urban Computing/explainable-reliable-transit-routing/data/raw/gtfs/gtfs_fp2026_20260916/stops.txt",
+      "bytes": 13553294,
+      "sha256": "fec1769874f30e88d675510329b54852e1a00cc8ad46b7417580069a7b749b67"
+    },
+    {
+      "path": "/Users/octobercity/Desktop/Bern/study/2026 Fall/Urban Computing/explainable-reliable-transit-routing/data/raw/gtfs/gtfs_fp2026_20260916/routes.txt",
+      "bytes": 222287,
+      "sha256": "9f7074b0929f0e4ccc83d3aea8b667ceff450b39fe97d851747875b6c59ec48d"
+    },
+    {
+      "path": "/Users/octobercity/Desktop/Bern/study/2026 Fall/Urban Computing/explainable-reliable-transit-routing/data/raw/gtfs/gtfs_fp2026_20260916/trips.txt",
+      "bytes": 328902516,
+      "sha256": "64a79b58576d241776f015901c271701e40e683fbba2b6b49d5f55fbb151bd3e"
+    },
+    {
+      "path": "/Users/octobercity/Desktop/Bern/study/2026 Fall/Urban Computing/explainable-reliable-transit-routing/data/raw/gtfs/gtfs_fp2026_20260916/stop_times.txt",
+      "bytes": 3165644018,
+      "sha256": "458140f7ebc56dba1e79c6a0f13788c870f9889a060d876126005d43fe4cb3e1"
+    },
+    {
+      "path": "/Users/octobercity/Desktop/Bern/study/2026 Fall/Urban Computing/explainable-reliable-transit-routing/data/raw/gtfs/gtfs_fp2026_20260916/calendar.txt",
+      "bytes": 5190282,
+      "sha256": "4719ae2384dd82d4bc1cf1c313c9164f68fc0254c374dc481c253bb3530728bb"
+    },
+    {
+      "path": "/Users/octobercity/Desktop/Bern/study/2026 Fall/Urban Computing/explainable-reliable-transit-routing/data/raw/gtfs/gtfs_fp2026_20260916/calendar_dates.txt",
+      "bytes": 297586949,
+      "sha256": "6da5459d7f91e98e51184574817e19e610664d9fcb79d27c9979af9c25557975"
+    },
+    {
+      "path": "/Users/octobercity/Desktop/Bern/study/2026 Fall/Urban Computing/explainable-reliable-transit-routing/data/raw/gtfs/gtfs_fp2026_20260916/transfers.txt",
+      "bytes": 149478717,
+      "sha256": "04d3807a0f2af244f678ebb6dcd3b010acf4e5917239fb9691ff8ec9f8d8da60"
+    },
+    {
+      "path": "/Users/octobercity/Desktop/Bern/study/2026 Fall/Urban Computing/explainable-reliable-transit-routing/data/raw/gtfs/gtfs_fp2026_20260916/feed_info.txt",
+      "bytes": 158,
+      "sha256": "5554ff311568cd64d2dc75827d5a2cd1525d35ccba5f729b8bb71ba2dd9edc44"
+    },
+    {
+      "path": "/Users/octobercity/Desktop/Bern/study/2026 Fall/Urban Computing/explainable-reliable-transit-routing/data/raw/gtfs/istdaten/2026-09-17_istdaten.csv",
+      "bytes": 661620940,
+      "sha256": "5a128b6adc5d2cd2c92235941f79099570ee6dbe08faf09d5e7c8c6c96b366f8"
+    },
+    {
+      "path": "/Users/octobercity/Desktop/Bern/study/2026 Fall/Urban Computing/explainable-reliable-transit-routing/experiments/configs/od_screening_v1.json",
+      "bytes": 1013,
+      "sha256": "da2f2757a6757dc24f86ae07e2da6c2f8bbb6234e5c2c5463f3960d5ef415703"
+    },
+    {
+      "path": "/Users/octobercity/Desktop/Bern/study/2026 Fall/Urban Computing/explainable-reliable-transit-routing/src/evaluation/screen_routing_ods.py",
+      "bytes": 42032,
+      "sha256": "9f61866adcb1f7e409efefec65bdf6d7ee78d5cec3386ce8c75cbaf408d83cac"
+    },
+    {
+      "path": "/Users/octobercity/Desktop/Bern/study/2026 Fall/Urban Computing/explainable-reliable-transit-routing/src/data/validate_delay_links.py",
+      "bytes": 20892,
+      "sha256": "922292faefa64e2713c424605a011f0dca9e1fbb2d9dd943320b3c95d6448e04"
+    },
+    {
+      "path": "/Users/octobercity/Desktop/Bern/study/2026 Fall/Urban Computing/explainable-reliable-transit-routing/src/evaluation/decision_opportunity.py",
+      "bytes": 14882,
+      "sha256": "31eb3c319d76e684adcbe394c73e2b9ae2764ec65ec7d93bf2c844428864c4f0"
+    },
+    {
+      "path": "/Users/octobercity/Desktop/Bern/study/2026 Fall/Urban Computing/explainable-reliable-transit-routing/data/raw/gtfs/gtfs_fp2026_20260916/frequencies.txt",
+      "bytes": 112836,
+      "sha256": "c42de4e17206172793ca724c1f565d80f26b324aab5e7dd5f2ec4cc1dcbdf62c"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "/Users/octobercity/Desktop/Bern/study/2026 Fall/Urban Computing/explainable-reliable-transit-routing/outputs/od_screening/20260917/candidate_coverage.csv",
+      "bytes": 39182,
+      "sha256": "c753c7929c008d15fab0fe024cb6efe59fbdc9b21ff2e7a60c35ddd95e18e939"
+    },
+    {
+      "path": "/Users/octobercity/Desktop/Bern/study/2026 Fall/Urban Computing/explainable-reliable-transit-routing/outputs/od_screening/20260917/event_coverage.csv",
+      "bytes": 73805,
+      "sha256": "d6ce6c4993d09051acbacfdafc8c5372adbcde3efbcc20a8543368fe3c9f19c2"
+    },
+    {
+      "path": "/Users/octobercity/Desktop/Bern/study/2026 Fall/Urban Computing/explainable-reliable-transit-routing/outputs/od_screening/20260917/excluded_trips.csv",
+      "bytes": 16,
+      "sha256": "6b02f2e24aebef4d5de982972c5714e6d218f420102e818ea684158adfab21c4"
+    },
+    {
+      "path": "/Users/octobercity/Desktop/Bern/study/2026 Fall/Urban Computing/explainable-reliable-transit-routing/outputs/od_screening/20260917/frontier_memberships.csv",
+      "bytes": 2783708,
+      "sha256": "17e5dd47a7778a90297427c634cf986e8a0b99aa06a5993b0766cc34bb6ce502"
+    },
+    {
+      "path": "/Users/octobercity/Desktop/Bern/study/2026 Fall/Urban Computing/explainable-reliable-transit-routing/outputs/od_screening/20260917/matched_visits.csv",
+      "bytes": 286275,
+      "sha256": "93de0a705dc2343a20bac3c45a269a686d5099ac12f70a13ad62d48100faf713"
+    },
+    {
+      "path": "/Users/octobercity/Desktop/Bern/study/2026 Fall/Urban Computing/explainable-reliable-transit-routing/outputs/od_screening/20260917/paired_requests.csv",
+      "bytes": 74047,
+      "sha256": "ac9659b650cc6203436d5850cd2f7bfb775f4275f4d7fd7a977d7504d0863141"
+    },
+    {
+      "path": "/Users/octobercity/Desktop/Bern/study/2026 Fall/Urban Computing/explainable-reliable-transit-routing/outputs/od_screening/20260917/report_zh.md",
+      "bytes": 3271,
+      "sha256": "28c24bd1112f404739a7d3eec9c0a4f8ded5aade8dd0c56a003a29e47332ee66"
+    },
+    {
+      "path": "/Users/octobercity/Desktop/Bern/study/2026 Fall/Urban Computing/explainable-reliable-transit-routing/outputs/od_screening/20260917/request_metrics.csv",
+      "bytes": 1789074,
+      "sha256": "9231ade1a6fd2473f8cd6c7f8f15442a4134ca5e34b5be906717410430341f0a"
+    },
+    {
+      "path": "/Users/octobercity/Desktop/Bern/study/2026 Fall/Urban Computing/explainable-reliable-transit-routing/outputs/od_screening/20260917/scheduled_candidates.csv",
+      "bytes": 192362,
+      "sha256": "7788822422eccde9618eb5055a5320e00726e3850f9721b5d1816dca658526ec"
+    },
+    {
+      "path": "/Users/octobercity/Desktop/Bern/study/2026 Fall/Urban Computing/explainable-reliable-transit-routing/outputs/od_screening/20260917/summary.json",
+      "bytes": 7744,
+      "sha256": "61f520017f339efca39efd511dc681628c9564482359d501fc18dbf8680baa0b"
+    }
+  ]
+}

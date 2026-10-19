@@ -1,0 +1,137 @@
+{
+  "analysis_version": "decision-opportunity-v1",
+  "operating_date": "20260917",
+  "source": "/Users/octobercity/Desktop/Bern/study/2026 Fall/Urban Computing/explainable-reliable-transit-routing/outputs/delay_linkage/20260917/candidate_routes.csv",
+  "source_sha256": "b6261c8fc7122ef707281897d974db6dfd47d313ee29c0252e9fccc7486251a9",
+  "candidate_count": 271,
+  "candidate_kinds": {
+    "direct": 64,
+    "one_transfer": 207
+  },
+  "planned_fields_used": [
+    "kind",
+    "origin",
+    "destination",
+    "departure",
+    "arrival",
+    "duration_seconds",
+    "first_trip_id",
+    "second_trip_id"
+  ],
+  "historical_outcome_fields_used": [],
+  "prediction_policy": "Shared request t0 = earliest departure minus 10 minutes.",
+  "time_objective": "Scheduled destination arrival minus request earliest departure; includes origin waiting.",
+  "tie_break": "Earliest arrival, fewer transfers, earlier departure, stable candidate ID.",
+  "grid_step_seconds": 60,
+  "evaluation_mode": "retrospective_schedule_based",
+  "scope": "Only the supplied previously generated planned candidates; direct or explicit type-2 transfer at Olten. No current-day IST outcomes used; not all network routes or actual passenger requests.",
+  "scenarios": [
+    {
+      "window_minutes": 30,
+      "earliest_start": "06:00:00",
+      "earliest_end_inclusive": "21:30:00",
+      "regular_grid": {
+        "requests": 931,
+        "nonempty_requests": 931,
+        "both_options": 931,
+        "comparison_counts": {
+          "direct_faster": 926,
+          "arrival_tie": 5
+        },
+        "time_risk_opportunities": 0,
+        "baseline_uses_transfer": 0,
+        "possible_pair_switches_by_weight_minutes": {
+          "10": 0,
+          "30": 0,
+          "60": 0
+        }
+      },
+      "boundary_states": {
+        "requests": 446,
+        "nonempty_requests": 446,
+        "both_options": 446,
+        "comparison_counts": {
+          "direct_faster": 440,
+          "arrival_tie": 6
+        },
+        "time_risk_opportunities": 0,
+        "baseline_uses_transfer": 0,
+        "possible_pair_switches_by_weight_minutes": {
+          "10": 0,
+          "30": 0,
+          "60": 0
+        }
+      }
+    },
+    {
+      "window_minutes": 60,
+      "earliest_start": "06:00:00",
+      "earliest_end_inclusive": "21:00:00",
+      "regular_grid": {
+        "requests": 901,
+        "nonempty_requests": 901,
+        "both_options": 901,
+        "comparison_counts": {
+          "direct_faster": 901
+        },
+        "time_risk_opportunities": 0,
+        "baseline_uses_transfer": 0,
+        "possible_pair_switches_by_weight_minutes": {
+          "10": 0,
+          "30": 0,
+          "60": 0
+        }
+      },
+      "boundary_states": {
+        "requests": 222,
+        "nonempty_requests": 222,
+        "both_options": 222,
+        "comparison_counts": {
+          "direct_faster": 222
+        },
+        "time_risk_opportunities": 0,
+        "baseline_uses_transfer": 0,
+        "possible_pair_switches_by_weight_minutes": {
+          "10": 0,
+          "30": 0,
+          "60": 0
+        }
+      }
+    },
+    {
+      "window_minutes": 90,
+      "earliest_start": "06:00:00",
+      "earliest_end_inclusive": "20:30:00",
+      "regular_grid": {
+        "requests": 871,
+        "nonempty_requests": 871,
+        "both_options": 871,
+        "comparison_counts": {
+          "direct_faster": 871
+        },
+        "time_risk_opportunities": 0,
+        "baseline_uses_transfer": 0,
+        "possible_pair_switches_by_weight_minutes": {
+          "10": 0,
+          "30": 0,
+          "60": 0
+        }
+      },
+      "boundary_states": {
+        "requests": 416,
+        "nonempty_requests": 416,
+        "both_options": 416,
+        "comparison_counts": {
+          "direct_faster": 416
+        },
+        "time_risk_opportunities": 0,
+        "baseline_uses_transfer": 0,
+        "possible_pair_switches_by_weight_minutes": {
+          "10": 0,
+          "30": 0,
+          "60": 0
+        }
+      }
+    }
+  ]
+}

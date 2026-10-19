@@ -1,0 +1,7 @@
+{
+  "command": "/opt/anaconda3/bin/python3 -m unittest discover -s tests -p 'test_decision_opportunity.py'",
+  "tests_run": 6,
+  "outcome": "PASS",
+  "exit_code": 0,
+  "provenance": "Executed successfully during this analysis task; checks cover waiting time, request-level t0, window endpoints, tie breaking, candidate-set boundary coverage, and retaining cancelled scheduled candidates."
+}
