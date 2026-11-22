@@ -132,7 +132,29 @@ def station_id(spec, stops):
     return ids[0]
 
 
-def load_timetable(feed, day, config, stops, roots, endpoint_ids):
+STOP_TIME_COLUMNS = ['trip_id', 'stop_id', 'stop_sequence', 'arrival_time', 'departure_time', 'pickup_type', 'drop_off_type']
+
+
+def stop_time_chunks(feed, config):
+    return pd.read_csv(feed / 'stop_times.txt', usecols=STOP_TIME_COLUMNS, dtype=str,
+                       na_filter=False, chunksize=config['chunksize'])
+
+
+def cache_endpoint_stop_times(feed, config, roots, endpoint_ids):
+    endpoint_stops = {stop for stop, root in roots.items() if root in endpoint_ids}
+    trip_ids = set()
+    scanned = 0
+    print('Indexing endpoint trips in the shared GTFS feed', flush=True)
+    for chunk in stop_time_chunks(feed, config):
+        scanned += len(chunk)
+        trip_ids.update(chunk.loc[chunk.stop_id.isin(endpoint_stops), 'trip_id'])
+    print('Caching complete stop sequences for endpoint trips', flush=True)
+    frames = [chunk.loc[chunk.trip_id.isin(trip_ids)].copy()
+              for chunk in stop_time_chunks(feed, config)]
+    return pd.concat(frames, ignore_index=True), scanned
+
+
+def load_timetable(feed, day, config, stops, roots, endpoint_ids, cache=None):
     """Stream large GTFS tables once; retain complete relevant rail trips."""
     feed_info = list(read_csv(feed / 'feed_info.txt'))
     if len(feed_info) != 1:
@@ -156,9 +178,15 @@ def load_timetable(feed, day, config, stops, roots, endpoint_ids):
             trips[r['trip_id']] = r
     frames, selected_trips = [], set()
     counts = Counter()
-    columns = ['trip_id', 'stop_id', 'stop_sequence', 'arrival_time', 'departure_time', 'pickup_type', 'drop_off_type']
-    for chunk in pd.read_csv(feed / 'stop_times.txt', usecols=columns, dtype=str,
-                             na_filter=False, chunksize=config['chunksize']):
+    if cache is None:
+        chunks = stop_time_chunks(feed, config)
+    else:
+        key = (feed, frozenset(endpoint_ids))
+        if key not in cache:
+            cache[key] = cache_endpoint_stop_times(feed, config, roots, endpoint_ids)
+        cached_rows, scanned = cache[key]
+        chunks = (cached_rows,)
+    for chunk in chunks:
         counts['all_stop_times_scanned'] += len(chunk)
         chosen = chunk.loc[chunk.trip_id.isin(trips)].copy()
         counts['active_nonfrequency_rail_stop_times'] += len(chosen)
@@ -171,6 +199,10 @@ def load_timetable(feed, day, config, stops, roots, endpoint_ids):
         frames.append(chosen)
     if not frames:
         raise ValueError('No active rail stop times')
+    if cache is not None:
+        counts['cached_endpoint_stop_times'] = counts['all_stop_times_scanned']
+        counts['all_stop_times_scanned'] = scanned
+        counts['active_endpoint_rail_stop_times'] = counts.pop('active_nonfrequency_rail_stop_times')
     all_rail = pd.concat(frames, ignore_index=True)
     del frames
     selected = all_rail.loc[all_rail.trip_id.isin(selected_trips)]
@@ -446,9 +478,10 @@ def match_history(candidates, ist, aliases, day):
     journey_ids = {key[0] for key in keys}
     observations = defaultdict(list)
     stats = Counter()
+    date_key = day.strftime('%d.%m.%Y')
     for line, r in enumerate(read_csv(ist, ';'), 2):
         stats['raw_rows_scanned'] += 1
-        if r['BETRIEBSTAG'] != day.strftime('%d.%m.%Y') or r['FAHRT_BEZEICHNER'] not in journey_ids:
+        if r['BETRIEBSTAG'] != date_key or r['FAHRT_BEZEICHNER'] not in journey_ids:
             continue
         station = resolve_station(r, aliases)
         if (r['FAHRT_BEZEICHNER'], station) not in keys:
@@ -609,7 +642,7 @@ def make_report(summary):
     return '\n'.join(lines)
 
 
-def run(config, config_path, output_override=None):
+def run(config, config_path, output_override=None, cache=None):
     day, start, end = validate_config(config)
     output = resolve_path(output_override or config['output_directory'])
     if output.exists():
@@ -633,7 +666,7 @@ def run(config, config_path, output_override=None):
         if len(set(origins.values()) | {destination}) != 3:
             raise ValueError('Station IDs must identify three different stations')
         by_trip, active, info, schedule_stats, excluded = load_timetable(
-            feed, day, config, stops, roots, set(origins.values()) | {destination})
+            feed, day, config, stops, roots, set(origins.values()) | {destination}, cache)
         rules = TransferRules(feed, active, by_trip, roots)
         candidates, candidate_exclusions = build_candidates(
             by_trip, set(origins.values()), destination, rules, start, end, config)
@@ -702,7 +735,17 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('--config', type=Path, default=ROOT / 'experiments/configs/od_screening_v1.json')
     parser.add_argument('--output', help='New output directory; project-relative or absolute')
+    parser.add_argument('--batch-configs', type=Path, nargs='+',
+                        help='Run daily configurations in one process with a shared GTFS stop-time cache')
     args = parser.parse_args()
+    if args.batch_configs:
+        if args.output:
+            parser.error('--batch-configs uses each configuration’s output_directory')
+        cache = {}
+        for config_path in args.batch_configs:
+            config = json.loads(config_path.read_text(encoding='utf-8'))
+            run(config, config_path, cache=cache)
+        return
     config = json.loads(args.config.read_text(encoding='utf-8'))
     run(config, args.config, args.output)
 

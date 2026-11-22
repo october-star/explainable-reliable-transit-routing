@@ -8,8 +8,12 @@ __pycache__/
 
 data/raw/
 data/processed/
+/data/intermediate/od_screening/
 
 outputs/**/*.csv
 outputs/**/*.parquet
+
+.idea
+.venv
 
 
