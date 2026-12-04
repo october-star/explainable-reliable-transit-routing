@@ -1,0 +1,30 @@
+{
+  "source": "outputs/transfer_tradeoff_examples/20260917/slide_examples.md",
+  "source_section": "Example 2 · earliest departure 2026-09-17T08:00:00+02:00",
+  "routes": [
+    {
+      "route": "A",
+      "travel_time_minutes": 121,
+      "model": "M2b",
+      "model_version": "timing-shortfall-v1",
+      "transfer_station": "Bern",
+      "scheduled_slack_seconds": 360,
+      "predicted_risk": 0.012833229315852495,
+      "predicted_reliability": 0.9871667706841475,
+      "prediction_supported": true,
+      "fallback_used": false
+    },
+    {
+      "route": "B",
+      "travel_time_minutes": 125,
+      "model": "M2b",
+      "model_version": "timing-shortfall-v1",
+      "transfer_station": "Olten",
+      "scheduled_slack_seconds": 1680,
+      "predicted_risk": 0.0010901097160742933,
+      "predicted_reliability": 0.9989098902839257,
+      "prediction_supported": true,
+      "fallback_used": false
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+<section id="bb-luzern-numeric-preference" aria-labelledby="bb-luzern-preference-title">
+  <style>
+    #bb-luzern-numeric-preference { display: grid; gap: calc(var(--font-size-base) * .8); }
+    #bb-luzern-numeric-preference .coefficient-value { margin-inline-start: calc(var(--font-size-base) * .35); }
+    #bb-luzern-numeric-preference .chosen-value { font-weight: 500; }
+  </style>
+  <h2 id="bb-luzern-preference-title">Biel/Bienne → Luzern · 偏好敏感性</h2>
+  <div class="viz-controls" role="group" aria-label="偏好预设">
+    <button class="btn" type="button" data-lambda="1" aria-pressed="false">时间优先</button>
+    <button class="btn btn-primary" type="button" data-lambda="3" aria-pressed="true">平衡</button>
+    <button class="btn" type="button" data-lambda="5" aria-pressed="false">可靠性优先</button>
+  </div>
+  <div>
+    <label class="form-label" for="bb-luzern-preference-slider">
+      λ <output id="bb-luzern-preference-value" class="coefficient-value tabular-nums" for="bb-luzern-preference-slider">3.00</output>
+      <span class="text-muted">分钟 / 风险百分点</span>
+    </label>
+    <input class="form-range" id="bb-luzern-preference-slider" type="range" min="0" max="10" step="0.01" value="3">
+  </div>
+  <table class="table table-sm">
+    <thead><tr><th scope="col">路线</th><th scope="col" class="text-end">总用时</th><th scope="col" class="text-end">预测风险</th><th scope="col" class="text-end">广义成本（分钟）</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">A · Bern</th><td class="text-end tabular-nums">121 分钟</td><td class="text-end tabular-nums">1.283%</td><td id="bb-luzern-a-cost" class="text-end tabular-nums chosen-value">124.850</td></tr>
+      <tr><th scope="row">B · Olten</th><td class="text-end tabular-nums">125 分钟</td><td class="text-end tabular-nums">0.109%</td><td id="bb-luzern-b-cost" class="text-end tabular-nums">125.327</td></tr>
+    </tbody>
+  </table>
+  <div id="bb-luzern-preference-recommendation" role="status" aria-live="polite">推荐路线 A · Bern</div>
+  <script type="application/json" id="bb-luzern-preference-data">
+    {"minutesA":121,"minutesB":125,"riskA":0.012833229315852495,"riskB":0.0010901097160742933}
+  </script>
+  <script>
+    (() => {
+      const root = document.getElementById('bb-luzern-numeric-preference');
+      const data = JSON.parse(root.querySelector('#bb-luzern-preference-data').textContent);
+      const slider = root.querySelector('#bb-luzern-preference-slider');
+      const value = root.querySelector('#bb-luzern-preference-value');
+      const aCost = root.querySelector('#bb-luzern-a-cost');
+      const bCost = root.querySelector('#bb-luzern-b-cost');
+      const result = root.querySelector('#bb-luzern-preference-recommendation');
+      const buttons = Array.from(root.querySelectorAll('button[data-lambda]'));
+
+      function render() {
+        const lambda = Number(slider.value);
+        const a = data.minutesA + lambda * 100 * data.riskA;
+        const b = data.minutesB + lambda * 100 * data.riskB;
+        const chooseA = a <= b + 1e-9;
+        value.textContent = lambda.toFixed(2);
+        aCost.textContent = a.toFixed(3);
+        bCost.textContent = b.toFixed(3);
+        aCost.classList.toggle('chosen-value', chooseA);
+        bCost.classList.toggle('chosen-value', !chooseA);
+        const label = chooseA ? '推荐路线 A · Bern' : '推荐路线 B · Olten';
+        if (result.textContent !== label) result.textContent = label;
+        buttons.forEach((button) => {
+          const active = Number(button.dataset.lambda) === lambda;
+          button.setAttribute('aria-pressed', String(active));
+          button.classList.toggle('btn-primary', active);
+        });
+      }
+
+      function restore(state) {
+        const lambda = state?.modelContent?.lambda;
+        if (typeof lambda === 'number' && Number.isFinite(lambda) && lambda >= 0 && lambda <= 10) {
+          slider.value = String(lambda);
+        }
+        render();
+      }
+
+      function save() {
+        window.openai?.setWidgetState?.({
+          modelContent: {lambda: Number(slider.value), recommendation: result.textContent},
+          privateContent: null
+        })?.catch(() => {});
+      }
+
+      buttons.forEach((button) => button.addEventListener('click', () => {
+        slider.value = button.dataset.lambda;
+        render();
+        save();
+      }));
+      slider.addEventListener('input', render);
+      slider.addEventListener('change', save);
+      window.addEventListener('openai:set_globals', (event) => restore(event.detail?.globals?.widgetState));
+      restore(window.openai?.widgetState);
+    })();
+  </script>
+</section>

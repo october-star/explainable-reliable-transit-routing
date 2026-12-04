@@ -1,0 +1,34 @@
+{
+  "version": "timing-shortfall-v1",
+  "target": "timing_shortfall_on_strict_labelled_pair",
+  "dataset_sha256": "e405a189ed07768916e79b73fcf8281ad7aff7e6d6e5c6d98f46fab64a58efef",
+  "config_sha256": "43b5acea98add9c0defdef6cbf5be40405a694ad8dbb76b815f9ea25ef1be42d",
+  "training_period": [
+    "2026-10-12",
+    "2026-11-08"
+  ],
+  "selected_variant": "M2b",
+  "parameters": {
+    "C": 1.0
+  },
+  "support_seconds": {
+    "Bern": [
+      360,
+      3240
+    ],
+    "Olten": [
+      60,
+      3060
+    ]
+  },
+  "prediction_features": [
+    "planned_slack_seconds",
+    "station"
+  ],
+  "selected_model": {
+    "kind": "logistic",
+    "intercept": -3.3279612348931495,
+    "slack_per_minute": -0.1691399850318245,
+    "olten_coefficient": 1.2434945892443043
+  }
+}

@@ -1,0 +1,35 @@
+version: fuzzy-linguistic-preference-v1
+numeric_config: configs/numeric_model_v1.yaml
+numeric_config_sha256: f4a91bb2a9dedb4e19ce5a9cdd391f0107e910516f567d3ad9cad0061ad3fc38
+numeric_dir: results/numeric_scoring
+numeric_sha256:
+  candidate_routes.parquet: c878147d4305b2b723128273f476ea8e22a37bfb07456edbf2efc44185bbc5ba
+  requests.parquet: 8fae64007892292bba94486a8d0ff20f6695820c1e5a43520f9aa62e6df09c9e
+  recommendations.parquet: a40dc554535897064a0223b5be31f7af61e038ff2260a973fb29d3c233ebc0fb
+  sensitivity_analysis.csv: bac4d433a48f5e49e58aa4ab81972683fbcda5cb6ff38af69edeffee0ad4bf54
+  route_case_results.json: 69c034635512f15306eb75adfdee7e024314ae13b89de89f5bdef3e3dbeabf49
+expected_test: {requests: 6307, candidates: 64685}
+validation: {start: '2026-11-09', end: '2026-11-15'}
+preference_profiles: {time_first: 0.0, balanced: 0.5, reliability_first: 1.0}
+knots:
+  additional_time_minutes: [0.0, 5.0, 15.0]
+  risk_percent: [0.5, 2.0, 5.0]
+  reliability_preference: [0.0, 0.5, 1.0]
+# Axis order is preference, additional time, then risk.
+rules:
+  - [[100, 90, 70], [75, 65, 45], [25, 15, 0]]
+  - [[100, 75, 35], [85, 60, 25], [45, 25, 0]]
+  - [[100, 60, 10], [92, 48, 5], [65, 25, 0]]
+score_tolerance: 1.0e-9
+sensitivity:
+  preference_steps: 40
+  boundary_epsilon: 0.001
+  membership:
+    additional_time_minutes:
+      1: [3.0, 7.0]
+      2: [10.0, 20.0]
+    risk_percent:
+      0: [0.25, 1.0]
+      1: [1.5, 3.0]
+      2: [4.0, 8.0]
+  consequent_step: 5

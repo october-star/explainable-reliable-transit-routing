@@ -1,0 +1,4 @@
+split,start,end,operating_days,scheduled,matched,labelled,feasible,insufficient_time,cancelled,unknown
+train,2026-10-12,2026-11-08,28,5565,5382,5265,5184,81,94,206
+validation,2026-11-09,2026-11-15,7,1139,1015,1002,979,23,8,129
+test,2026-11-16,2026-11-22,7,1139,1139,1124,1110,14,14,1

@@ -1,0 +1,56 @@
+{
+  "version": "numeric-route-scoring-v1",
+  "config_sha256": "f4a91bb2a9dedb4e19ce5a9cdd391f0107e910516f567d3ad9cad0061ad3fc38",
+  "risk_model": "M2b",
+  "risk_artifact_sha256": "ec631212947a31b26937c31d8c856d575eb718a59761bc87a15121dc5b1387a3",
+  "history_sha256": "e405a189ed07768916e79b73fcf8281ad7aff7e6d6e5c6d98f46fab64a58efef",
+  "service_days": 7,
+  "gtfs_versions": {
+    "20261116": "20261111",
+    "20261117": "20261114",
+    "20261118": "20261114",
+    "20261119": "20261114",
+    "20261120": "20261118",
+    "20261121": "20261118",
+    "20261122": "20261118"
+  },
+  "request_count": 6307,
+  "request_grid": {
+    "start": "06:00:00",
+    "end_inclusive": "21:00:00",
+    "step_seconds": 60,
+    "departure_window_seconds": 3600
+  },
+  "candidate_memberships": 64685,
+  "eligible_memberships": 64685,
+  "risk_supported_memberships": 64685,
+  "candidate_prediction_coverage": 1.0,
+  "distinct_itineraries_with_request": 1139,
+  "request_coverage_counts": {
+    "full": 6307,
+    "partial": 0,
+    "none": 0,
+    "no_candidates": 0
+  },
+  "fallback_needed": 0,
+  "fallback_provided": 0,
+  "fallback_coverage": null,
+  "shared_observed_requests": 6147,
+  "preference_responsiveness": {
+    "n_comparable": 6307,
+    "n_changed": 3269,
+    "fraction_changed": 0.5183129855715871
+  },
+  "sensitivity_monotonicity": {
+    "n_requests_time_decreased_with_lambda": 0,
+    "n_requests_predicted_risk_increased_with_lambda": 0
+  },
+  "historical_linkage": {
+    "regenerated_itineraries": 1139,
+    "linked_itineraries": 1139,
+    "distinct_linked_transfers": 1139,
+    "frozen_test_transfers": 1139
+  },
+  "pareto_plot_request": "20261116-W3600-021600",
+  "route_case_break_even_lambda": 3.406249903199104
+}

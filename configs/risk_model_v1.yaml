@@ -1,0 +1,25 @@
+version: timing-shortfall-v1
+dataset: data/processed/historical_transfers_20261012_20261122.parquet
+dataset_sha256: e405a189ed07768916e79b73fcf8281ad7aff7e6d6e5c6d98f46fab64a58efef
+label_counts:
+  feasible: 7273
+  insufficient_time: 118
+  cancelled: 116
+  unknown: 336
+stations: [Bern, Olten]
+splits:
+  train: {start: '2026-10-12', end: '2026-11-08', labelled: 5265, failures: 81}
+  validation: {start: '2026-11-09', end: '2026-11-15', labelled: 1002, failures: 23}
+  test: {start: '2026-11-16', end: '2026-11-22', labelled: 1124, failures: 14}
+model_order: [M0, M1, M2a, M2b, M3a, M3b]
+slack_bin_starts_seconds:
+  standard: [0, 300, 600, 1200, 1800]
+  pooled_upper_tail: [0, 300, 600, 1200]
+smoothing_strength: [5, 10, 20, 50]
+logistic_c: [0.1, 1.0, 10.0, 100.0]
+calibration_bin_edges: [0.0, 0.005, 0.015, 0.03, 1.0]
+log_loss_clip: 0.000001
+bootstrap: {draws: 1000, seed: 42}
+route_examples:
+  - {route: A, transfer_station: Bern, scheduled_slack_seconds: 360, travel_time_minutes: 121}
+  - {route: B, transfer_station: Olten, scheduled_slack_seconds: 1680, travel_time_minutes: 125}

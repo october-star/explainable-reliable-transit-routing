@@ -1,0 +1,143 @@
+<section id="transit-fuzzy-route-lab" aria-labelledby="fuzzy-lab-title">
+  <h2 id="fuzzy-lab-title">A/B 路线选择</h2>
+  <div class="viz-row" aria-label="偏好预设">
+    <button class="btn" type="button" data-preference="0" aria-pressed="false">时间优先</button>
+    <button class="btn" type="button" data-preference="0.5" aria-pressed="true">平衡</button>
+    <button class="btn" type="button" data-preference="1" aria-pressed="false">可靠性优先</button>
+    <button class="btn btn-ghost" type="button" data-reset>恢复原始案例</button>
+  </div>
+  <div class="viz-controls">
+    <label class="form-label">
+      B 额外旅行时间 <output class="tabular-nums" data-value="extra">4.0 分钟</output>
+      <input class="form-range" data-input="extra" type="range" min="0" max="25" step="0.1" value="4">
+    </label>
+    <label class="form-label">
+      B 预测换乘风险 <output class="tabular-nums" data-value="risk">0.109%</output>
+      <input class="form-range" data-input="risk" type="range" min="0" max="8" step="any" value="0.10901097160742933">
+    </label>
+    <label class="form-label">
+      可靠性偏好 <output class="tabular-nums" data-value="preference">0.500</output>
+      <input class="form-range" data-input="preference" type="range" min="0" max="1" step="0.025" value="0.5">
+    </label>
+  </div>
+  <p aria-live="polite" data-winner>推荐 B · Olten</p>
+  <table class="table table-sm">
+    <thead><tr><th scope="col">路线</th><th class="text-end" scope="col">旅行时间</th><th class="text-end" scope="col">换乘风险</th><th class="text-end" scope="col">适宜度</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">A · Bern</th><td class="text-end">121 分钟</td><td class="text-end">1.283%</td><td class="text-end" data-score="a">86.945</td></tr>
+      <tr><th scope="row">B · Olten</th><td class="text-end" data-b-time>125 分钟</td><td class="text-end" data-b-risk>0.109%</td><td class="text-end" data-score="b">88.000</td></tr>
+    </tbody>
+  </table>
+  <h3>B 的隶属度</h3>
+  <table class="table table-sm" aria-label="B 的隶属度">
+    <tbody data-memberships></tbody>
+  </table>
+  <h3>B 激活的规则</h3>
+  <table class="table table-sm">
+    <thead><tr><th scope="col">规则</th><th class="text-end" scope="col">强度</th><th class="text-end" scope="col">后件</th><th class="text-end" scope="col">贡献</th></tr></thead>
+    <tbody data-rules></tbody>
+  </table>
+</section>
+<style>
+  #transit-fuzzy-route-lab { display: grid; gap: calc(var(--font-size-base) * 0.5); }
+  #transit-fuzzy-route-lab .viz-controls { margin-top: calc(var(--font-size-base) * 0.5); }
+  #transit-fuzzy-route-lab h2 { margin-inline-end: 90px; }
+  #transit-fuzzy-route-lab [data-winner] { font-weight: 500; }
+</style>
+<script type="application/json" id="transit-fuzzy-route-lab-config">
+{
+  "knots": [[0,5,15],[0.5,2,5],[0,0.5,1]],
+  "rules": [[[100,90,70],[75,65,45],[25,15,0]],[[100,75,35],[85,60,25],[45,25,0]],[[100,60,10],[92,48,5],[65,25,0]]],
+  "a": {"time":121,"risk":1.2833229315852495},
+  "defaults": {"extra":4,"risk":0.10901097160742933,"preference":0.5},
+  "tolerance": 0.000000001
+}
+</script>
+<script>
+(() => {
+  const panel = document.getElementById('transit-fuzzy-route-lab');
+  const config = JSON.parse(document.getElementById('transit-fuzzy-route-lab-config').textContent);
+  const terms = [['短', '适中', '长'], ['低', '中', '高'], ['时间优先', '平衡', '可靠性优先']];
+  const dimensions = ['额外时间', '换乘风险', '可靠性偏好'];
+  const fields = Object.fromEntries([...panel.querySelectorAll('[data-input]')].map(input => [input.dataset.input, input]));
+  const presets = [...panel.querySelectorAll('[data-preference]')];
+  const put = (selector, text) => { panel.querySelector(selector).textContent = text; };
+  const clip = value => Math.max(0, Math.min(1, value));
+
+  function partition(value, [a, b, c]) {
+    const left = clip((b - value) / (b - a));
+    const right = clip((value - b) / (c - b));
+    return [left, 1 - left - right, right];
+  }
+
+  function infer(extra, risk, preference) {
+    const memberships = [extra, risk, preference].map((value, axis) => partition(value, config.knots[axis]));
+    const active = [];
+    let score = 0;
+    config.rules.forEach((layer, k) => layer.forEach((row, i) => row.forEach((consequent, j) => {
+      const strength = memberships[0][i] * memberships[1][j] * memberships[2][k];
+      if (strength <= 0) return;
+      const contribution = strength * consequent;
+      const id = 1 + k * 9 + i * 3 + j;
+      active.push({id, strength, consequent, contribution, label: `${terms[0][i]} · ${terms[1][j]} · ${terms[2][k]}`});
+      score += contribution;
+    })));
+    active.sort((a, b) => b.strength - a.strength || a.id - b.id);
+    return {memberships, active, score};
+  }
+
+  function update(save = false) {
+    const {extra, risk, preference} = Object.fromEntries(Object.entries(fields).map(([key, input]) => [key, +input.value]));
+    const a = infer(0, config.a.risk, preference);
+    const b = infer(extra, risk, preference);
+    const tied = Math.abs(b.score - a.score) <= config.tolerance;
+    const bWins = tied ? extra === 0 && risk < config.a.risk : b.score > a.score;
+    const winner = bWins ? 'B' : 'A';
+    put('[data-value="extra"]', `${extra.toFixed(1)} 分钟`);
+    put('[data-value="risk"]', `${risk.toFixed(3)}%`);
+    put('[data-value="preference"]', preference.toFixed(3));
+    put('[data-b-time]', `${Number((config.a.time + extra).toFixed(1))} 分钟`);
+    put('[data-b-risk]', `${risk.toFixed(3)}%`);
+    put('[data-score="a"]', a.score.toFixed(3));
+    put('[data-score="b"]', b.score.toFixed(3));
+    const recommendation = `推荐 ${winner} · ${bWins ? 'Olten' : 'Bern'}`;
+    if (panel.querySelector('[data-winner]').textContent !== recommendation) put('[data-winner]', recommendation);
+    presets.forEach(button => button.setAttribute('aria-pressed', String(+button.dataset.preference === preference)));
+    panel.querySelector('[data-memberships]').innerHTML = b.memberships.map((values, axis) =>
+      `<tr><th scope="row">${dimensions[axis]}</th>${values.map((value, i) =>
+        `<td class="text-end">${terms[axis][i]} ${value.toFixed(2)}</td>`).join('')}</tr>`).join('');
+    panel.querySelector('[data-rules]').innerHTML = b.active.map(rule =>
+      `<tr><th scope="row">R${String(rule.id).padStart(2, '0')} · ${rule.label}</th>
+       <td class="text-end">${rule.strength.toFixed(3)}</td><td class="text-end">${rule.consequent}</td>
+       <td class="text-end">${rule.contribution.toFixed(3)}</td></tr>`).join('');
+    if (save) window.openai?.setWidgetState?.({modelContent: {extra, risk, preference, winner},
+      privateContent: null})?.catch(() => {});
+  }
+
+  function restore(state) {
+    Object.entries(fields).forEach(([key, input]) => {
+      const value = state?.modelContent?.[key];
+      input.value = Number.isFinite(value) && value >= +input.min && value <= +input.max ? value : config.defaults[key];
+    });
+    update();
+  }
+
+  Object.values(fields).forEach(input => {
+    input.addEventListener('input', () => update());
+    input.addEventListener('change', () => update(true));
+  });
+  presets.forEach(button => button.addEventListener('click', () => {
+    fields.preference.value = button.dataset.preference;
+    update(true);
+  }));
+  panel.querySelector('[data-reset]').addEventListener('click', () => {
+    restore(null);
+    update(true);
+  });
+  window.addEventListener('openai:set_globals', event => {
+    const globals = event.detail?.globals;
+    if (globals && Object.hasOwn(globals, 'widgetState')) restore(globals.widgetState);
+  });
+  restore(window.openai?.widgetState);
+})();
+</script>

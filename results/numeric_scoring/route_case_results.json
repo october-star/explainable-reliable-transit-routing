@@ -1,0 +1,65 @@
+{
+  "source": "outputs/transfer_tradeoff_examples/20260917/slide_examples.md",
+  "source_section": "Example 2 · earliest departure 2026-09-17T08:00:00+02:00",
+  "routes": [
+    {
+      "route_id": "A",
+      "travel_time_minutes": 121,
+      "planned_slack_seconds": 360,
+      "station": "Bern",
+      "predicted_risk": 0.012833229315852495,
+      "prediction_supported": true,
+      "predicted_reliability": 0.9871667706841475
+    },
+    {
+      "route_id": "B",
+      "travel_time_minutes": 125,
+      "planned_slack_seconds": 1680,
+      "station": "Olten",
+      "predicted_risk": 0.0010901097160742933,
+      "prediction_supported": true,
+      "predicted_reliability": 0.9989098902839257
+    }
+  ],
+  "profiles": [
+    {
+      "profile": "time_first",
+      "preference_lambda": 1.0,
+      "costs": {
+        "A": 122.28332293158525,
+        "B": 125.10901097160743
+      },
+      "recommendation": "A",
+      "cost_gap_b_minus_a": 2.825688040022186
+    },
+    {
+      "profile": "balanced",
+      "preference_lambda": 3.0,
+      "costs": {
+        "A": 124.84996879475575,
+        "B": 125.32703291482228
+      },
+      "recommendation": "A",
+      "cost_gap_b_minus_a": 0.47706412006652954
+    },
+    {
+      "profile": "reliability_first",
+      "preference_lambda": 5.0,
+      "costs": {
+        "A": 127.41661465792625,
+        "B": 125.54505485803715
+      },
+      "recommendation": "B",
+      "cost_gap_b_minus_a": -1.8715597998890985
+    }
+  ],
+  "break_even_lambda": 3.406249903199104,
+  "time_gap_minutes": 4,
+  "risk_gap_pp": 1.1743119599778202,
+  "pareto_dominated": {
+    "A": false,
+    "B": false
+  },
+  "b0_recommendation": "A",
+  "b1_recommendation": "B"
+}

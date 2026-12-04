@@ -1,0 +1,169 @@
+{
+  "version": "timing-shortfall-v1",
+  "input": "data/processed/historical_transfers_20261012_20261122.parquet",
+  "dataset_sha256": "e405a189ed07768916e79b73fcf8281ad7aff7e6d6e5c6d98f46fab64a58efef",
+  "config_sha256": "43b5acea98add9c0defdef6cbf5be40405a694ad8dbb76b815f9ea25ef1be42d",
+  "scheduled": 7843,
+  "label_counts": {
+    "feasible": 7273,
+    "insufficient_time": 118,
+    "cancelled": 116,
+    "unknown": 336
+  },
+  "labelled": 7391,
+  "timing_infeasible": 118,
+  "splits": [
+    {
+      "split": "train",
+      "start": "2026-10-12",
+      "end": "2026-11-08",
+      "operating_days": 28,
+      "scheduled": 5565,
+      "matched": 5382,
+      "labelled": 5265,
+      "feasible": 5184,
+      "insufficient_time": 81,
+      "cancelled": 94,
+      "unknown": 206
+    },
+    {
+      "split": "validation",
+      "start": "2026-11-09",
+      "end": "2026-11-15",
+      "operating_days": 7,
+      "scheduled": 1139,
+      "matched": 1015,
+      "labelled": 1002,
+      "feasible": 979,
+      "insufficient_time": 23,
+      "cancelled": 8,
+      "unknown": 129
+    },
+    {
+      "split": "test",
+      "start": "2026-11-16",
+      "end": "2026-11-22",
+      "operating_days": 7,
+      "scheduled": 1139,
+      "matched": 1139,
+      "labelled": 1124,
+      "feasible": 1110,
+      "insufficient_time": 14,
+      "cancelled": 14,
+      "unknown": 1
+    }
+  ],
+  "training_delay_summary": {
+    "Bern": {
+      "n": 1843,
+      "operating_days": 28,
+      "infeasible": 5,
+      "mean_net_delay_seconds": -46.403147042864894,
+      "p05_net_delay_seconds": -178.89999999999998,
+      "median_net_delay_seconds": -56.0,
+      "p95_net_delay_seconds": 86.89999999999986,
+      "p99_net_delay_seconds": 241.63999999999942,
+      "arrival_departure_delay_correlation": 0.3322071443622856,
+      "slack_bins": [
+        {
+          "lower_slack_seconds": 300,
+          "upper_slack_seconds": 600,
+          "n": 430,
+          "infeasible": 3,
+          "median_net_delay_seconds": -54.5,
+          "p95_net_delay_seconds": 73.54999999999995
+        },
+        {
+          "lower_slack_seconds": 600,
+          "upper_slack_seconds": 1200,
+          "n": 76,
+          "infeasible": 0,
+          "median_net_delay_seconds": 14.5,
+          "p95_net_delay_seconds": 177.0
+        },
+        {
+          "lower_slack_seconds": 1200,
+          "upper_slack_seconds": 1800,
+          "n": 431,
+          "infeasible": 2,
+          "median_net_delay_seconds": -46.0,
+          "p95_net_delay_seconds": 81.0
+        },
+        {
+          "lower_slack_seconds": 1800,
+          "upper_slack_seconds": null,
+          "n": 906,
+          "infeasible": 0,
+          "median_net_delay_seconds": -66.0,
+          "p95_net_delay_seconds": 75.5
+        }
+      ]
+    },
+    "Olten": {
+      "n": 3422,
+      "operating_days": 28,
+      "infeasible": 76,
+      "mean_net_delay_seconds": 11.094681472822911,
+      "p05_net_delay_seconds": -146.0,
+      "median_net_delay_seconds": -13.0,
+      "p95_net_delay_seconds": 266.0,
+      "p99_net_delay_seconds": 610.2699999999995,
+      "arrival_departure_delay_correlation": 0.07622813465748932,
+      "slack_bins": [
+        {
+          "lower_slack_seconds": 0,
+          "upper_slack_seconds": 300,
+          "n": 758,
+          "infeasible": 62,
+          "median_net_delay_seconds": -21.5,
+          "p95_net_delay_seconds": 184.14999999999998
+        },
+        {
+          "lower_slack_seconds": 300,
+          "upper_slack_seconds": 600,
+          "n": 412,
+          "infeasible": 14,
+          "median_net_delay_seconds": 15.5,
+          "p95_net_delay_seconds": 299.79999999999995
+        },
+        {
+          "lower_slack_seconds": 1200,
+          "upper_slack_seconds": 1800,
+          "n": 1062,
+          "infeasible": 0,
+          "median_net_delay_seconds": -22.5,
+          "p95_net_delay_seconds": 262.74999999999966
+        },
+        {
+          "lower_slack_seconds": 1800,
+          "upper_slack_seconds": null,
+          "n": 1190,
+          "infeasible": 0,
+          "median_net_delay_seconds": -9.0,
+          "p95_net_delay_seconds": 291.1999999999998
+        }
+      ]
+    }
+  },
+  "label_equations_verified": 7391,
+  "prediction_features": [
+    "planned_slack_seconds",
+    "station"
+  ],
+  "selected_model": "M2b",
+  "selection_rule": "validation Brier, then log loss, then frozen candidate order",
+  "numeric_log_loss_clip": 1e-06,
+  "operating_day_bootstrap": {
+    "draws": 1000,
+    "seed": 42
+  },
+  "libraries": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "pyarrow": "21.0.0",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.5.1",
+    "matplotlib": "3.9.2",
+    "PyYAML": "6.0.1"
+  }
+}

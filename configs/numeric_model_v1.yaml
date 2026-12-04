@@ -1,0 +1,23 @@
+version: numeric-route-scoring-v1
+test_start: '2026-11-16'
+test_end: '2026-11-22'
+history: data/processed/historical_transfers_20261012_20261122.parquet
+history_sha256: e405a189ed07768916e79b73fcf8281ad7aff7e6d6e5c6d98f46fab64a58efef
+risk_artifact: results/risk_estimation/model_v1.json
+risk_artifact_sha256: ec631212947a31b26937c31d8c856d575eb718a59761bc87a15121dc5b1387a3
+risk_variant: M2b
+route_cases: results/risk_estimation/route_case_predictions.json
+request_grid:
+  start: '06:00:00'
+  end_inclusive: '21:00:00'
+  step_seconds: 60
+  departure_window_seconds: 3600
+preference_profiles:
+  time_first: 1.0
+  balanced: 3.0
+  reliability_first: 5.0
+sensitivity:
+  start: 0.0
+  stop: 10.0
+  step: 0.25
+cost_tie_tolerance_minutes: 1.0e-9

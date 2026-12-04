@@ -1,0 +1,340 @@
+{
+  "source": "outputs/transfer_tradeoff_examples/20260917/slide_examples.md",
+  "source_section": "Example 2 · earliest departure 2026-09-17T08:00:00+02:00",
+  "routes": [
+    {
+      "route_id": "A",
+      "travel_time_minutes": 121,
+      "planned_slack_seconds": 360,
+      "station": "Bern",
+      "predicted_risk": 0.012833229315852495,
+      "prediction_supported": true,
+      "predicted_reliability": 0.9871667706841475
+    },
+    {
+      "route_id": "B",
+      "travel_time_minutes": 125,
+      "planned_slack_seconds": 1680,
+      "station": "Olten",
+      "predicted_risk": 0.0010901097160742933,
+      "prediction_supported": true,
+      "predicted_reliability": 0.9989098902839257
+    }
+  ],
+  "profiles": [
+    {
+      "profile": "time_first",
+      "preference_lambda": 1.0,
+      "costs": {
+        "A": 122.28332293158525,
+        "B": 125.10901097160743
+      },
+      "recommendation": "A",
+      "cost_gap_b_minus_a": 2.825688040022186
+    },
+    {
+      "profile": "balanced",
+      "preference_lambda": 3.0,
+      "costs": {
+        "A": 124.84996879475575,
+        "B": 125.32703291482228
+      },
+      "recommendation": "A",
+      "cost_gap_b_minus_a": 0.47706412006652954
+    },
+    {
+      "profile": "reliability_first",
+      "preference_lambda": 5.0,
+      "costs": {
+        "A": 127.41661465792625,
+        "B": 125.54505485803715
+      },
+      "recommendation": "B",
+      "cost_gap_b_minus_a": -1.8715597998890985
+    }
+  ],
+  "break_even_lambda": 3.406249903199104,
+  "time_gap_minutes": 4,
+  "risk_gap_pp": 1.1743119599778202,
+  "pareto_dominated": {
+    "A": false,
+    "B": false
+  },
+  "b0_recommendation": "A",
+  "b1_recommendation": "B",
+  "fuzzy_profiles": [
+    {
+      "profile": "time_first",
+      "reliability_preference": 0.0,
+      "preference_memberships": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "routes": {
+        "A": {
+          "score": 94.777847122765,
+          "crisp_score": 90.0,
+          "active_rules": [
+            {
+              "rule_id": "R01",
+              "terms": [
+                "Short",
+                "Low",
+                "Time-first"
+              ],
+              "strength": 0.4777847122765004,
+              "consequent": 100.0,
+              "contribution": 47.77847122765004
+            },
+            {
+              "rule_id": "R02",
+              "terms": [
+                "Short",
+                "Medium",
+                "Time-first"
+              ],
+              "strength": 0.5222152877234996,
+              "consequent": 90.0,
+              "contribution": 46.99937589511496
+            }
+          ]
+        },
+        "B": {
+          "score": 80.0,
+          "crisp_score": 75.0,
+          "active_rules": [
+            {
+              "rule_id": "R01",
+              "terms": [
+                "Short",
+                "Low",
+                "Time-first"
+              ],
+              "strength": 0.2,
+              "consequent": 100.0,
+              "contribution": 20.0
+            },
+            {
+              "rule_id": "R04",
+              "terms": [
+                "Moderate",
+                "Low",
+                "Time-first"
+              ],
+              "strength": 0.8,
+              "consequent": 75.0,
+              "contribution": 60.0
+            }
+          ]
+        }
+      },
+      "fuzzy_recommendation": "A",
+      "crisp_recommendation": "A",
+      "numeric_recommendation": "A",
+      "parameter_settings_that_change_winner": []
+    },
+    {
+      "profile": "balanced",
+      "reliability_preference": 0.5,
+      "preference_memberships": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "routes": {
+        "A": {
+          "score": 86.9446178069125,
+          "crisp_score": 75.0,
+          "active_rules": [
+            {
+              "rule_id": "R10",
+              "terms": [
+                "Short",
+                "Low",
+                "Balanced"
+              ],
+              "strength": 0.4777847122765004,
+              "consequent": 100.0,
+              "contribution": 47.77847122765004
+            },
+            {
+              "rule_id": "R11",
+              "terms": [
+                "Short",
+                "Medium",
+                "Balanced"
+              ],
+              "strength": 0.5222152877234996,
+              "consequent": 75.0,
+              "contribution": 39.16614657926247
+            }
+          ]
+        },
+        "B": {
+          "score": 88.0,
+          "crisp_score": 85.0,
+          "active_rules": [
+            {
+              "rule_id": "R10",
+              "terms": [
+                "Short",
+                "Low",
+                "Balanced"
+              ],
+              "strength": 0.2,
+              "consequent": 100.0,
+              "contribution": 20.0
+            },
+            {
+              "rule_id": "R13",
+              "terms": [
+                "Moderate",
+                "Low",
+                "Balanced"
+              ],
+              "strength": 0.8,
+              "consequent": 85.0,
+              "contribution": 68.0
+            }
+          ]
+        }
+      },
+      "fuzzy_recommendation": "B",
+      "crisp_recommendation": "B",
+      "numeric_recommendation": "A",
+      "margin_b_minus_a": 1.055382193087496,
+      "parameter_settings_that_change_winner": [
+        {
+          "kind": "membership",
+          "parameter": "additional_time_minutes[1]",
+          "default_value": 5.0,
+          "perturbed_value": 3.0
+        },
+        {
+          "kind": "membership",
+          "parameter": "risk_percent[0]",
+          "default_value": 0.5,
+          "perturbed_value": 1.0
+        },
+        {
+          "kind": "membership",
+          "parameter": "risk_percent[1]",
+          "default_value": 2.0,
+          "perturbed_value": 3.0
+        },
+        {
+          "kind": "rule",
+          "parameter": "R11",
+          "default_value": 75.0,
+          "perturbed_value": 80.0
+        },
+        {
+          "kind": "rule",
+          "parameter": "R13",
+          "default_value": 85.0,
+          "perturbed_value": 80.0
+        }
+      ]
+    },
+    {
+      "profile": "reliability_first",
+      "reliability_preference": 1.0,
+      "preference_memberships": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "routes": {
+        "A": {
+          "score": 79.11138849106001,
+          "crisp_score": 60.0,
+          "active_rules": [
+            {
+              "rule_id": "R19",
+              "terms": [
+                "Short",
+                "Low",
+                "Reliability-first"
+              ],
+              "strength": 0.4777847122765004,
+              "consequent": 100.0,
+              "contribution": 47.77847122765004
+            },
+            {
+              "rule_id": "R20",
+              "terms": [
+                "Short",
+                "Medium",
+                "Reliability-first"
+              ],
+              "strength": 0.5222152877234996,
+              "consequent": 60.0,
+              "contribution": 31.332917263409975
+            }
+          ]
+        },
+        "B": {
+          "score": 93.60000000000001,
+          "crisp_score": 92.0,
+          "active_rules": [
+            {
+              "rule_id": "R19",
+              "terms": [
+                "Short",
+                "Low",
+                "Reliability-first"
+              ],
+              "strength": 0.2,
+              "consequent": 100.0,
+              "contribution": 20.0
+            },
+            {
+              "rule_id": "R22",
+              "terms": [
+                "Moderate",
+                "Low",
+                "Reliability-first"
+              ],
+              "strength": 0.8,
+              "consequent": 92.0,
+              "contribution": 73.60000000000001
+            }
+          ]
+        }
+      },
+      "fuzzy_recommendation": "B",
+      "crisp_recommendation": "B",
+      "numeric_recommendation": "B",
+      "parameter_settings_that_change_winner": []
+    }
+  ],
+  "memberships": {
+    "A": {
+      "additional_time_minutes": 0,
+      "time": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "risk": [
+        0.4777847122765004,
+        0.5222152877234996,
+        0.0
+      ]
+    },
+    "B": {
+      "additional_time_minutes": 4,
+      "time": [
+        0.2,
+        0.8,
+        0.0
+      ],
+      "risk": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+}
