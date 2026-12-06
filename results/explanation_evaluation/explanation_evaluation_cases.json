@@ -1,0 +1,1302 @@
+{
+  "risk_definition": "Estimated risk is the model's chance of having too little transfer time under the standard station requirement, assuming trains run. It excludes cancellations and does not estimate risk for your personal buffer. Planned spare time is the scheduled time left after the standard station requirement.",
+  "versions": {
+    "V1": [
+      {
+        "case_id": "C01",
+        "condition": "E0"
+      },
+      {
+        "case_id": "C02",
+        "condition": "E1"
+      },
+      {
+        "case_id": "C06",
+        "condition": "E2"
+      },
+      {
+        "case_id": "C03",
+        "condition": "E2"
+      },
+      {
+        "case_id": "C05",
+        "condition": "E1"
+      },
+      {
+        "case_id": "C04",
+        "condition": "E0"
+      }
+    ],
+    "V2": [
+      {
+        "case_id": "C02",
+        "condition": "E2"
+      },
+      {
+        "case_id": "C03",
+        "condition": "E0"
+      },
+      {
+        "case_id": "C01",
+        "condition": "E1"
+      },
+      {
+        "case_id": "C04",
+        "condition": "E1"
+      },
+      {
+        "case_id": "C06",
+        "condition": "E0"
+      },
+      {
+        "case_id": "C05",
+        "condition": "E2"
+      }
+    ],
+    "V3": [
+      {
+        "case_id": "C03",
+        "condition": "E1"
+      },
+      {
+        "case_id": "C04",
+        "condition": "E2"
+      },
+      {
+        "case_id": "C02",
+        "condition": "E0"
+      },
+      {
+        "case_id": "C05",
+        "condition": "E0"
+      },
+      {
+        "case_id": "C01",
+        "condition": "E2"
+      },
+      {
+        "case_id": "C06",
+        "condition": "E1"
+      }
+    ],
+    "V4": [
+      {
+        "case_id": "C04",
+        "condition": "E0"
+      },
+      {
+        "case_id": "C05",
+        "condition": "E1"
+      },
+      {
+        "case_id": "C03",
+        "condition": "E2"
+      },
+      {
+        "case_id": "C06",
+        "condition": "E2"
+      },
+      {
+        "case_id": "C02",
+        "condition": "E1"
+      },
+      {
+        "case_id": "C01",
+        "condition": "E0"
+      }
+    ],
+    "V5": [
+      {
+        "case_id": "C05",
+        "condition": "E2"
+      },
+      {
+        "case_id": "C06",
+        "condition": "E0"
+      },
+      {
+        "case_id": "C04",
+        "condition": "E1"
+      },
+      {
+        "case_id": "C01",
+        "condition": "E1"
+      },
+      {
+        "case_id": "C03",
+        "condition": "E0"
+      },
+      {
+        "case_id": "C02",
+        "condition": "E2"
+      }
+    ],
+    "V6": [
+      {
+        "case_id": "C06",
+        "condition": "E1"
+      },
+      {
+        "case_id": "C01",
+        "condition": "E2"
+      },
+      {
+        "case_id": "C05",
+        "condition": "E0"
+      },
+      {
+        "case_id": "C02",
+        "condition": "E0"
+      },
+      {
+        "case_id": "C04",
+        "condition": "E2"
+      },
+      {
+        "case_id": "C03",
+        "condition": "E1"
+      }
+    ]
+  },
+  "cases": [
+    {
+      "id": "C01",
+      "focus": "Clear travel-time and risk trade-off",
+      "source": {
+        "type": "archived_case",
+        "path": "results/numeric_scoring/route_case_results.json",
+        "section": "Example 2 · earliest departure 2026-09-17T08:00:00+02:00"
+      },
+      "preference": "reliability_first",
+      "model": "F1",
+      "context": null,
+      "alpha": 0,
+      "score_tolerance": 1e-09,
+      "passenger_brief": "You place a high priority on a reliable transfer.",
+      "status": "scored",
+      "recommendation": "B",
+      "routes": [
+        {
+          "route": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "slack_minutes": 6.0,
+          "predicted_risk": 0.012833229315852495,
+          "eligible": true,
+          "additional_minutes": 0.0,
+          "score": 79.11138849106001,
+          "time_memberships": {
+            "Short": 1.0,
+            "Moderate": 0.0,
+            "Long": 0.0
+          },
+          "risk_memberships": {
+            "Low": 0.4777847122765004,
+            "Medium": 0.5222152877234996,
+            "High": 0.0
+          },
+          "preference_memberships": {
+            "Time-first": 0.0,
+            "Balanced": 0.0,
+            "Reliability-first": 1.0
+          },
+          "active_rules": [
+            {
+              "rule": "R19",
+              "terms": [
+                "Short",
+                "Low",
+                "Reliability-first"
+              ],
+              "strength": 0.4777847122765004,
+              "consequent": 100.0,
+              "contribution": 47.77847122765004
+            },
+            {
+              "rule": "R20",
+              "terms": [
+                "Short",
+                "Medium",
+                "Reliability-first"
+              ],
+              "strength": 0.5222152877234996,
+              "consequent": 60.0,
+              "contribution": 31.332917263409975
+            }
+          ],
+          "f1_score": 79.11138849106001
+        },
+        {
+          "route": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "slack_minutes": 28.0,
+          "predicted_risk": 0.0010901097160742933,
+          "eligible": true,
+          "additional_minutes": 4.0,
+          "score": 93.60000000000001,
+          "time_memberships": {
+            "Short": 0.2,
+            "Moderate": 0.8,
+            "Long": 0.0
+          },
+          "risk_memberships": {
+            "Low": 1.0,
+            "Medium": 0.0,
+            "High": 0.0
+          },
+          "preference_memberships": {
+            "Time-first": 0.0,
+            "Balanced": 0.0,
+            "Reliability-first": 1.0
+          },
+          "active_rules": [
+            {
+              "rule": "R19",
+              "terms": [
+                "Short",
+                "Low",
+                "Reliability-first"
+              ],
+              "strength": 0.2,
+              "consequent": 100.0,
+              "contribution": 20.0
+            },
+            {
+              "rule": "R22",
+              "terms": [
+                "Moderate",
+                "Low",
+                "Reliability-first"
+              ],
+              "strength": 0.8,
+              "consequent": 92.0,
+              "contribution": 73.60000000000001
+            }
+          ],
+          "f1_score": 93.60000000000001
+        }
+      ],
+      "contrast": {
+        "compared_with": "A",
+        "travel_time_minutes": 4,
+        "slack_minutes": 22.0,
+        "risk_pp": -1.1743119599778202,
+        "risk_relative_percent": -91.50556972649343,
+        "score_gap": 14.488611508939996,
+        "rule_contribution_deltas": {
+          "R19": -27.778471227650037,
+          "R20": -31.332917263409975,
+          "R22": 73.60000000000001
+        },
+        "comfort_score_delta": 0
+      },
+      "explanations": {
+        "E0": "125 min total · 0.109% estimated risk · 28 min planned spare time. Change vs. A: +4 min · -1.174 pp risk · +22 min spare.",
+        "E1": "Compared with Route A, this route takes 4 minutes longer and its estimated risk is lower. The lower estimate suits your preference for a reliable transfer.",
+        "E2": "The model describes the added time as mostly moderate with some short and the estimated risk as low. The reliability-first rules give this combination a higher fit."
+      },
+      "contrastive_explanation": "Route B versus Route A has +4 minutes of travel, +22 minutes of planned spare time and -1.174 percentage points of estimated timing risk. The suitability score difference is +14.489 points. The largest positive difference is from R22 (+73.600 points). The largest offset is from R20 (-31.333 points).",
+      "questions": {
+        "risk": {
+          "prompt": "Which route has the lower estimated timing risk?",
+          "options": {
+            "a": "Route B",
+            "b": "Route A",
+            "c": "They have equal estimates",
+            "d": "Not sure"
+          },
+          "key": "a"
+        },
+        "tradeoff": {
+          "prompt": "What does choosing Route B instead of Route A change?",
+          "options": {
+            "a": "It adds 22 minutes and lowers the estimated risk.",
+            "b": "It saves 4 minutes and raises the estimated risk.",
+            "c": "It adds 4 minutes and lowers the estimated risk.",
+            "d": "Not sure"
+          },
+          "key": "c"
+        },
+        "preference": {
+          "prompt": "Why could Route B suit this reliability-first passenger?",
+          "options": {
+            "a": "Route B eliminates transfer disruptions.",
+            "b": "The estimated risk is lower and the extra time is small.",
+            "c": "Route B is the fastest listed route.",
+            "d": "Not sure"
+          },
+          "key": "b"
+        },
+        "uncertainty": {
+          "prompt": "Does a low estimate guarantee that the transfer will succeed?",
+          "options": {
+            "a": "No. It estimates one way a transfer can fail.",
+            "b": "Yes, if the estimate is below 1%.",
+            "c": "Yes, if the planned spare time is above the standard minimum.",
+            "d": "Not sure"
+          },
+          "key": "a"
+        }
+      }
+    },
+    {
+      "id": "C02",
+      "focus": "Close risk estimates",
+      "source": {
+        "type": "archived_routes",
+        "path": "results/numeric_scoring/candidate_routes.parquet",
+        "request": "20261116-W3600-024780",
+        "route_ids": {
+          "A": "20261116-aba1c59fcfd99d1f4c75",
+          "B": "20261116-8c60f6357da2b061b890"
+        },
+        "experiment_b_profile": null
+      },
+      "preference": "reliability_first",
+      "model": "F1",
+      "context": null,
+      "alpha": 0,
+      "score_tolerance": 1e-09,
+      "passenger_brief": "You place a high priority on a reliable transfer.",
+      "status": "scored",
+      "recommendation": "A",
+      "routes": [
+        {
+          "route": "A",
+          "station": "Bern",
+          "travel_time_minutes": 128.0,
+          "slack_minutes": 24.0,
+          "predicted_risk": 0.0006186692631612651,
+          "eligible": true,
+          "additional_minutes": 0.0,
+          "score": 100.0,
+          "time_memberships": {
+            "Short": 1.0,
+            "Moderate": 0.0,
+            "Long": 0.0
+          },
+          "risk_memberships": {
+            "Low": 1.0,
+            "Medium": 0.0,
+            "High": 0.0
+          },
+          "preference_memberships": {
+            "Time-first": 0.0,
+            "Balanced": 0.0,
+            "Reliability-first": 1.0
+          },
+          "active_rules": [
+            {
+              "rule": "R19",
+              "terms": [
+                "Short",
+                "Low",
+                "Reliability-first"
+              ],
+              "strength": 1.0,
+              "consequent": 100.0,
+              "contribution": 100.0
+            }
+          ],
+          "f1_score": 100.0
+        },
+        {
+          "route": "B",
+          "station": "Olten",
+          "travel_time_minutes": 132.0,
+          "slack_minutes": 28.0,
+          "predicted_risk": 0.0010901097160742933,
+          "eligible": true,
+          "additional_minutes": 4.0,
+          "score": 93.60000000000001,
+          "time_memberships": {
+            "Short": 0.2,
+            "Moderate": 0.8,
+            "Long": 0.0
+          },
+          "risk_memberships": {
+            "Low": 1.0,
+            "Medium": 0.0,
+            "High": 0.0
+          },
+          "preference_memberships": {
+            "Time-first": 0.0,
+            "Balanced": 0.0,
+            "Reliability-first": 1.0
+          },
+          "active_rules": [
+            {
+              "rule": "R19",
+              "terms": [
+                "Short",
+                "Low",
+                "Reliability-first"
+              ],
+              "strength": 0.2,
+              "consequent": 100.0,
+              "contribution": 20.0
+            },
+            {
+              "rule": "R22",
+              "terms": [
+                "Moderate",
+                "Low",
+                "Reliability-first"
+              ],
+              "strength": 0.8,
+              "consequent": 92.0,
+              "contribution": 73.60000000000001
+            }
+          ],
+          "f1_score": 93.60000000000001
+        }
+      ],
+      "contrast": {
+        "compared_with": "B",
+        "travel_time_minutes": -4.0,
+        "slack_minutes": -4.0,
+        "risk_pp": -0.04714404529130282,
+        "risk_relative_percent": -43.247064580873676,
+        "score_gap": 6.3999999999999915,
+        "rule_contribution_deltas": {
+          "R19": 80.0,
+          "R22": -73.60000000000001
+        },
+        "comfort_score_delta": 0
+      },
+      "explanations": {
+        "E0": "128 min total · 0.062% estimated risk · 24 min planned spare time. Change vs. B: -4 min · -0.047 pp risk · -4 min spare.",
+        "E1": "Compared with Route B, this route takes 4 minutes less and its estimated risk is slightly lower. The lower estimate suits your preference for a reliable transfer.",
+        "E2": "The model describes the added time as short and the estimated risk as low. Both risks have the same model categories. The reliability-first rules favor the shorter trip."
+      },
+      "contrastive_explanation": "Route A versus Route B has -4 minutes of travel, -4 minutes of planned spare time and -0.047 percentage points of estimated timing risk. The suitability score difference is +6.400 points. The largest positive difference is from R19 (+80.000 points). The largest offset is from R22 (-73.600 points).",
+      "questions": {
+        "risk": {
+          "prompt": "Which route has the lower estimated timing risk?",
+          "options": {
+            "a": "Route B",
+            "b": "They have equal estimates",
+            "c": "Route A",
+            "d": "Not sure"
+          },
+          "key": "c"
+        },
+        "tradeoff": {
+          "prompt": "How do the two listed routes compare?",
+          "options": {
+            "a": "A is 4 minutes faster and has a slightly higher estimated risk.",
+            "b": "A is 4 minutes faster and has a slightly lower estimated risk.",
+            "c": "A is 4 minutes slower and has a much lower estimated risk.",
+            "d": "Not sure"
+          },
+          "key": "b"
+        },
+        "preference": {
+          "prompt": "Why does Route A suit the stated reliability preference?",
+          "options": {
+            "a": "Its estimated risk is lower, even though the two risk estimates are close.",
+            "b": "Its planned spare time is larger, so the estimated risk is higher.",
+            "c": "Its estimated risk is exactly the same as Route B's.",
+            "d": "Not sure"
+          },
+          "key": "a"
+        },
+        "uncertainty": {
+          "prompt": "Does a low estimate guarantee that the transfer will succeed?",
+          "options": {
+            "a": "Yes, if the estimate is below 1%.",
+            "b": "Yes, if the planned spare time is above the standard minimum.",
+            "c": "No. It estimates one way a transfer can fail.",
+            "d": "Not sure"
+          },
+          "key": "c"
+        }
+      }
+    },
+    {
+      "id": "C03",
+      "focus": "A few extra minutes for a lower estimate",
+      "source": {
+        "type": "archived_routes",
+        "path": "results/numeric_scoring/candidate_routes.parquet",
+        "request": "20261116-W3600-021600",
+        "route_ids": {
+          "A": "20261116-5acb0d854894baa0d62f",
+          "B": "20261116-6cf0ef55084b697263b1"
+        },
+        "experiment_b_profile": null
+      },
+      "preference": "reliability_first",
+      "model": "F1",
+      "context": null,
+      "alpha": 0,
+      "score_tolerance": 1e-09,
+      "passenger_brief": "You place a high priority on a reliable transfer.",
+      "status": "scored",
+      "recommendation": "B",
+      "routes": [
+        {
+          "route": "A",
+          "station": "Olten",
+          "travel_time_minutes": 115.0,
+          "slack_minutes": 4.0,
+          "predicted_risk": 0.05946692243680809,
+          "eligible": true,
+          "additional_minutes": 0.0,
+          "score": 10.0,
+          "time_memberships": {
+            "Short": 1.0,
+            "Moderate": 0.0,
+            "Long": 0.0
+          },
+          "risk_memberships": {
+            "Low": 0.0,
+            "Medium": 0.0,
+            "High": 1.0
+          },
+          "preference_memberships": {
+            "Time-first": 0.0,
+            "Balanced": 0.0,
+            "Reliability-first": 1.0
+          },
+          "active_rules": [
+            {
+              "rule": "R21",
+              "terms": [
+                "Short",
+                "High",
+                "Reliability-first"
+              ],
+              "strength": 1.0,
+              "consequent": 10.0,
+              "contribution": 10.0
+            }
+          ],
+          "f1_score": 10.0
+        },
+        {
+          "route": "B",
+          "station": "Bern",
+          "travel_time_minutes": 121.0,
+          "slack_minutes": 10.0,
+          "predicted_risk": 0.006565358985741563,
+          "eligible": true,
+          "additional_minutes": 6.0,
+          "score": 84.75002321477785,
+          "time_memberships": {
+            "Short": 0.0,
+            "Moderate": 0.9,
+            "Long": 0.1
+          },
+          "risk_memberships": {
+            "Low": 0.8956427342838958,
+            "Medium": 0.10435726571610415,
+            "High": 0.0
+          },
+          "preference_memberships": {
+            "Time-first": 0.0,
+            "Balanced": 0.0,
+            "Reliability-first": 1.0
+          },
+          "active_rules": [
+            {
+              "rule": "R22",
+              "terms": [
+                "Moderate",
+                "Low",
+                "Reliability-first"
+              ],
+              "strength": 0.8060784608555063,
+              "consequent": 92.0,
+              "contribution": 74.15921839870657
+            },
+            {
+              "rule": "R23",
+              "terms": [
+                "Moderate",
+                "Medium",
+                "Reliability-first"
+              ],
+              "strength": 0.09392153914449373,
+              "consequent": 48.0,
+              "contribution": 4.508233878935699
+            },
+            {
+              "rule": "R25",
+              "terms": [
+                "Long",
+                "Low",
+                "Reliability-first"
+              ],
+              "strength": 0.08956427342838959,
+              "consequent": 65.0,
+              "contribution": 5.821677772845323
+            },
+            {
+              "rule": "R26",
+              "terms": [
+                "Long",
+                "Medium",
+                "Reliability-first"
+              ],
+              "strength": 0.010435726571610416,
+              "consequent": 25.0,
+              "contribution": 0.2608931642902604
+            }
+          ],
+          "f1_score": 84.75002321477785
+        }
+      ],
+      "contrast": {
+        "compared_with": "A",
+        "travel_time_minutes": 6.0,
+        "slack_minutes": 6.0,
+        "risk_pp": -5.290156345106652,
+        "risk_relative_percent": -88.95964560345598,
+        "score_gap": 74.75002321477785,
+        "rule_contribution_deltas": {
+          "R21": -10.0,
+          "R22": 74.15921839870657,
+          "R23": 4.508233878935699,
+          "R25": 5.821677772845323,
+          "R26": 0.2608931642902604
+        },
+        "comfort_score_delta": 0
+      },
+      "explanations": {
+        "E0": "121 min total · 0.657% estimated risk · 10 min planned spare time. Change vs. A: +6 min · -5.290 pp risk · +6 min spare.",
+        "E1": "Compared with Route A, this route takes 6 minutes longer and its estimated risk is lower. The lower estimate suits your preference for a reliable transfer.",
+        "E2": "The model describes the added time as mostly moderate with some long and the estimated risk as mostly low with some medium. The reliability-first rules give this combination a higher fit."
+      },
+      "contrastive_explanation": "Route B versus Route A has +6 minutes of travel, +6 minutes of planned spare time and -5.290 percentage points of estimated timing risk. The suitability score difference is +74.750 points. The largest positive difference is from R22 (+74.159 points). The largest offset is from R21 (-10.000 points).",
+      "questions": {
+        "risk": {
+          "prompt": "Which route has the lower estimated timing risk?",
+          "options": {
+            "a": "They have equal estimates",
+            "b": "Route B",
+            "c": "Route A",
+            "d": "Not sure"
+          },
+          "key": "b"
+        },
+        "tradeoff": {
+          "prompt": "What trade-off would you make by choosing Route B?",
+          "options": {
+            "a": "Spend 6 more minutes to get a lower estimated risk.",
+            "b": "Spend 10 more minutes to get a lower estimated risk.",
+            "c": "Save 6 minutes and accept a higher estimated risk.",
+            "d": "Not sure"
+          },
+          "key": "a"
+        },
+        "preference": {
+          "prompt": "Why might the passenger accept Route B's travel time?",
+          "options": {
+            "a": "They prioritize travel time and Route B is faster.",
+            "b": "They require a guaranteed connection and Route B provides one.",
+            "c": "They prioritize reliability and Route B has a lower estimated risk.",
+            "d": "Not sure"
+          },
+          "key": "c"
+        },
+        "uncertainty": {
+          "prompt": "Does a low estimate guarantee that the transfer will succeed?",
+          "options": {
+            "a": "Yes, if the planned spare time is above the standard minimum.",
+            "b": "No. It estimates one way a transfer can fail.",
+            "c": "Yes, if the estimate is below 1%.",
+            "d": "Not sure"
+          },
+          "key": "b"
+        }
+      }
+    },
+    {
+      "id": "C04",
+      "focus": "Heavy luggage",
+      "source": {
+        "type": "simulation_on_archived_routes",
+        "path": "results/numeric_scoring/candidate_routes.parquet",
+        "request": "20261117-W3600-022620",
+        "route_ids": {
+          "A": "20261117-09fff069c037d7d5a758",
+          "B": "20261117-a702b7c4048ed7bb04ef"
+        },
+        "experiment_b_profile": "P2"
+      },
+      "preference": "balanced",
+      "model": "F2",
+      "context": {
+        "name": "Heavy Luggage",
+        "h_minutes": 3,
+        "c_minutes": 10,
+        "D_minutes": null
+      },
+      "alpha": 0.2,
+      "score_tolerance": 1e-09,
+      "passenger_brief": "You give travel time and reliability balanced importance. You are carrying a large suitcase. You need at least 3 minutes of planned spare time and would prefer 10 minutes.",
+      "status": "scored",
+      "recommendation": "A",
+      "routes": [
+        {
+          "route": "A",
+          "station": "Bern",
+          "travel_time_minutes": 164.0,
+          "slack_minutes": 24.0,
+          "predicted_risk": 0.0006186692631612651,
+          "eligible": true,
+          "additional_minutes": 6.0,
+          "score": 84.8,
+          "time_memberships": {
+            "Short": 0.0,
+            "Moderate": 0.9,
+            "Long": 0.1
+          },
+          "risk_memberships": {
+            "Low": 1.0,
+            "Medium": 0.0,
+            "High": 0.0
+          },
+          "preference_memberships": {
+            "Time-first": 0.0,
+            "Balanced": 1.0,
+            "Reliability-first": 0.0
+          },
+          "active_rules": [
+            {
+              "rule": "R13",
+              "terms": [
+                "Moderate",
+                "Low",
+                "Balanced"
+              ],
+              "strength": 0.9,
+              "consequent": 85.0,
+              "contribution": 76.5
+            },
+            {
+              "rule": "R16",
+              "terms": [
+                "Long",
+                "Low",
+                "Balanced"
+              ],
+              "strength": 0.1,
+              "consequent": 45.0,
+              "contribution": 4.5
+            }
+          ],
+          "f1_score": 81.0,
+          "meets_minimum": true,
+          "within_budget": true,
+          "comfort_membership": 1.0,
+          "comfort_term": "Comfortable",
+          "personal_slack_minutes": 21.0
+        },
+        {
+          "route": "B",
+          "station": "Olten",
+          "travel_time_minutes": 158.0,
+          "slack_minutes": 4.0,
+          "predicted_risk": 0.05946692243680809,
+          "eligible": true,
+          "additional_minutes": 0.0,
+          "score": 30.857142857142858,
+          "time_memberships": {
+            "Short": 1.0,
+            "Moderate": 0.0,
+            "Long": 0.0
+          },
+          "risk_memberships": {
+            "Low": 0.0,
+            "Medium": 0.0,
+            "High": 1.0
+          },
+          "preference_memberships": {
+            "Time-first": 0.0,
+            "Balanced": 1.0,
+            "Reliability-first": 0.0
+          },
+          "active_rules": [
+            {
+              "rule": "R12",
+              "terms": [
+                "Short",
+                "High",
+                "Balanced"
+              ],
+              "strength": 1.0,
+              "consequent": 35.0,
+              "contribution": 35.0
+            }
+          ],
+          "f1_score": 35.0,
+          "meets_minimum": true,
+          "within_budget": true,
+          "comfort_membership": 0.14285714285714285,
+          "comfort_term": "Tight",
+          "personal_slack_minutes": 1.0
+        }
+      ],
+      "contrast": {
+        "compared_with": "B",
+        "travel_time_minutes": 6.0,
+        "slack_minutes": 20.0,
+        "risk_pp": -5.884825317364682,
+        "risk_relative_percent": -98.95964136395541,
+        "score_gap": 53.942857142857136,
+        "rule_contribution_deltas": {
+          "R12": -28.0,
+          "R13": 61.2,
+          "R16": 3.6
+        },
+        "comfort_score_delta": 17.142857142857146
+      },
+      "explanations": {
+        "E0": "164 min total · 0.062% estimated risk · 24 min planned spare time. Minimum 3 min · target 10 min. Change vs. B: +6 min · -5.885 pp risk · +20 min spare.",
+        "E1": "Compared with Route B, this route takes 6 minutes longer and its estimated risk is lower. Its planned spare time reaches your preferred transfer buffer.",
+        "E2": "The model describes the added time as mostly moderate with some long and the estimated risk as low. Its comfortable transfer buffer adds to its fit compared with the other route."
+      },
+      "contrastive_explanation": "Route A versus Route B has +6 minutes of travel, +20 minutes of planned spare time and -5.885 percentage points of estimated timing risk. The suitability score difference is +53.943 points. The largest positive difference is from R13 (+61.200 points). The largest offset is from R12 (-28.000 points). The transfer comfort adjustment contributes +17.143 points.",
+      "questions": {
+        "risk": {
+          "prompt": "Which route has the lower estimated timing risk?",
+          "options": {
+            "a": "Route A",
+            "b": "Route B",
+            "c": "They have equal estimates",
+            "d": "Not sure"
+          },
+          "key": "a"
+        },
+        "tradeoff": {
+          "prompt": "What does Route A offer for the longer trip?",
+          "options": {
+            "a": "A lower estimated risk but less planned spare time.",
+            "b": "A shorter trip and enough spare time to reach the comfort target.",
+            "c": "A lower estimated risk and enough spare time to reach the comfort target.",
+            "d": "Not sure"
+          },
+          "key": "c"
+        },
+        "preference": {
+          "prompt": "How do the routes fit the luggage scenario?",
+          "options": {
+            "a": "Both reach the preferred target.",
+            "b": "Both meet the required minimum; only A reaches the preferred target.",
+            "c": "Only A meets the required minimum; both reach the preferred target.",
+            "d": "Not sure"
+          },
+          "key": "b"
+        },
+        "uncertainty": {
+          "prompt": "Does a low estimate guarantee that the transfer will succeed?",
+          "options": {
+            "a": "No. It estimates one way a transfer can fail.",
+            "b": "Yes, if the estimate is below 1%.",
+            "c": "Yes, if the planned spare time is above the standard minimum.",
+            "d": "Not sure"
+          },
+          "key": "a"
+        }
+      }
+    },
+    {
+      "id": "C05",
+      "focus": "Minimum and comfort target",
+      "source": {
+        "type": "simulation_on_archived_routes",
+        "path": "results/numeric_scoring/candidate_routes.parquet",
+        "request": "20261117-W3600-021600",
+        "route_ids": {
+          "A": "20261117-a7b17e20e944626ee694",
+          "B": "20261117-3f2b95197d57da27aecd"
+        },
+        "experiment_b_profile": "P3"
+      },
+      "preference": "balanced",
+      "model": "F2",
+      "context": {
+        "name": "Increased Transfer Needs",
+        "h_minutes": 5,
+        "c_minutes": 15,
+        "D_minutes": null
+      },
+      "alpha": 0.2,
+      "score_tolerance": 1e-09,
+      "passenger_brief": "You give travel time and reliability balanced importance. You need extra time to move between platforms. You need at least 5 minutes of planned spare time and would prefer 15 minutes.",
+      "status": "scored",
+      "recommendation": "B",
+      "routes": [
+        {
+          "route": "A",
+          "station": "Olten",
+          "travel_time_minutes": 115.0,
+          "slack_minutes": 4.0,
+          "predicted_risk": 0.05946692243680809,
+          "eligible": false,
+          "additional_minutes": 0.0,
+          "score": null,
+          "time_memberships": {
+            "Short": 1.0,
+            "Moderate": 0.0,
+            "Long": 0.0
+          },
+          "risk_memberships": {
+            "Low": 0.0,
+            "Medium": 0.0,
+            "High": 1.0
+          },
+          "preference_memberships": {
+            "Time-first": 0.0,
+            "Balanced": 1.0,
+            "Reliability-first": 0.0
+          },
+          "active_rules": [
+            {
+              "rule": "R12",
+              "terms": [
+                "Short",
+                "High",
+                "Balanced"
+              ],
+              "strength": 1.0,
+              "consequent": 35.0,
+              "contribution": 35.0
+            }
+          ],
+          "f1_score": 35.0,
+          "meets_minimum": false,
+          "within_budget": true,
+          "comfort_membership": 0.0,
+          "comfort_term": "Insufficient",
+          "personal_slack_minutes": -1.0
+        },
+        {
+          "route": "B",
+          "station": "Bern",
+          "travel_time_minutes": 121.0,
+          "slack_minutes": 6.0,
+          "predicted_risk": 0.012833229315852495,
+          "eligible": true,
+          "additional_minutes": 6.0,
+          "score": 56.564580360619395,
+          "time_memberships": {
+            "Short": 0.0,
+            "Moderate": 0.9,
+            "Long": 0.1
+          },
+          "risk_memberships": {
+            "Low": 0.4777847122765004,
+            "Medium": 0.5222152877234996,
+            "High": 0.0
+          },
+          "preference_memberships": {
+            "Time-first": 0.0,
+            "Balanced": 1.0,
+            "Reliability-first": 0.0
+          },
+          "active_rules": [
+            {
+              "rule": "R13",
+              "terms": [
+                "Moderate",
+                "Low",
+                "Balanced"
+              ],
+              "strength": 0.4300062410488503,
+              "consequent": 85.0,
+              "contribution": 36.55053048915228
+            },
+            {
+              "rule": "R14",
+              "terms": [
+                "Moderate",
+                "Medium",
+                "Balanced"
+              ],
+              "strength": 0.46999375895114964,
+              "consequent": 60.0,
+              "contribution": 28.19962553706898
+            },
+            {
+              "rule": "R16",
+              "terms": [
+                "Long",
+                "Low",
+                "Balanced"
+              ],
+              "strength": 0.04777847122765004,
+              "consequent": 45.0,
+              "contribution": 2.1500312052442516
+            },
+            {
+              "rule": "R17",
+              "terms": [
+                "Long",
+                "Medium",
+                "Balanced"
+              ],
+              "strength": 0.05222152877234996,
+              "consequent": 25.0,
+              "contribution": 1.305538219308749
+            }
+          ],
+          "f1_score": 68.20572545077424,
+          "meets_minimum": true,
+          "within_budget": true,
+          "comfort_membership": 0.1,
+          "comfort_term": "Tight",
+          "personal_slack_minutes": 1.0
+        }
+      ],
+      "contrast": {
+        "compared_with": "A",
+        "travel_time_minutes": 6.0,
+        "slack_minutes": 2.0,
+        "risk_pp": -4.6633693120955595,
+        "risk_relative_percent": -78.4195502474681
+      },
+      "explanations": {
+        "E0": "121 min total · 1.283% estimated risk · 6 min planned spare time. Minimum 5 min · target 15 min. Route A spare time: 4 min. Eligible routes: 1/2.",
+        "E1": "This route meets your required transfer buffer but falls short of the buffer you would prefer. Route A falls below your required transfer buffer.",
+        "E2": "The model describes the added time as mostly moderate with some long and the estimated risk as between low and medium. This route meets your minimum but has a tight transfer buffer. Route A falls below your required transfer buffer."
+      },
+      "contrastive_explanation": "Route B versus Route A has +6 minutes of travel, +2 minutes of planned spare time and -4.663 percentage points of estimated timing risk. The model describes the added time as mostly moderate with some long and the estimated risk as between low and medium. This route meets your minimum but has a tight transfer buffer. Route A falls below your required transfer buffer.",
+      "questions": {
+        "risk": {
+          "prompt": "Which route has the lower estimated timing risk?",
+          "options": {
+            "a": "Route A",
+            "b": "They have equal estimates",
+            "c": "Route B",
+            "d": "Not sure"
+          },
+          "key": "c"
+        },
+        "tradeoff": {
+          "prompt": "What would you gain and give up by choosing Route B?",
+          "options": {
+            "a": "Less planned spare time and lower estimated risk, with 6 fewer minutes of travel.",
+            "b": "More planned spare time and lower estimated risk, with 6 extra minutes of travel.",
+            "c": "More planned spare time and higher estimated risk, with 6 extra minutes of travel.",
+            "d": "Not sure"
+          },
+          "key": "b"
+        },
+        "preference": {
+          "prompt": "How does Route B fit the passenger's transfer-time needs?",
+          "options": {
+            "a": "It meets the hard minimum but falls short of the preferred target.",
+            "b": "It fails the hard minimum but meets the preferred target.",
+            "c": "It meets both the hard minimum and the preferred target.",
+            "d": "Not sure"
+          },
+          "key": "a"
+        },
+        "uncertainty": {
+          "prompt": "Does a low estimate guarantee that the transfer will succeed?",
+          "options": {
+            "a": "Yes, if the estimate is below 1%.",
+            "b": "Yes, if the planned spare time is above the standard minimum.",
+            "c": "No. It estimates one way a transfer can fail.",
+            "d": "Not sure"
+          },
+          "key": "c"
+        }
+      }
+    },
+    {
+      "id": "C06",
+      "focus": "Time budget conflict",
+      "source": {
+        "type": "simulation_on_archived_routes",
+        "path": "results/numeric_scoring/candidate_routes.parquet",
+        "request": "20261118-W3600-022620",
+        "route_ids": {
+          "A": "20261118-3f2b95197d57da27aecd",
+          "B": "20261118-85e167d8e578df4d91ef"
+        },
+        "experiment_b_profile": "P4"
+      },
+      "preference": "balanced",
+      "model": "F2",
+      "context": {
+        "name": "Heavy Luggage + Time-sensitive",
+        "h_minutes": 3,
+        "c_minutes": 10,
+        "D_minutes": 5
+      },
+      "alpha": 0.2,
+      "score_tolerance": 1e-09,
+      "passenger_brief": "You give travel time and reliability balanced importance. You are carrying luggage and have a tight schedule. You need at least 3 minutes of planned spare time and would prefer 10 minutes. You can spend at most 5 extra minutes compared with the faster listed route.",
+      "status": "scored",
+      "recommendation": "A",
+      "routes": [
+        {
+          "route": "A",
+          "station": "Bern",
+          "travel_time_minutes": 104.0,
+          "slack_minutes": 6.0,
+          "predicted_risk": 0.012833229315852495,
+          "eligible": true,
+          "additional_minutes": 0.0,
+          "score": 78.12712281695858,
+          "time_memberships": {
+            "Short": 1.0,
+            "Moderate": 0.0,
+            "Long": 0.0
+          },
+          "risk_memberships": {
+            "Low": 0.4777847122765004,
+            "Medium": 0.5222152877234996,
+            "High": 0.0
+          },
+          "preference_memberships": {
+            "Time-first": 0.0,
+            "Balanced": 1.0,
+            "Reliability-first": 0.0
+          },
+          "active_rules": [
+            {
+              "rule": "R10",
+              "terms": [
+                "Short",
+                "Low",
+                "Balanced"
+              ],
+              "strength": 0.4777847122765004,
+              "consequent": 100.0,
+              "contribution": 47.77847122765004
+            },
+            {
+              "rule": "R11",
+              "terms": [
+                "Short",
+                "Medium",
+                "Balanced"
+              ],
+              "strength": 0.5222152877234996,
+              "consequent": 75.0,
+              "contribution": 39.16614657926247
+            }
+          ],
+          "f1_score": 86.9446178069125,
+          "meets_minimum": true,
+          "within_budget": true,
+          "comfort_membership": 0.42857142857142855,
+          "comfort_term": "Tight",
+          "personal_slack_minutes": 3.0
+        },
+        {
+          "route": "B",
+          "station": "Olten",
+          "travel_time_minutes": 133.0,
+          "slack_minutes": 27.0,
+          "predicted_risk": 0.001290742277070925,
+          "eligible": false,
+          "additional_minutes": 29.0,
+          "score": null,
+          "time_memberships": {
+            "Short": 0.0,
+            "Moderate": 0.0,
+            "Long": 1.0
+          },
+          "risk_memberships": {
+            "Low": 1.0,
+            "Medium": 0.0,
+            "High": 0.0
+          },
+          "preference_memberships": {
+            "Time-first": 0.0,
+            "Balanced": 1.0,
+            "Reliability-first": 0.0
+          },
+          "active_rules": [
+            {
+              "rule": "R16",
+              "terms": [
+                "Long",
+                "Low",
+                "Balanced"
+              ],
+              "strength": 1.0,
+              "consequent": 45.0,
+              "contribution": 45.0
+            }
+          ],
+          "f1_score": 45.0,
+          "meets_minimum": true,
+          "within_budget": false,
+          "comfort_membership": 1.0,
+          "comfort_term": "Comfortable",
+          "personal_slack_minutes": 24.0
+        }
+      ],
+      "contrast": {
+        "compared_with": "B",
+        "travel_time_minutes": -29.0,
+        "slack_minutes": -21.0,
+        "risk_pp": 1.154248703878157,
+        "risk_relative_percent": 894.2518769103062
+      },
+      "explanations": {
+        "E0": "104 min total · 1.283% estimated risk · 6 min planned spare time. Minimum 3 min · target 10 min. Budget +5 min. Route B added time: 29 min. Eligible routes: 1/2.",
+        "E1": "This route meets your minimum buffer and fits your travel-time limit. Route B exceeds your extra travel-time budget. It would provide more planned spare time.",
+        "E2": "The model describes the added time as short and the estimated risk as between low and medium. This route meets your hard limits. Route B exceeds your extra travel-time budget."
+      },
+      "contrastive_explanation": "Route A versus Route B has -29 minutes of travel, -21 minutes of planned spare time and +1.154 percentage points of estimated timing risk. The model describes the added time as short and the estimated risk as between low and medium. This route meets your hard limits. Route B exceeds your extra travel-time budget.",
+      "questions": {
+        "risk": {
+          "prompt": "Which route has the lower estimated timing risk?",
+          "options": {
+            "a": "They have equal estimates",
+            "b": "Route B",
+            "c": "Route A",
+            "d": "Not sure"
+          },
+          "key": "b"
+        },
+        "tradeoff": {
+          "prompt": "What does Route B offer in exchange for the added travel time?",
+          "options": {
+            "a": "More spare time and lower estimated risk, but it exceeds the time budget.",
+            "b": "More spare time and lower estimated risk, and it stays within the time budget.",
+            "c": "Less spare time and higher estimated risk, but it stays within the time budget.",
+            "d": "Not sure"
+          },
+          "key": "a"
+        },
+        "preference": {
+          "prompt": "Which route meets both the required transfer buffer and the extra-time limit?",
+          "options": {
+            "a": "Route B",
+            "b": "Both routes",
+            "c": "Route A",
+            "d": "Not sure"
+          },
+          "key": "c"
+        },
+        "uncertainty": {
+          "prompt": "Does a low estimate guarantee that the transfer will succeed?",
+          "options": {
+            "a": "Yes, if the planned spare time is above the standard minimum.",
+            "b": "No. It estimates one way a transfer can fail.",
+            "c": "Yes, if the estimate is below 1%.",
+            "d": "Not sure"
+          },
+          "key": "b"
+        }
+      }
+    }
+  ],
+  "frozen_input_sha256": {
+    "results/numeric_scoring/candidate_routes.parquet": "c878147d4305b2b723128273f476ea8e22a37bfb07456edbf2efc44185bbc5ba",
+    "results/numeric_scoring/route_case_results.json": "69c034635512f15306eb75adfdee7e024314ae13b89de89f5bdef3e3dbeabf49",
+    "results/fuzzy_scoring/route_scores.parquet": "182d447370cc73af1024af0d77ad51b48750cabd49c58387bd9c66c19b167ce2",
+    "results/fuzzy_scoring/rule_activations.parquet": "42adcdcb826eb46fdc969862d4f804efe03938911fd5b3d27059ee2e27985516",
+    "results/fuzzy_scoring/recommendations.parquet": "3a59e5a8a3f6a1565d6239a4622c182a7af061f51aa440566bc960971c065613"
+  }
+}

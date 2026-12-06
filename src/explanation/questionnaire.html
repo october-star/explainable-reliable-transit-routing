@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Route Explanation Study</title>
+<style>
+:root { color-scheme: light; font: 17px/1.5 system-ui, sans-serif; color: #202f2b; background: #f5f7f4; }
+main { box-sizing: border-box; max-width: 850px; margin: 36px auto; padding: 28px; background: white; border: 1px solid #cedbd5; border-radius: 12px; }
+h1, h2 { line-height: 1.15; }
+h1 { margin: 0 0 16px; font-size: clamp(1.75rem, 5vw, 2.4rem); }
+h2 { font-size: 1.25rem; }
+p { margin: 12px 0; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; text-align: left; }
+th, td { border-bottom: 1px solid #cedbd5; padding: .45em; }
+fieldset { border: 0; border-top: 1px solid #cedbd5; margin: 18px 0; padding: 6px 0; min-width: 0; }
+legend { font-weight: 650; padding: 0 .4em 0 0; }
+label { display: block; padding: .2em 0; }
+.inline label { display: inline-block; margin-right: 1.1em; }
+input, select, button, textarea { font: inherit; }
+textarea { width: 100%; min-height: 5em; box-sizing: border-box; }
+button { color: white; background: #24614b; border-radius: 6px; border: 0; padding: .55em 1em; margin-top: .5em; cursor: pointer; }
+:focus-visible { outline: 3px solid #aa5a16; outline-offset: 3px; }
+.explanation { background: #eaf3ed; border-left: 4px solid #24614b; padding: .65em .85em; }
+.note { font-size: .92rem; color: #3d554b; }
+@media (max-width: 600px) { main { margin: 0; padding: 16px; border: 0; } table { font-size: .86rem; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Route Explanation Study</h1>
+<section id="screen"></section>
+<noscript>Enable JavaScript to use this offline questionnaire.</noscript>
+</main>
+<script>
+"use strict";
+const study = /* STUDY_DATA */ null;
+const screen = document.querySelector("#screen");
+const rows = [];
+let participant;
+let version;
+let position = 0;
+let started;
+
+const escapeHTML = value => String(value).replace(/[&<>"']/g, ch =>
+  ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"})[ch]);
+
+function refresh(html, focus = true) {
+  screen.innerHTML = html;
+  if (focus) {
+    const heading = screen.querySelector("h2");
+    heading.tabIndex = -1;
+    heading.focus();
+  }
+}
+
+function choices(name, prompt, options, inline = false) {
+  const controls = Object.entries(options).map(([key, label]) =>
+    `<label><input required type="radio" name="${name}" value="${key}"> ${escapeHTML(label)}</label>`).join("");
+  return `<fieldset ${inline ? 'class="inline"' : ""}><legend>${escapeHTML(prompt)}</legend>${controls}</fieldset>`;
+}
+
+function start() {
+  refresh(`<h2>About this study</h2>
+    <p>Compare two Biel/Bienne to Luzern journeys in each of six tasks. Allow about 8–12 minutes.
+    Please complete the study in one sitting if you can.</p>
+    <p>You can stop by closing this page. The questionnaire runs locally and only creates a response file
+    when you choose to download it. Use the study code provided by the organizer and keep names and contact information out of your answers.</p>
+    <form>
+      <label>Study code <input name="participant" required pattern="P[0-9]{3,6}" placeholder="P001"></label>
+      <label>Assigned version <select name="version" required><option value="">Choose your version</option>
+        ${Object.keys(study.versions).map(id => `<option>${id}</option>`).join("")}
+      </select></label>
+      <label><input type="checkbox" required> I have used public transport before.</label>
+      <label><input type="checkbox" required> I agree to take part in this study.</label>
+      <button>Begin</button>
+    </form>`, false);
+  screen.querySelector("form").addEventListener("submit", event => {
+    event.preventDefault();
+    const data = new FormData(event.target);
+    participant = data.get("participant");
+    version = data.get("version");
+    objective();
+  });
+}
+
+function showCase(assignment, task) {
+  const routes = task.routes.map(route =>
+    `<tr><th scope="row">Route ${route.route}</th><td>${escapeHTML(route.station)}</td>
+     <td>${route.travel}</td><td>${route.slack}</td><td>${route.risk}</td></tr>`).join("");
+  const recommendation = task.recommendation ? "Recommended route " + task.recommendation : "No route recommended";
+  return `<h2>Journey ${position + 1} of 6</h2>
+    <p class="note">${escapeHTML(task.source)}</p><p>${escapeHTML(task.passenger)}</p>
+    <table aria-label="The two listed routes"><thead><tr><th>Route</th><th>Transfer via</th>
+    <th>Total time (min)</th><th>Planned spare time (min)</th><th>Estimated timing risk</th></tr></thead>
+    <tbody>${routes}</tbody></table>
+    <p class="note">${escapeHTML(study.risk_note)}</p>
+    <div class="explanation"><strong>${recommendation}</strong>
+    <p>${escapeHTML(task.explanations[assignment.condition])}</p></div>`;
+}
+
+function objective() {
+  const assignment = study.versions[version][position];
+  const task = study.cases[assignment.case_id];
+  const questions = Object.entries(task.questions).map(([name, item]) =>
+    choices(name, item.prompt, item.options)).join("");
+  refresh(showCase(assignment, task) + `<form><h3>Understanding the recommendation</h3>
+    ${questions}<button>Continue to route choice</button></form>`);
+  started = performance.now();
+  screen.querySelector("form").addEventListener("submit", event => {
+    event.preventDefault();
+    const seconds = Math.max(0.01, (performance.now() - started) / 1000).toFixed(2);
+    const answers = Object.fromEntries(new FormData(event.target));
+    decision(assignment, task, seconds, answers);
+  });
+}
+
+function decision(assignment, task, seconds, answers) {
+  const scale = {"1": "1", "2": "2", "3": "3", "4": "4", "5": "5"};
+  const ratings = Object.entries(study.likert).map(([name, prompt]) => choices(name, prompt, scale, true)).join("");
+  refresh(showCase(assignment, task) + `<form>
+    <h3>Your decision</h3>
+    ${choices("selected_route", "Which option would you choose in this situation?",
+      {A: "Route A", B: "Route B", neither: "Neither; I would look for another option."})}
+    <label>In one sentence, why would you choose that option?
+      <textarea required maxlength="500" name="reason"></textarea></label>
+    <h3>The explanation</h3>
+    <p>1 = Strongly disagree · 5 = Strongly agree</p>
+    ${ratings}<button>${position === 5 ? "Finish study" : "Next journey"}</button></form>`);
+  const form = screen.querySelector("form");
+  const reason = form.elements.reason;
+  reason.addEventListener("input", () => reason.setCustomValidity(""));
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    if (!reason.value.trim()) {
+      reason.setCustomValidity("Enter a short reason for your choice.");
+      reason.reportValidity();
+      return;
+    }
+    rows.push({participant_id: participant, version, position: position + 1, ...assignment,
+      response_time_seconds: seconds, ...answers, ...Object.fromEntries(new FormData(form))});
+    position++;
+    if (position === 6) finish();
+    else objective();
+  });
+}
+
+function finish() {
+  refresh(`<h2>All six journeys completed</h2>
+    <p>Download your anonymous response file and return it to the organizer through the channel they provided.</p>
+    <button id="download">Download responses (CSV)</button>`);
+  screen.querySelector("#download").addEventListener("click", () => {
+    const columns = study.columns;
+    const field = value => '"' + String(value).replaceAll('"', '""') + '"';
+    const csv = columns.join(",") + "\r\n" +
+      rows.map(row => columns.map(key => field(row[key])).join(",")).join("\r\n") + "\r\n";
+    const url = URL.createObjectURL(new Blob([csv], {type: "text/csv;charset=utf-8"}));
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = participant + "-experiment-c.csv";
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  });
+}
+start();
+</script>
+</body>
+</html>

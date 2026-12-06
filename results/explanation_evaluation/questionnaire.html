@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Route Explanation Study</title>
+<style>
+:root { color-scheme: light; font: 17px/1.5 system-ui, sans-serif; color: #202f2b; background: #f5f7f4; }
+main { box-sizing: border-box; max-width: 850px; margin: 36px auto; padding: 28px; background: white; border: 1px solid #cedbd5; border-radius: 12px; }
+h1, h2 { line-height: 1.15; }
+h1 { margin: 0 0 16px; font-size: clamp(1.75rem, 5vw, 2.4rem); }
+h2 { font-size: 1.25rem; }
+p { margin: 12px 0; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; text-align: left; }
+th, td { border-bottom: 1px solid #cedbd5; padding: .45em; }
+fieldset { border: 0; border-top: 1px solid #cedbd5; margin: 18px 0; padding: 6px 0; min-width: 0; }
+legend { font-weight: 650; padding: 0 .4em 0 0; }
+label { display: block; padding: .2em 0; }
+.inline label { display: inline-block; margin-right: 1.1em; }
+input, select, button, textarea { font: inherit; }
+textarea { width: 100%; min-height: 5em; box-sizing: border-box; }
+button { color: white; background: #24614b; border-radius: 6px; border: 0; padding: .55em 1em; margin-top: .5em; cursor: pointer; }
+:focus-visible { outline: 3px solid #aa5a16; outline-offset: 3px; }
+.explanation { background: #eaf3ed; border-left: 4px solid #24614b; padding: .65em .85em; }
+.note { font-size: .92rem; color: #3d554b; }
+@media (max-width: 600px) { main { margin: 0; padding: 16px; border: 0; } table { font-size: .86rem; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Route Explanation Study</h1>
+<section id="screen"></section>
+<noscript>Enable JavaScript to use this offline questionnaire.</noscript>
+</main>
+<script>
+"use strict";
+const study = {"cases": {"C01": {"recommendation": "B", "source": "Archived journey comparison", "passenger": "You place a high priority on a reliable transfer.", "explanations": {"E0": "125 min total · 0.109% estimated risk · 28 min planned spare time. Change vs. A: +4 min · -1.174 pp risk · +22 min spare.", "E1": "Compared with Route A, this route takes 4 minutes longer and its estimated risk is lower. The lower estimate suits your preference for a reliable transfer.", "E2": "The model describes the added time as mostly moderate with some short and the estimated risk as low. The reliability-first rules give this combination a higher fit."}, "routes": [{"route": "A", "station": "Bern", "travel": "121", "slack": "6", "risk": "1.283%"}, {"route": "B", "station": "Olten", "travel": "125", "slack": "28", "risk": "0.109%"}], "questions": {"risk": {"prompt": "Which route has the lower estimated timing risk?", "options": {"a": "Route B", "b": "Route A", "c": "They have equal estimates", "d": "Not sure"}}, "tradeoff": {"prompt": "What does choosing Route B instead of Route A change?", "options": {"a": "It adds 22 minutes and lowers the estimated risk.", "b": "It saves 4 minutes and raises the estimated risk.", "c": "It adds 4 minutes and lowers the estimated risk.", "d": "Not sure"}}, "preference": {"prompt": "Why could Route B suit this reliability-first passenger?", "options": {"a": "Route B eliminates transfer disruptions.", "b": "The estimated risk is lower and the extra time is small.", "c": "Route B is the fastest listed route.", "d": "Not sure"}}, "uncertainty": {"prompt": "Does a low estimate guarantee that the transfer will succeed?", "options": {"a": "No. It estimates one way a transfer can fail.", "b": "Yes, if the estimate is below 1%.", "c": "Yes, if the planned spare time is above the standard minimum.", "d": "Not sure"}}}}, "C02": {"recommendation": "A", "source": "Archived journey comparison", "passenger": "You place a high priority on a reliable transfer.", "explanations": {"E0": "128 min total · 0.062% estimated risk · 24 min planned spare time. Change vs. B: -4 min · -0.047 pp risk · -4 min spare.", "E1": "Compared with Route B, this route takes 4 minutes less and its estimated risk is slightly lower. The lower estimate suits your preference for a reliable transfer.", "E2": "The model describes the added time as short and the estimated risk as low. Both risks have the same model categories. The reliability-first rules favor the shorter trip."}, "routes": [{"route": "A", "station": "Bern", "travel": "128", "slack": "24", "risk": "0.062%"}, {"route": "B", "station": "Olten", "travel": "132", "slack": "28", "risk": "0.109%"}], "questions": {"risk": {"prompt": "Which route has the lower estimated timing risk?", "options": {"a": "Route B", "b": "They have equal estimates", "c": "Route A", "d": "Not sure"}}, "tradeoff": {"prompt": "How do the two listed routes compare?", "options": {"a": "A is 4 minutes faster and has a slightly higher estimated risk.", "b": "A is 4 minutes faster and has a slightly lower estimated risk.", "c": "A is 4 minutes slower and has a much lower estimated risk.", "d": "Not sure"}}, "preference": {"prompt": "Why does Route A suit the stated reliability preference?", "options": {"a": "Its estimated risk is lower, even though the two risk estimates are close.", "b": "Its planned spare time is larger, so the estimated risk is higher.", "c": "Its estimated risk is exactly the same as Route B's.", "d": "Not sure"}}, "uncertainty": {"prompt": "Does a low estimate guarantee that the transfer will succeed?", "options": {"a": "Yes, if the estimate is below 1%.", "b": "Yes, if the planned spare time is above the standard minimum.", "c": "No. It estimates one way a transfer can fail.", "d": "Not sure"}}}}, "C03": {"recommendation": "B", "source": "Archived journey comparison", "passenger": "You place a high priority on a reliable transfer.", "explanations": {"E0": "121 min total · 0.657% estimated risk · 10 min planned spare time. Change vs. A: +6 min · -5.290 pp risk · +6 min spare.", "E1": "Compared with Route A, this route takes 6 minutes longer and its estimated risk is lower. The lower estimate suits your preference for a reliable transfer.", "E2": "The model describes the added time as mostly moderate with some long and the estimated risk as mostly low with some medium. The reliability-first rules give this combination a higher fit."}, "routes": [{"route": "A", "station": "Olten", "travel": "115", "slack": "4", "risk": "5.947%"}, {"route": "B", "station": "Bern", "travel": "121", "slack": "10", "risk": "0.657%"}], "questions": {"risk": {"prompt": "Which route has the lower estimated timing risk?", "options": {"a": "They have equal estimates", "b": "Route B", "c": "Route A", "d": "Not sure"}}, "tradeoff": {"prompt": "What trade-off would you make by choosing Route B?", "options": {"a": "Spend 6 more minutes to get a lower estimated risk.", "b": "Spend 10 more minutes to get a lower estimated risk.", "c": "Save 6 minutes and accept a higher estimated risk.", "d": "Not sure"}}, "preference": {"prompt": "Why might the passenger accept Route B's travel time?", "options": {"a": "They prioritize travel time and Route B is faster.", "b": "They require a guaranteed connection and Route B provides one.", "c": "They prioritize reliability and Route B has a lower estimated risk.", "d": "Not sure"}}, "uncertainty": {"prompt": "Does a low estimate guarantee that the transfer will succeed?", "options": {"a": "Yes, if the planned spare time is above the standard minimum.", "b": "No. It estimates one way a transfer can fail.", "c": "Yes, if the estimate is below 1%.", "d": "Not sure"}}}}, "C04": {"recommendation": "A", "source": "Simulated passenger needs on archived journeys", "passenger": "You give travel time and reliability balanced importance. You are carrying a large suitcase. You need at least 3 minutes of planned spare time and would prefer 10 minutes.", "explanations": {"E0": "164 min total · 0.062% estimated risk · 24 min planned spare time. Minimum 3 min · target 10 min. Change vs. B: +6 min · -5.885 pp risk · +20 min spare.", "E1": "Compared with Route B, this route takes 6 minutes longer and its estimated risk is lower. Its planned spare time reaches your preferred transfer buffer.", "E2": "The model describes the added time as mostly moderate with some long and the estimated risk as low. Its comfortable transfer buffer adds to its fit compared with the other route."}, "routes": [{"route": "A", "station": "Bern", "travel": "164", "slack": "24", "risk": "0.062%"}, {"route": "B", "station": "Olten", "travel": "158", "slack": "4", "risk": "5.947%"}], "questions": {"risk": {"prompt": "Which route has the lower estimated timing risk?", "options": {"a": "Route A", "b": "Route B", "c": "They have equal estimates", "d": "Not sure"}}, "tradeoff": {"prompt": "What does Route A offer for the longer trip?", "options": {"a": "A lower estimated risk but less planned spare time.", "b": "A shorter trip and enough spare time to reach the comfort target.", "c": "A lower estimated risk and enough spare time to reach the comfort target.", "d": "Not sure"}}, "preference": {"prompt": "How do the routes fit the luggage scenario?", "options": {"a": "Both reach the preferred target.", "b": "Both meet the required minimum; only A reaches the preferred target.", "c": "Only A meets the required minimum; both reach the preferred target.", "d": "Not sure"}}, "uncertainty": {"prompt": "Does a low estimate guarantee that the transfer will succeed?", "options": {"a": "No. It estimates one way a transfer can fail.", "b": "Yes, if the estimate is below 1%.", "c": "Yes, if the planned spare time is above the standard minimum.", "d": "Not sure"}}}}, "C05": {"recommendation": "B", "source": "Simulated passenger needs on archived journeys", "passenger": "You give travel time and reliability balanced importance. You need extra time to move between platforms. You need at least 5 minutes of planned spare time and would prefer 15 minutes.", "explanations": {"E0": "121 min total · 1.283% estimated risk · 6 min planned spare time. Minimum 5 min · target 15 min. Route A spare time: 4 min. Eligible routes: 1/2.", "E1": "This route meets your required transfer buffer but falls short of the buffer you would prefer. Route A falls below your required transfer buffer.", "E2": "The model describes the added time as mostly moderate with some long and the estimated risk as between low and medium. This route meets your minimum but has a tight transfer buffer. Route A falls below your required transfer buffer."}, "routes": [{"route": "A", "station": "Olten", "travel": "115", "slack": "4", "risk": "5.947%"}, {"route": "B", "station": "Bern", "travel": "121", "slack": "6", "risk": "1.283%"}], "questions": {"risk": {"prompt": "Which route has the lower estimated timing risk?", "options": {"a": "Route A", "b": "They have equal estimates", "c": "Route B", "d": "Not sure"}}, "tradeoff": {"prompt": "What would you gain and give up by choosing Route B?", "options": {"a": "Less planned spare time and lower estimated risk, with 6 fewer minutes of travel.", "b": "More planned spare time and lower estimated risk, with 6 extra minutes of travel.", "c": "More planned spare time and higher estimated risk, with 6 extra minutes of travel.", "d": "Not sure"}}, "preference": {"prompt": "How does Route B fit the passenger's transfer-time needs?", "options": {"a": "It meets the hard minimum but falls short of the preferred target.", "b": "It fails the hard minimum but meets the preferred target.", "c": "It meets both the hard minimum and the preferred target.", "d": "Not sure"}}, "uncertainty": {"prompt": "Does a low estimate guarantee that the transfer will succeed?", "options": {"a": "Yes, if the estimate is below 1%.", "b": "Yes, if the planned spare time is above the standard minimum.", "c": "No. It estimates one way a transfer can fail.", "d": "Not sure"}}}}, "C06": {"recommendation": "A", "source": "Simulated passenger needs on archived journeys", "passenger": "You give travel time and reliability balanced importance. You are carrying luggage and have a tight schedule. You need at least 3 minutes of planned spare time and would prefer 10 minutes. You can spend at most 5 extra minutes compared with the faster listed route.", "explanations": {"E0": "104 min total · 1.283% estimated risk · 6 min planned spare time. Minimum 3 min · target 10 min. Budget +5 min. Route B added time: 29 min. Eligible routes: 1/2.", "E1": "This route meets your minimum buffer and fits your travel-time limit. Route B exceeds your extra travel-time budget. It would provide more planned spare time.", "E2": "The model describes the added time as short and the estimated risk as between low and medium. This route meets your hard limits. Route B exceeds your extra travel-time budget."}, "routes": [{"route": "A", "station": "Bern", "travel": "104", "slack": "6", "risk": "1.283%"}, {"route": "B", "station": "Olten", "travel": "133", "slack": "27", "risk": "0.129%"}], "questions": {"risk": {"prompt": "Which route has the lower estimated timing risk?", "options": {"a": "They have equal estimates", "b": "Route B", "c": "Route A", "d": "Not sure"}}, "tradeoff": {"prompt": "What does Route B offer in exchange for the added travel time?", "options": {"a": "More spare time and lower estimated risk, but it exceeds the time budget.", "b": "More spare time and lower estimated risk, and it stays within the time budget.", "c": "Less spare time and higher estimated risk, but it stays within the time budget.", "d": "Not sure"}}, "preference": {"prompt": "Which route meets both the required transfer buffer and the extra-time limit?", "options": {"a": "Route B", "b": "Both routes", "c": "Route A", "d": "Not sure"}}, "uncertainty": {"prompt": "Does a low estimate guarantee that the transfer will succeed?", "options": {"a": "Yes, if the planned spare time is above the standard minimum.", "b": "No. It estimates one way a transfer can fail.", "c": "Yes, if the estimate is below 1%.", "d": "Not sure"}}}}}, "versions": {"V1": [{"case_id": "C01", "condition": "E0"}, {"case_id": "C02", "condition": "E1"}, {"case_id": "C06", "condition": "E2"}, {"case_id": "C03", "condition": "E2"}, {"case_id": "C05", "condition": "E1"}, {"case_id": "C04", "condition": "E0"}], "V2": [{"case_id": "C02", "condition": "E2"}, {"case_id": "C03", "condition": "E0"}, {"case_id": "C01", "condition": "E1"}, {"case_id": "C04", "condition": "E1"}, {"case_id": "C06", "condition": "E0"}, {"case_id": "C05", "condition": "E2"}], "V3": [{"case_id": "C03", "condition": "E1"}, {"case_id": "C04", "condition": "E2"}, {"case_id": "C02", "condition": "E0"}, {"case_id": "C05", "condition": "E0"}, {"case_id": "C01", "condition": "E2"}, {"case_id": "C06", "condition": "E1"}], "V4": [{"case_id": "C04", "condition": "E0"}, {"case_id": "C05", "condition": "E1"}, {"case_id": "C03", "condition": "E2"}, {"case_id": "C06", "condition": "E2"}, {"case_id": "C02", "condition": "E1"}, {"case_id": "C01", "condition": "E0"}], "V5": [{"case_id": "C05", "condition": "E2"}, {"case_id": "C06", "condition": "E0"}, {"case_id": "C04", "condition": "E1"}, {"case_id": "C01", "condition": "E1"}, {"case_id": "C03", "condition": "E0"}, {"case_id": "C02", "condition": "E2"}], "V6": [{"case_id": "C06", "condition": "E1"}, {"case_id": "C01", "condition": "E2"}, {"case_id": "C05", "condition": "E0"}, {"case_id": "C02", "condition": "E0"}, {"case_id": "C04", "condition": "E2"}, {"case_id": "C03", "condition": "E1"}]}, "columns": ["participant_id", "version", "position", "case_id", "condition", "response_time_seconds", "risk", "tradeoff", "preference", "uncertainty", "selected_route", "reason", "clarity", "usefulness", "preference_alignment", "confidence", "autonomy", "uncertainty_transparency"], "likert": {"clarity": "The explanation is easy to understand.", "usefulness": "The explanation helps me compare the available routes.", "preference_alignment": "I understand how the recommendation relates to my needs.", "confidence": "The explanation helps me feel confident in making my own choice.", "autonomy": "I feel able to choose a different route if necessary.", "uncertainty_transparency": "The explanation clearly communicates the limitations of the risk estimate."}, "risk_note": "Estimated risk is the model's chance of having too little transfer time under the standard station requirement, assuming trains run. It excludes cancellations and does not estimate risk for your personal buffer. Planned spare time is the scheduled time left after the standard station requirement."};
+const screen = document.querySelector("#screen");
+const rows = [];
+let participant;
+let version;
+let position = 0;
+let started;
+
+const escapeHTML = value => String(value).replace(/[&<>"']/g, ch =>
+  ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"})[ch]);
+
+function refresh(html, focus = true) {
+  screen.innerHTML = html;
+  if (focus) {
+    const heading = screen.querySelector("h2");
+    heading.tabIndex = -1;
+    heading.focus();
+  }
+}
+
+function choices(name, prompt, options, inline = false) {
+  const controls = Object.entries(options).map(([key, label]) =>
+    `<label><input required type="radio" name="${name}" value="${key}"> ${escapeHTML(label)}</label>`).join("");
+  return `<fieldset ${inline ? 'class="inline"' : ""}><legend>${escapeHTML(prompt)}</legend>${controls}</fieldset>`;
+}
+
+function start() {
+  refresh(`<h2>About this study</h2>
+    <p>Compare two Biel/Bienne to Luzern journeys in each of six tasks. Allow about 8–12 minutes.
+    Please complete the study in one sitting if you can.</p>
+    <p>You can stop by closing this page. The questionnaire runs locally and only creates a response file
+    when you choose to download it. Use the study code provided by the organizer and keep names and contact information out of your answers.</p>
+    <form>
+      <label>Study code <input name="participant" required pattern="P[0-9]{3,6}" placeholder="P001"></label>
+      <label>Assigned version <select name="version" required><option value="">Choose your version</option>
+        ${Object.keys(study.versions).map(id => `<option>${id}</option>`).join("")}
+      </select></label>
+      <label><input type="checkbox" required> I have used public transport before.</label>
+      <label><input type="checkbox" required> I agree to take part in this study.</label>
+      <button>Begin</button>
+    </form>`, false);
+  screen.querySelector("form").addEventListener("submit", event => {
+    event.preventDefault();
+    const data = new FormData(event.target);
+    participant = data.get("participant");
+    version = data.get("version");
+    objective();
+  });
+}
+
+function showCase(assignment, task) {
+  const routes = task.routes.map(route =>
+    `<tr><th scope="row">Route ${route.route}</th><td>${escapeHTML(route.station)}</td>
+     <td>${route.travel}</td><td>${route.slack}</td><td>${route.risk}</td></tr>`).join("");
+  const recommendation = task.recommendation ? "Recommended route " + task.recommendation : "No route recommended";
+  return `<h2>Journey ${position + 1} of 6</h2>
+    <p class="note">${escapeHTML(task.source)}</p><p>${escapeHTML(task.passenger)}</p>
+    <table aria-label="The two listed routes"><thead><tr><th>Route</th><th>Transfer via</th>
+    <th>Total time (min)</th><th>Planned spare time (min)</th><th>Estimated timing risk</th></tr></thead>
+    <tbody>${routes}</tbody></table>
+    <p class="note">${escapeHTML(study.risk_note)}</p>
+    <div class="explanation"><strong>${recommendation}</strong>
+    <p>${escapeHTML(task.explanations[assignment.condition])}</p></div>`;
+}
+
+function objective() {
+  const assignment = study.versions[version][position];
+  const task = study.cases[assignment.case_id];
+  const questions = Object.entries(task.questions).map(([name, item]) =>
+    choices(name, item.prompt, item.options)).join("");
+  refresh(showCase(assignment, task) + `<form><h3>Understanding the recommendation</h3>
+    ${questions}<button>Continue to route choice</button></form>`);
+  started = performance.now();
+  screen.querySelector("form").addEventListener("submit", event => {
+    event.preventDefault();
+    const seconds = Math.max(0.01, (performance.now() - started) / 1000).toFixed(2);
+    const answers = Object.fromEntries(new FormData(event.target));
+    decision(assignment, task, seconds, answers);
+  });
+}
+
+function decision(assignment, task, seconds, answers) {
+  const scale = {"1": "1", "2": "2", "3": "3", "4": "4", "5": "5"};
+  const ratings = Object.entries(study.likert).map(([name, prompt]) => choices(name, prompt, scale, true)).join("");
+  refresh(showCase(assignment, task) + `<form>
+    <h3>Your decision</h3>
+    ${choices("selected_route", "Which option would you choose in this situation?",
+      {A: "Route A", B: "Route B", neither: "Neither; I would look for another option."})}
+    <label>In one sentence, why would you choose that option?
+      <textarea required maxlength="500" name="reason"></textarea></label>
+    <h3>The explanation</h3>
+    <p>1 = Strongly disagree · 5 = Strongly agree</p>
+    ${ratings}<button>${position === 5 ? "Finish study" : "Next journey"}</button></form>`);
+  const form = screen.querySelector("form");
+  const reason = form.elements.reason;
+  reason.addEventListener("input", () => reason.setCustomValidity(""));
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    if (!reason.value.trim()) {
+      reason.setCustomValidity("Enter a short reason for your choice.");
+      reason.reportValidity();
+      return;
+    }
+    rows.push({participant_id: participant, version, position: position + 1, ...assignment,
+      response_time_seconds: seconds, ...answers, ...Object.fromEntries(new FormData(form))});
+    position++;
+    if (position === 6) finish();
+    else objective();
+  });
+}
+
+function finish() {
+  refresh(`<h2>All six journeys completed</h2>
+    <p>Download your anonymous response file and return it to the organizer through the channel they provided.</p>
+    <button id="download">Download responses (CSV)</button>`);
+  screen.querySelector("#download").addEventListener("click", () => {
+    const columns = study.columns;
+    const field = value => '"' + String(value).replaceAll('"', '""') + '"';
+    const csv = columns.join(",") + "\r\n" +
+      rows.map(row => columns.map(key => field(row[key])).join(",")).join("\r\n") + "\r\n";
+    const url = URL.createObjectURL(new Blob([csv], {type: "text/csv;charset=utf-8"}));
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = participant + "-experiment-c.csv";
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  });
+}
+start();
+</script>
+</body>
+</html>

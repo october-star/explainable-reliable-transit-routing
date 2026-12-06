@@ -1,0 +1,780 @@
+{
+  "fidelity": {
+    "frozen_F1": {
+      "rows": 18921,
+      "all_applicable_checks_pass": 18921,
+      "fidelity_ratio": 1.0,
+      "checks": {
+        "time_semantics": {
+          "evaluated": 18921,
+          "errors": 0
+        },
+        "risk_semantics": {
+          "evaluated": 18921,
+          "errors": 0
+        },
+        "preference": {
+          "evaluated": 18921,
+          "errors": 0
+        },
+        "rule": {
+          "evaluated": 18921,
+          "errors": 0
+        },
+        "contribution": {
+          "evaluated": 18921,
+          "errors": 0
+        },
+        "ranking": {
+          "evaluated": 18921,
+          "errors": 0
+        },
+        "contrast": {
+          "evaluated": 18921,
+          "errors": 0
+        },
+        "uncertainty": {
+          "evaluated": 18921,
+          "errors": 0
+        },
+        "context": {
+          "evaluated": 0,
+          "errors": 0
+        },
+        "fallback": {
+          "evaluated": 0,
+          "errors": 0
+        }
+      }
+    },
+    "study_cases": {
+      "rows": 6,
+      "all_applicable_checks_pass": 6,
+      "fidelity_ratio": 1.0,
+      "checks": {
+        "time_semantics": {
+          "evaluated": 6,
+          "errors": 0
+        },
+        "risk_semantics": {
+          "evaluated": 6,
+          "errors": 0
+        },
+        "preference": {
+          "evaluated": 6,
+          "errors": 0
+        },
+        "rule": {
+          "evaluated": 6,
+          "errors": 0
+        },
+        "contribution": {
+          "evaluated": 6,
+          "errors": 0
+        },
+        "ranking": {
+          "evaluated": 6,
+          "errors": 0
+        },
+        "contrast": {
+          "evaluated": 6,
+          "errors": 0
+        },
+        "uncertainty": {
+          "evaluated": 6,
+          "errors": 0
+        },
+        "context": {
+          "evaluated": 3,
+          "errors": 0
+        },
+        "fallback": {
+          "evaluated": 0,
+          "errors": 0
+        }
+      }
+    },
+    "boundary_cases": {
+      "rows": 4,
+      "all_applicable_checks_pass": 4,
+      "fidelity_ratio": 1.0,
+      "checks": {
+        "time_semantics": {
+          "evaluated": 2,
+          "errors": 0
+        },
+        "risk_semantics": {
+          "evaluated": 2,
+          "errors": 0
+        },
+        "preference": {
+          "evaluated": 2,
+          "errors": 0
+        },
+        "rule": {
+          "evaluated": 2,
+          "errors": 0
+        },
+        "contribution": {
+          "evaluated": 2,
+          "errors": 0
+        },
+        "ranking": {
+          "evaluated": 4,
+          "errors": 0
+        },
+        "contrast": {
+          "evaluated": 2,
+          "errors": 0
+        },
+        "uncertainty": {
+          "evaluated": 4,
+          "errors": 0
+        },
+        "context": {
+          "evaluated": 1,
+          "errors": 0
+        },
+        "fallback": {
+          "evaluated": 4,
+          "errors": 0
+        }
+      }
+    },
+    "combined": {
+      "rows": 18931,
+      "all_applicable_checks_pass": 18931,
+      "fidelity_ratio": 1.0,
+      "checks": {
+        "time_semantics": {
+          "evaluated": 18929,
+          "errors": 0
+        },
+        "risk_semantics": {
+          "evaluated": 18929,
+          "errors": 0
+        },
+        "preference": {
+          "evaluated": 18929,
+          "errors": 0
+        },
+        "rule": {
+          "evaluated": 18929,
+          "errors": 0
+        },
+        "contribution": {
+          "evaluated": 18929,
+          "errors": 0
+        },
+        "ranking": {
+          "evaluated": 18931,
+          "errors": 0
+        },
+        "contrast": {
+          "evaluated": 18929,
+          "errors": 0
+        },
+        "uncertainty": {
+          "evaluated": 18931,
+          "errors": 0
+        },
+        "context": {
+          "evaluated": 4,
+          "errors": 0
+        },
+        "fallback": {
+          "evaluated": 4,
+          "errors": 0
+        }
+      }
+    },
+    "paired_rows": 18921,
+    "max_margin_error": 2.1316282072803006e-14,
+    "activation_differs_from_own_contribution": 8628,
+    "pairs_with_positive_driver": 15029,
+    "positive_driver_differs_from_activation": 8628,
+    "stimulus_word_counts": {
+      "E0": {
+        "min": 26,
+        "max": 33
+      },
+      "E1": {
+        "min": 24,
+        "max": 27
+      },
+      "E2": {
+        "min": 27,
+        "max": 40
+      }
+    }
+  },
+  "human": {
+    "status": "no_responses",
+    "response_rows_received": 0,
+    "participants_received": 0,
+    "complete_participants": 0,
+    "excluded_incomplete_participants": 0,
+    "versions_complete": {
+      "V1": 0,
+      "V2": 0,
+      "V3": 0,
+      "V4": 0,
+      "V5": 0,
+      "V6": 0
+    },
+    "choice_counts": {
+      "E0": {
+        "A": 0,
+        "B": 0,
+        "neither": 0
+      },
+      "E1": {
+        "A": 0,
+        "B": 0,
+        "neither": 0
+      },
+      "E2": {
+        "A": 0,
+        "B": 0,
+        "neither": 0
+      }
+    },
+    "hard_constraint_choices": {
+      "E0": {
+        "eligible": 0,
+        "ineligible": 0,
+        "neither": 0
+      },
+      "E1": {
+        "eligible": 0,
+        "ineligible": 0,
+        "neither": 0
+      },
+      "E2": {
+        "eligible": 0,
+        "ineligible": 0,
+        "neither": 0
+      }
+    },
+    "by_condition": {
+      "E0": {
+        "comprehension": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "risk": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "tradeoff": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "preference": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "uncertainty": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "response_time_seconds": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "clarity": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "usefulness": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "preference_alignment": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "confidence": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "autonomy": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "uncertainty_transparency": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "recommendation_agreement": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "constraint_satisfaction": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        }
+      },
+      "E1": {
+        "comprehension": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "risk": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "tradeoff": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "preference": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "uncertainty": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "response_time_seconds": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "clarity": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "usefulness": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "preference_alignment": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "confidence": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "autonomy": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "uncertainty_transparency": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "recommendation_agreement": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "constraint_satisfaction": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        }
+      },
+      "E2": {
+        "comprehension": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "risk": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "tradeoff": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "preference": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "uncertainty": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "response_time_seconds": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "clarity": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "usefulness": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "preference_alignment": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "confidence": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "autonomy": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "uncertainty_transparency": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "recommendation_agreement": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "constraint_satisfaction": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        }
+      }
+    },
+    "paired_median_differences": {
+      "E2_minus_E1": {
+        "comprehension": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "risk": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "tradeoff": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "preference": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "uncertainty": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "response_time_seconds": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "clarity": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "usefulness": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "preference_alignment": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "confidence": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "autonomy": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "uncertainty_transparency": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "recommendation_agreement": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "constraint_satisfaction": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        }
+      },
+      "E1_minus_E0": {
+        "comprehension": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "risk": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "tradeoff": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "preference": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "uncertainty": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "response_time_seconds": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "clarity": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "usefulness": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "preference_alignment": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "confidence": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "autonomy": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "uncertainty_transparency": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "recommendation_agreement": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "constraint_satisfaction": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        }
+      },
+      "E2_minus_E0": {
+        "comprehension": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "risk": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "tradeoff": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "preference": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "uncertainty": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "response_time_seconds": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "clarity": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "usefulness": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "preference_alignment": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "confidence": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "autonomy": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "uncertainty_transparency": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "recommendation_agreement": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        },
+        "constraint_satisfaction": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null
+        }
+      }
+    }
+  }
+}
