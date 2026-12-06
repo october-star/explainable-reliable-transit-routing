@@ -1,0 +1,30 @@
+version: passenger-context-v1
+numeric_config: configs/numeric_model_v1.yaml
+numeric_config_sha256: f4a91bb2a9dedb4e19ce5a9cdd391f0107e910516f567d3ad9cad0061ad3fc38
+fuzzy_config: configs/fuzzy_model_v1.yaml
+fuzzy_config_sha256: 6cef0aee9d601ac60f07fd6ae0c813c9d7517024e8ea5607633f7668c4241e93
+fuzzy_baselines: results/fuzzy_scoring/recommendations.parquet
+fuzzy_baselines_sha256: 3a59e5a8a3f6a1565d6239a4622c182a7af061f51aa440566bc960971c065613
+expected_distinct_transfers: 1139
+
+# All scenario values are minutes. null is an unlimited budget.
+scenarios:
+  P0: {name: Standard Passenger, h: 0, c: 0, D: null}
+  P1: {name: Comfortable Transfer, h: 0, c: 5, D: null}
+  P2: {name: Heavy Luggage, h: 3, c: 10, D: null}
+  P3: {name: Increased Transfer Needs, h: 5, c: 15, D: null}
+  P4: {name: Heavy Luggage + Time-sensitive, h: 3, c: 10, D: 5}
+
+eta: 10
+alpha: 0.2
+sensitivity:
+  preference: balanced
+  minimum_buffer: [0, 2, 3, 5, 7, 10]
+  minimum_buffer_comfort_target: 15
+  comfort_target: [3, 5, 10, 15, 20]
+  time_budget: [3, 5, 10, 15, 20, null]
+  context_reference: P2
+  weight_scenarios: [P1, P2, P3, P4]
+  eta: [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20]
+  alpha: [0, 0.05, 0.10, 0.15, 0.20, 0.25, 0.30, 0.35, 0.40, 0.45, 0.50]
+  boundary_epsilon_minutes: 0.001

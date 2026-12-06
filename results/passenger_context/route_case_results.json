@@ -1,0 +1,4800 @@
+{
+  "source": "outputs/transfer_tradeoff_examples/20260917/slide_examples.md",
+  "source_section": "Example 2 · earliest departure 2026-09-17T08:00:00+02:00",
+  "checks": {
+    "p0_matches_v1": true,
+    "heavy_luggage_comfort": true,
+    "soft_comfort_discounts_low_slack": true,
+    "above_a_minimum_excludes_a": true,
+    "below_b_budget_excludes_b": true,
+    "empty_context_reports_no_route": true,
+    "h_and_d_are_inclusive": true,
+    "zero_weights_restore_v1_scores": true
+  },
+  "replays": [
+    {
+      "scenario": "P0",
+      "preference": "time_first",
+      "h_minutes": 0,
+      "c_minutes": 0,
+      "D_minutes": null,
+      "eta_minutes": 10,
+      "alpha": 0,
+      "recommendations": {
+        "N2": "A",
+        "F2": "A",
+        "F2-Crisp": "A",
+        "N1": "A",
+        "F1": "A"
+      },
+      "routes": [
+        {
+          "route_id": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "planned_slack_seconds": 360,
+          "predicted_risk": 0.012833229315852495,
+          "prediction_supported": true,
+          "additional_time_minutes": 0.0,
+          "personal_slack_minutes": 6.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 122.28332293158525,
+          "selected_n2": true,
+          "f2_suitability": 94.777847122765,
+          "selected_f2": true,
+          "f2_crisp_suitability": 94.777847122765,
+          "selected_f2_crisp": true,
+          "n1_cost_minutes": 122.28332293158525,
+          "selected_n1": true,
+          "f1_suitability": 94.777847122765,
+          "selected_f1": true
+        },
+        {
+          "route_id": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "planned_slack_seconds": 1680,
+          "predicted_risk": 0.0010901097160742933,
+          "prediction_supported": true,
+          "additional_time_minutes": 4.0,
+          "personal_slack_minutes": 28.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 125.10901097160743,
+          "selected_n2": false,
+          "f2_suitability": 80.0,
+          "selected_f2": false,
+          "f2_crisp_suitability": 80.0,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 125.10901097160743,
+          "selected_n1": false,
+          "f1_suitability": 80.0,
+          "selected_f1": false
+        }
+      ]
+    },
+    {
+      "scenario": "P0",
+      "preference": "balanced",
+      "h_minutes": 0,
+      "c_minutes": 0,
+      "D_minutes": null,
+      "eta_minutes": 10,
+      "alpha": 0,
+      "recommendations": {
+        "N2": "A",
+        "F2": "B",
+        "F2-Crisp": "B",
+        "N1": "A",
+        "F1": "B"
+      },
+      "routes": [
+        {
+          "route_id": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "planned_slack_seconds": 360,
+          "predicted_risk": 0.012833229315852495,
+          "prediction_supported": true,
+          "additional_time_minutes": 0.0,
+          "personal_slack_minutes": 6.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 124.84996879475575,
+          "selected_n2": true,
+          "f2_suitability": 86.9446178069125,
+          "selected_f2": false,
+          "f2_crisp_suitability": 86.9446178069125,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 124.84996879475575,
+          "selected_n1": true,
+          "f1_suitability": 86.9446178069125,
+          "selected_f1": false
+        },
+        {
+          "route_id": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "planned_slack_seconds": 1680,
+          "predicted_risk": 0.0010901097160742933,
+          "prediction_supported": true,
+          "additional_time_minutes": 4.0,
+          "personal_slack_minutes": 28.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 125.32703291482228,
+          "selected_n2": false,
+          "f2_suitability": 88.0,
+          "selected_f2": true,
+          "f2_crisp_suitability": 88.0,
+          "selected_f2_crisp": true,
+          "n1_cost_minutes": 125.32703291482228,
+          "selected_n1": false,
+          "f1_suitability": 88.0,
+          "selected_f1": true
+        }
+      ]
+    },
+    {
+      "scenario": "P0",
+      "preference": "reliability_first",
+      "h_minutes": 0,
+      "c_minutes": 0,
+      "D_minutes": null,
+      "eta_minutes": 10,
+      "alpha": 0,
+      "recommendations": {
+        "N2": "B",
+        "F2": "B",
+        "F2-Crisp": "B",
+        "N1": "B",
+        "F1": "B"
+      },
+      "routes": [
+        {
+          "route_id": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "planned_slack_seconds": 360,
+          "predicted_risk": 0.012833229315852495,
+          "prediction_supported": true,
+          "additional_time_minutes": 0.0,
+          "personal_slack_minutes": 6.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 127.41661465792625,
+          "selected_n2": false,
+          "f2_suitability": 79.11138849106001,
+          "selected_f2": false,
+          "f2_crisp_suitability": 79.11138849106001,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 127.41661465792625,
+          "selected_n1": false,
+          "f1_suitability": 79.11138849106001,
+          "selected_f1": false
+        },
+        {
+          "route_id": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "planned_slack_seconds": 1680,
+          "predicted_risk": 0.0010901097160742933,
+          "prediction_supported": true,
+          "additional_time_minutes": 4.0,
+          "personal_slack_minutes": 28.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 125.54505485803715,
+          "selected_n2": true,
+          "f2_suitability": 93.60000000000001,
+          "selected_f2": true,
+          "f2_crisp_suitability": 93.60000000000001,
+          "selected_f2_crisp": true,
+          "n1_cost_minutes": 125.54505485803715,
+          "selected_n1": true,
+          "f1_suitability": 93.60000000000001,
+          "selected_f1": true
+        }
+      ]
+    },
+    {
+      "scenario": "P1",
+      "preference": "time_first",
+      "h_minutes": 0,
+      "c_minutes": 5,
+      "D_minutes": null,
+      "eta_minutes": 10,
+      "alpha": 0.2,
+      "recommendations": {
+        "N2": "A",
+        "F2": "A",
+        "F2-Crisp": "A",
+        "N1": "A",
+        "F1": "A"
+      },
+      "routes": [
+        {
+          "route_id": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "planned_slack_seconds": 360,
+          "predicted_risk": 0.012833229315852495,
+          "prediction_supported": true,
+          "additional_time_minutes": 0.0,
+          "personal_slack_minutes": 6.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 122.28332293158525,
+          "selected_n2": true,
+          "f2_suitability": 95.822277698212,
+          "selected_f2": true,
+          "f2_crisp_suitability": 95.822277698212,
+          "selected_f2_crisp": true,
+          "n1_cost_minutes": 122.28332293158525,
+          "selected_n1": true,
+          "f1_suitability": 94.777847122765,
+          "selected_f1": true
+        },
+        {
+          "route_id": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "planned_slack_seconds": 1680,
+          "predicted_risk": 0.0010901097160742933,
+          "prediction_supported": true,
+          "additional_time_minutes": 4.0,
+          "personal_slack_minutes": 28.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 125.10901097160743,
+          "selected_n2": false,
+          "f2_suitability": 84.0,
+          "selected_f2": false,
+          "f2_crisp_suitability": 84.0,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 125.10901097160743,
+          "selected_n1": false,
+          "f1_suitability": 80.0,
+          "selected_f1": false
+        }
+      ]
+    },
+    {
+      "scenario": "P1",
+      "preference": "balanced",
+      "h_minutes": 0,
+      "c_minutes": 5,
+      "D_minutes": null,
+      "eta_minutes": 10,
+      "alpha": 0.2,
+      "recommendations": {
+        "N2": "A",
+        "F2": "B",
+        "F2-Crisp": "B",
+        "N1": "A",
+        "F1": "B"
+      },
+      "routes": [
+        {
+          "route_id": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "planned_slack_seconds": 360,
+          "predicted_risk": 0.012833229315852495,
+          "prediction_supported": true,
+          "additional_time_minutes": 0.0,
+          "personal_slack_minutes": 6.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 124.84996879475575,
+          "selected_n2": true,
+          "f2_suitability": 89.55569424553,
+          "selected_f2": false,
+          "f2_crisp_suitability": 89.55569424553,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 124.84996879475575,
+          "selected_n1": true,
+          "f1_suitability": 86.9446178069125,
+          "selected_f1": false
+        },
+        {
+          "route_id": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "planned_slack_seconds": 1680,
+          "predicted_risk": 0.0010901097160742933,
+          "prediction_supported": true,
+          "additional_time_minutes": 4.0,
+          "personal_slack_minutes": 28.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 125.32703291482228,
+          "selected_n2": false,
+          "f2_suitability": 90.4,
+          "selected_f2": true,
+          "f2_crisp_suitability": 90.4,
+          "selected_f2_crisp": true,
+          "n1_cost_minutes": 125.32703291482228,
+          "selected_n1": false,
+          "f1_suitability": 88.0,
+          "selected_f1": true
+        }
+      ]
+    },
+    {
+      "scenario": "P1",
+      "preference": "reliability_first",
+      "h_minutes": 0,
+      "c_minutes": 5,
+      "D_minutes": null,
+      "eta_minutes": 10,
+      "alpha": 0.2,
+      "recommendations": {
+        "N2": "B",
+        "F2": "B",
+        "F2-Crisp": "B",
+        "N1": "B",
+        "F1": "B"
+      },
+      "routes": [
+        {
+          "route_id": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "planned_slack_seconds": 360,
+          "predicted_risk": 0.012833229315852495,
+          "prediction_supported": true,
+          "additional_time_minutes": 0.0,
+          "personal_slack_minutes": 6.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 127.41661465792625,
+          "selected_n2": false,
+          "f2_suitability": 83.28911079284802,
+          "selected_f2": false,
+          "f2_crisp_suitability": 83.28911079284802,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 127.41661465792625,
+          "selected_n1": false,
+          "f1_suitability": 79.11138849106001,
+          "selected_f1": false
+        },
+        {
+          "route_id": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "planned_slack_seconds": 1680,
+          "predicted_risk": 0.0010901097160742933,
+          "prediction_supported": true,
+          "additional_time_minutes": 4.0,
+          "personal_slack_minutes": 28.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 125.54505485803715,
+          "selected_n2": true,
+          "f2_suitability": 94.88000000000001,
+          "selected_f2": true,
+          "f2_crisp_suitability": 94.88000000000001,
+          "selected_f2_crisp": true,
+          "n1_cost_minutes": 125.54505485803715,
+          "selected_n1": true,
+          "f1_suitability": 93.60000000000001,
+          "selected_f1": true
+        }
+      ]
+    },
+    {
+      "scenario": "P2",
+      "preference": "time_first",
+      "h_minutes": 3,
+      "c_minutes": 10,
+      "D_minutes": null,
+      "eta_minutes": 10,
+      "alpha": 0.2,
+      "recommendations": {
+        "N2": "B",
+        "F2": "A",
+        "F2-Crisp": "B",
+        "N1": "A",
+        "F1": "A"
+      },
+      "routes": [
+        {
+          "route_id": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "planned_slack_seconds": 360,
+          "predicted_risk": 0.012833229315852495,
+          "prediction_supported": true,
+          "additional_time_minutes": 0.0,
+          "personal_slack_minutes": 3.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.5714285714285714,
+          "membership_comfortable": 0.42857142857142855,
+          "comfort_term": "Tight",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 127.99760864587095,
+          "selected_n2": false,
+          "f2_suitability": 84.39370626964057,
+          "selected_f2": true,
+          "f2_crisp_suitability": 75.822277698212,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 122.28332293158525,
+          "selected_n1": true,
+          "f1_suitability": 94.777847122765,
+          "selected_f1": true
+        },
+        {
+          "route_id": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "planned_slack_seconds": 1680,
+          "predicted_risk": 0.0010901097160742933,
+          "prediction_supported": true,
+          "additional_time_minutes": 4.0,
+          "personal_slack_minutes": 25.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 125.10901097160743,
+          "selected_n2": true,
+          "f2_suitability": 84.0,
+          "selected_f2": false,
+          "f2_crisp_suitability": 84.0,
+          "selected_f2_crisp": true,
+          "n1_cost_minutes": 125.10901097160743,
+          "selected_n1": false,
+          "f1_suitability": 80.0,
+          "selected_f1": false
+        }
+      ]
+    },
+    {
+      "scenario": "P2",
+      "preference": "balanced",
+      "h_minutes": 3,
+      "c_minutes": 10,
+      "D_minutes": null,
+      "eta_minutes": 10,
+      "alpha": 0.2,
+      "recommendations": {
+        "N2": "B",
+        "F2": "B",
+        "F2-Crisp": "B",
+        "N1": "A",
+        "F1": "B"
+      },
+      "routes": [
+        {
+          "route_id": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "planned_slack_seconds": 360,
+          "predicted_risk": 0.012833229315852495,
+          "prediction_supported": true,
+          "additional_time_minutes": 0.0,
+          "personal_slack_minutes": 3.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.5714285714285714,
+          "membership_comfortable": 0.42857142857142855,
+          "comfort_term": "Tight",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 130.56425450904146,
+          "selected_n2": false,
+          "f2_suitability": 78.12712281695858,
+          "selected_f2": false,
+          "f2_crisp_suitability": 69.55569424553,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 124.84996879475575,
+          "selected_n1": true,
+          "f1_suitability": 86.9446178069125,
+          "selected_f1": false
+        },
+        {
+          "route_id": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "planned_slack_seconds": 1680,
+          "predicted_risk": 0.0010901097160742933,
+          "prediction_supported": true,
+          "additional_time_minutes": 4.0,
+          "personal_slack_minutes": 25.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 125.32703291482228,
+          "selected_n2": true,
+          "f2_suitability": 90.4,
+          "selected_f2": true,
+          "f2_crisp_suitability": 90.4,
+          "selected_f2_crisp": true,
+          "n1_cost_minutes": 125.32703291482228,
+          "selected_n1": false,
+          "f1_suitability": 88.0,
+          "selected_f1": true
+        }
+      ]
+    },
+    {
+      "scenario": "P2",
+      "preference": "reliability_first",
+      "h_minutes": 3,
+      "c_minutes": 10,
+      "D_minutes": null,
+      "eta_minutes": 10,
+      "alpha": 0.2,
+      "recommendations": {
+        "N2": "B",
+        "F2": "B",
+        "F2-Crisp": "B",
+        "N1": "B",
+        "F1": "B"
+      },
+      "routes": [
+        {
+          "route_id": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "planned_slack_seconds": 360,
+          "predicted_risk": 0.012833229315852495,
+          "prediction_supported": true,
+          "additional_time_minutes": 0.0,
+          "personal_slack_minutes": 3.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.5714285714285714,
+          "membership_comfortable": 0.42857142857142855,
+          "comfort_term": "Tight",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 133.13090037221195,
+          "selected_n2": false,
+          "f2_suitability": 71.86053936427659,
+          "selected_f2": false,
+          "f2_crisp_suitability": 63.289110792848014,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 127.41661465792625,
+          "selected_n1": false,
+          "f1_suitability": 79.11138849106001,
+          "selected_f1": false
+        },
+        {
+          "route_id": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "planned_slack_seconds": 1680,
+          "predicted_risk": 0.0010901097160742933,
+          "prediction_supported": true,
+          "additional_time_minutes": 4.0,
+          "personal_slack_minutes": 25.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 125.54505485803715,
+          "selected_n2": true,
+          "f2_suitability": 94.88000000000001,
+          "selected_f2": true,
+          "f2_crisp_suitability": 94.88000000000001,
+          "selected_f2_crisp": true,
+          "n1_cost_minutes": 125.54505485803715,
+          "selected_n1": true,
+          "f1_suitability": 93.60000000000001,
+          "selected_f1": true
+        }
+      ]
+    },
+    {
+      "scenario": "P3",
+      "preference": "time_first",
+      "h_minutes": 5,
+      "c_minutes": 15,
+      "D_minutes": null,
+      "eta_minutes": 10,
+      "alpha": 0.2,
+      "recommendations": {
+        "N2": "B",
+        "F2": "B",
+        "F2-Crisp": "B",
+        "N1": "A",
+        "F1": "A"
+      },
+      "routes": [
+        {
+          "route_id": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "planned_slack_seconds": 360,
+          "predicted_risk": 0.012833229315852495,
+          "prediction_supported": true,
+          "additional_time_minutes": 0.0,
+          "personal_slack_minutes": 1.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.9,
+          "membership_comfortable": 0.1,
+          "comfort_term": "Tight",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 131.28332293158525,
+          "selected_n2": false,
+          "f2_suitability": 77.822277698212,
+          "selected_f2": false,
+          "f2_crisp_suitability": 75.822277698212,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 122.28332293158525,
+          "selected_n1": true,
+          "f1_suitability": 94.777847122765,
+          "selected_f1": true
+        },
+        {
+          "route_id": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "planned_slack_seconds": 1680,
+          "predicted_risk": 0.0010901097160742933,
+          "prediction_supported": true,
+          "additional_time_minutes": 4.0,
+          "personal_slack_minutes": 23.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 125.10901097160743,
+          "selected_n2": true,
+          "f2_suitability": 84.0,
+          "selected_f2": true,
+          "f2_crisp_suitability": 84.0,
+          "selected_f2_crisp": true,
+          "n1_cost_minutes": 125.10901097160743,
+          "selected_n1": false,
+          "f1_suitability": 80.0,
+          "selected_f1": false
+        }
+      ]
+    },
+    {
+      "scenario": "P3",
+      "preference": "balanced",
+      "h_minutes": 5,
+      "c_minutes": 15,
+      "D_minutes": null,
+      "eta_minutes": 10,
+      "alpha": 0.2,
+      "recommendations": {
+        "N2": "B",
+        "F2": "B",
+        "F2-Crisp": "B",
+        "N1": "A",
+        "F1": "B"
+      },
+      "routes": [
+        {
+          "route_id": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "planned_slack_seconds": 360,
+          "predicted_risk": 0.012833229315852495,
+          "prediction_supported": true,
+          "additional_time_minutes": 0.0,
+          "personal_slack_minutes": 1.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.9,
+          "membership_comfortable": 0.1,
+          "comfort_term": "Tight",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 133.84996879475574,
+          "selected_n2": false,
+          "f2_suitability": 71.55569424553,
+          "selected_f2": false,
+          "f2_crisp_suitability": 69.55569424553,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 124.84996879475575,
+          "selected_n1": true,
+          "f1_suitability": 86.9446178069125,
+          "selected_f1": false
+        },
+        {
+          "route_id": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "planned_slack_seconds": 1680,
+          "predicted_risk": 0.0010901097160742933,
+          "prediction_supported": true,
+          "additional_time_minutes": 4.0,
+          "personal_slack_minutes": 23.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 125.32703291482228,
+          "selected_n2": true,
+          "f2_suitability": 90.4,
+          "selected_f2": true,
+          "f2_crisp_suitability": 90.4,
+          "selected_f2_crisp": true,
+          "n1_cost_minutes": 125.32703291482228,
+          "selected_n1": false,
+          "f1_suitability": 88.0,
+          "selected_f1": true
+        }
+      ]
+    },
+    {
+      "scenario": "P3",
+      "preference": "reliability_first",
+      "h_minutes": 5,
+      "c_minutes": 15,
+      "D_minutes": null,
+      "eta_minutes": 10,
+      "alpha": 0.2,
+      "recommendations": {
+        "N2": "B",
+        "F2": "B",
+        "F2-Crisp": "B",
+        "N1": "B",
+        "F1": "B"
+      },
+      "routes": [
+        {
+          "route_id": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "planned_slack_seconds": 360,
+          "predicted_risk": 0.012833229315852495,
+          "prediction_supported": true,
+          "additional_time_minutes": 0.0,
+          "personal_slack_minutes": 1.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.9,
+          "membership_comfortable": 0.1,
+          "comfort_term": "Tight",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 136.41661465792623,
+          "selected_n2": false,
+          "f2_suitability": 65.28911079284802,
+          "selected_f2": false,
+          "f2_crisp_suitability": 63.289110792848014,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 127.41661465792625,
+          "selected_n1": false,
+          "f1_suitability": 79.11138849106001,
+          "selected_f1": false
+        },
+        {
+          "route_id": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "planned_slack_seconds": 1680,
+          "predicted_risk": 0.0010901097160742933,
+          "prediction_supported": true,
+          "additional_time_minutes": 4.0,
+          "personal_slack_minutes": 23.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 125.54505485803715,
+          "selected_n2": true,
+          "f2_suitability": 94.88000000000001,
+          "selected_f2": true,
+          "f2_crisp_suitability": 94.88000000000001,
+          "selected_f2_crisp": true,
+          "n1_cost_minutes": 125.54505485803715,
+          "selected_n1": true,
+          "f1_suitability": 93.60000000000001,
+          "selected_f1": true
+        }
+      ]
+    },
+    {
+      "scenario": "P4",
+      "preference": "time_first",
+      "h_minutes": 3,
+      "c_minutes": 10,
+      "D_minutes": 5,
+      "eta_minutes": 10,
+      "alpha": 0.2,
+      "recommendations": {
+        "N2": "B",
+        "F2": "A",
+        "F2-Crisp": "B",
+        "N1": "A",
+        "F1": "A"
+      },
+      "routes": [
+        {
+          "route_id": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "planned_slack_seconds": 360,
+          "predicted_risk": 0.012833229315852495,
+          "prediction_supported": true,
+          "additional_time_minutes": 0.0,
+          "personal_slack_minutes": 3.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.5714285714285714,
+          "membership_comfortable": 0.42857142857142855,
+          "comfort_term": "Tight",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 127.99760864587095,
+          "selected_n2": false,
+          "f2_suitability": 84.39370626964057,
+          "selected_f2": true,
+          "f2_crisp_suitability": 75.822277698212,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 122.28332293158525,
+          "selected_n1": true,
+          "f1_suitability": 94.777847122765,
+          "selected_f1": true
+        },
+        {
+          "route_id": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "planned_slack_seconds": 1680,
+          "predicted_risk": 0.0010901097160742933,
+          "prediction_supported": true,
+          "additional_time_minutes": 4.0,
+          "personal_slack_minutes": 25.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 125.10901097160743,
+          "selected_n2": true,
+          "f2_suitability": 84.0,
+          "selected_f2": false,
+          "f2_crisp_suitability": 84.0,
+          "selected_f2_crisp": true,
+          "n1_cost_minutes": 125.10901097160743,
+          "selected_n1": false,
+          "f1_suitability": 80.0,
+          "selected_f1": false
+        }
+      ]
+    },
+    {
+      "scenario": "P4",
+      "preference": "balanced",
+      "h_minutes": 3,
+      "c_minutes": 10,
+      "D_minutes": 5,
+      "eta_minutes": 10,
+      "alpha": 0.2,
+      "recommendations": {
+        "N2": "B",
+        "F2": "B",
+        "F2-Crisp": "B",
+        "N1": "A",
+        "F1": "B"
+      },
+      "routes": [
+        {
+          "route_id": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "planned_slack_seconds": 360,
+          "predicted_risk": 0.012833229315852495,
+          "prediction_supported": true,
+          "additional_time_minutes": 0.0,
+          "personal_slack_minutes": 3.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.5714285714285714,
+          "membership_comfortable": 0.42857142857142855,
+          "comfort_term": "Tight",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 130.56425450904146,
+          "selected_n2": false,
+          "f2_suitability": 78.12712281695858,
+          "selected_f2": false,
+          "f2_crisp_suitability": 69.55569424553,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 124.84996879475575,
+          "selected_n1": true,
+          "f1_suitability": 86.9446178069125,
+          "selected_f1": false
+        },
+        {
+          "route_id": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "planned_slack_seconds": 1680,
+          "predicted_risk": 0.0010901097160742933,
+          "prediction_supported": true,
+          "additional_time_minutes": 4.0,
+          "personal_slack_minutes": 25.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 125.32703291482228,
+          "selected_n2": true,
+          "f2_suitability": 90.4,
+          "selected_f2": true,
+          "f2_crisp_suitability": 90.4,
+          "selected_f2_crisp": true,
+          "n1_cost_minutes": 125.32703291482228,
+          "selected_n1": false,
+          "f1_suitability": 88.0,
+          "selected_f1": true
+        }
+      ]
+    },
+    {
+      "scenario": "P4",
+      "preference": "reliability_first",
+      "h_minutes": 3,
+      "c_minutes": 10,
+      "D_minutes": 5,
+      "eta_minutes": 10,
+      "alpha": 0.2,
+      "recommendations": {
+        "N2": "B",
+        "F2": "B",
+        "F2-Crisp": "B",
+        "N1": "B",
+        "F1": "B"
+      },
+      "routes": [
+        {
+          "route_id": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "planned_slack_seconds": 360,
+          "predicted_risk": 0.012833229315852495,
+          "prediction_supported": true,
+          "additional_time_minutes": 0.0,
+          "personal_slack_minutes": 3.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.5714285714285714,
+          "membership_comfortable": 0.42857142857142855,
+          "comfort_term": "Tight",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 133.13090037221195,
+          "selected_n2": false,
+          "f2_suitability": 71.86053936427659,
+          "selected_f2": false,
+          "f2_crisp_suitability": 63.289110792848014,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 127.41661465792625,
+          "selected_n1": false,
+          "f1_suitability": 79.11138849106001,
+          "selected_f1": false
+        },
+        {
+          "route_id": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "planned_slack_seconds": 1680,
+          "predicted_risk": 0.0010901097160742933,
+          "prediction_supported": true,
+          "additional_time_minutes": 4.0,
+          "personal_slack_minutes": 25.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 125.54505485803715,
+          "selected_n2": true,
+          "f2_suitability": 94.88000000000001,
+          "selected_f2": true,
+          "f2_crisp_suitability": 94.88000000000001,
+          "selected_f2_crisp": true,
+          "n1_cost_minutes": 125.54505485803715,
+          "selected_n1": true,
+          "f1_suitability": 93.60000000000001,
+          "selected_f1": true
+        }
+      ]
+    },
+    {
+      "scenario": "minimum_above_a",
+      "preference": "time_first",
+      "h_minutes": 6.001,
+      "c_minutes": 10,
+      "D_minutes": null,
+      "eta_minutes": 10,
+      "alpha": 0.2,
+      "recommendations": {
+        "N2": "B",
+        "F2": "B",
+        "F2-Crisp": "B",
+        "N1": "A",
+        "F1": "A"
+      },
+      "routes": [
+        {
+          "route_id": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "planned_slack_seconds": 360,
+          "predicted_risk": 0.012833229315852495,
+          "prediction_supported": true,
+          "additional_time_minutes": 0.0,
+          "personal_slack_minutes": -0.001000000000000334,
+          "meets_minimum": false,
+          "within_time_budget": true,
+          "context_eligible": false,
+          "membership_insufficient": 1.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 0.0,
+          "comfort_term": "Insufficient",
+          "pareto_dominated_3d": null,
+          "n2_cost_minutes": null,
+          "selected_n2": false,
+          "f2_suitability": null,
+          "selected_f2": false,
+          "f2_crisp_suitability": null,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 122.28332293158525,
+          "selected_n1": true,
+          "f1_suitability": 94.777847122765,
+          "selected_f1": true
+        },
+        {
+          "route_id": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "planned_slack_seconds": 1680,
+          "predicted_risk": 0.0010901097160742933,
+          "prediction_supported": true,
+          "additional_time_minutes": 4.0,
+          "personal_slack_minutes": 21.999,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 125.10901097160743,
+          "selected_n2": true,
+          "f2_suitability": 84.0,
+          "selected_f2": true,
+          "f2_crisp_suitability": 84.0,
+          "selected_f2_crisp": true,
+          "n1_cost_minutes": 125.10901097160743,
+          "selected_n1": false,
+          "f1_suitability": 80.0,
+          "selected_f1": false
+        }
+      ]
+    },
+    {
+      "scenario": "minimum_above_a",
+      "preference": "balanced",
+      "h_minutes": 6.001,
+      "c_minutes": 10,
+      "D_minutes": null,
+      "eta_minutes": 10,
+      "alpha": 0.2,
+      "recommendations": {
+        "N2": "B",
+        "F2": "B",
+        "F2-Crisp": "B",
+        "N1": "A",
+        "F1": "B"
+      },
+      "routes": [
+        {
+          "route_id": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "planned_slack_seconds": 360,
+          "predicted_risk": 0.012833229315852495,
+          "prediction_supported": true,
+          "additional_time_minutes": 0.0,
+          "personal_slack_minutes": -0.001000000000000334,
+          "meets_minimum": false,
+          "within_time_budget": true,
+          "context_eligible": false,
+          "membership_insufficient": 1.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 0.0,
+          "comfort_term": "Insufficient",
+          "pareto_dominated_3d": null,
+          "n2_cost_minutes": null,
+          "selected_n2": false,
+          "f2_suitability": null,
+          "selected_f2": false,
+          "f2_crisp_suitability": null,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 124.84996879475575,
+          "selected_n1": true,
+          "f1_suitability": 86.9446178069125,
+          "selected_f1": false
+        },
+        {
+          "route_id": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "planned_slack_seconds": 1680,
+          "predicted_risk": 0.0010901097160742933,
+          "prediction_supported": true,
+          "additional_time_minutes": 4.0,
+          "personal_slack_minutes": 21.999,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 125.32703291482228,
+          "selected_n2": true,
+          "f2_suitability": 90.4,
+          "selected_f2": true,
+          "f2_crisp_suitability": 90.4,
+          "selected_f2_crisp": true,
+          "n1_cost_minutes": 125.32703291482228,
+          "selected_n1": false,
+          "f1_suitability": 88.0,
+          "selected_f1": true
+        }
+      ]
+    },
+    {
+      "scenario": "minimum_above_a",
+      "preference": "reliability_first",
+      "h_minutes": 6.001,
+      "c_minutes": 10,
+      "D_minutes": null,
+      "eta_minutes": 10,
+      "alpha": 0.2,
+      "recommendations": {
+        "N2": "B",
+        "F2": "B",
+        "F2-Crisp": "B",
+        "N1": "B",
+        "F1": "B"
+      },
+      "routes": [
+        {
+          "route_id": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "planned_slack_seconds": 360,
+          "predicted_risk": 0.012833229315852495,
+          "prediction_supported": true,
+          "additional_time_minutes": 0.0,
+          "personal_slack_minutes": -0.001000000000000334,
+          "meets_minimum": false,
+          "within_time_budget": true,
+          "context_eligible": false,
+          "membership_insufficient": 1.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 0.0,
+          "comfort_term": "Insufficient",
+          "pareto_dominated_3d": null,
+          "n2_cost_minutes": null,
+          "selected_n2": false,
+          "f2_suitability": null,
+          "selected_f2": false,
+          "f2_crisp_suitability": null,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 127.41661465792625,
+          "selected_n1": false,
+          "f1_suitability": 79.11138849106001,
+          "selected_f1": false
+        },
+        {
+          "route_id": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "planned_slack_seconds": 1680,
+          "predicted_risk": 0.0010901097160742933,
+          "prediction_supported": true,
+          "additional_time_minutes": 4.0,
+          "personal_slack_minutes": 21.999,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 125.54505485803715,
+          "selected_n2": true,
+          "f2_suitability": 94.88000000000001,
+          "selected_f2": true,
+          "f2_crisp_suitability": 94.88000000000001,
+          "selected_f2_crisp": true,
+          "n1_cost_minutes": 125.54505485803715,
+          "selected_n1": true,
+          "f1_suitability": 93.60000000000001,
+          "selected_f1": true
+        }
+      ]
+    },
+    {
+      "scenario": "budget_below_b",
+      "preference": "time_first",
+      "h_minutes": 3,
+      "c_minutes": 10,
+      "D_minutes": 3.999,
+      "eta_minutes": 10,
+      "alpha": 0.2,
+      "recommendations": {
+        "N2": "A",
+        "F2": "A",
+        "F2-Crisp": "A",
+        "N1": "A",
+        "F1": "A"
+      },
+      "routes": [
+        {
+          "route_id": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "planned_slack_seconds": 360,
+          "predicted_risk": 0.012833229315852495,
+          "prediction_supported": true,
+          "additional_time_minutes": 0.0,
+          "personal_slack_minutes": 3.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.5714285714285714,
+          "membership_comfortable": 0.42857142857142855,
+          "comfort_term": "Tight",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 127.99760864587095,
+          "selected_n2": true,
+          "f2_suitability": 84.39370626964057,
+          "selected_f2": true,
+          "f2_crisp_suitability": 75.822277698212,
+          "selected_f2_crisp": true,
+          "n1_cost_minutes": 122.28332293158525,
+          "selected_n1": true,
+          "f1_suitability": 94.777847122765,
+          "selected_f1": true
+        },
+        {
+          "route_id": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "planned_slack_seconds": 1680,
+          "predicted_risk": 0.0010901097160742933,
+          "prediction_supported": true,
+          "additional_time_minutes": 4.0,
+          "personal_slack_minutes": 25.0,
+          "meets_minimum": true,
+          "within_time_budget": false,
+          "context_eligible": false,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": null,
+          "n2_cost_minutes": null,
+          "selected_n2": false,
+          "f2_suitability": null,
+          "selected_f2": false,
+          "f2_crisp_suitability": null,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 125.10901097160743,
+          "selected_n1": false,
+          "f1_suitability": 80.0,
+          "selected_f1": false
+        }
+      ]
+    },
+    {
+      "scenario": "budget_below_b",
+      "preference": "balanced",
+      "h_minutes": 3,
+      "c_minutes": 10,
+      "D_minutes": 3.999,
+      "eta_minutes": 10,
+      "alpha": 0.2,
+      "recommendations": {
+        "N2": "A",
+        "F2": "A",
+        "F2-Crisp": "A",
+        "N1": "A",
+        "F1": "B"
+      },
+      "routes": [
+        {
+          "route_id": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "planned_slack_seconds": 360,
+          "predicted_risk": 0.012833229315852495,
+          "prediction_supported": true,
+          "additional_time_minutes": 0.0,
+          "personal_slack_minutes": 3.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.5714285714285714,
+          "membership_comfortable": 0.42857142857142855,
+          "comfort_term": "Tight",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 130.56425450904146,
+          "selected_n2": true,
+          "f2_suitability": 78.12712281695858,
+          "selected_f2": true,
+          "f2_crisp_suitability": 69.55569424553,
+          "selected_f2_crisp": true,
+          "n1_cost_minutes": 124.84996879475575,
+          "selected_n1": true,
+          "f1_suitability": 86.9446178069125,
+          "selected_f1": false
+        },
+        {
+          "route_id": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "planned_slack_seconds": 1680,
+          "predicted_risk": 0.0010901097160742933,
+          "prediction_supported": true,
+          "additional_time_minutes": 4.0,
+          "personal_slack_minutes": 25.0,
+          "meets_minimum": true,
+          "within_time_budget": false,
+          "context_eligible": false,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": null,
+          "n2_cost_minutes": null,
+          "selected_n2": false,
+          "f2_suitability": null,
+          "selected_f2": false,
+          "f2_crisp_suitability": null,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 125.32703291482228,
+          "selected_n1": false,
+          "f1_suitability": 88.0,
+          "selected_f1": true
+        }
+      ]
+    },
+    {
+      "scenario": "budget_below_b",
+      "preference": "reliability_first",
+      "h_minutes": 3,
+      "c_minutes": 10,
+      "D_minutes": 3.999,
+      "eta_minutes": 10,
+      "alpha": 0.2,
+      "recommendations": {
+        "N2": "A",
+        "F2": "A",
+        "F2-Crisp": "A",
+        "N1": "B",
+        "F1": "B"
+      },
+      "routes": [
+        {
+          "route_id": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "planned_slack_seconds": 360,
+          "predicted_risk": 0.012833229315852495,
+          "prediction_supported": true,
+          "additional_time_minutes": 0.0,
+          "personal_slack_minutes": 3.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.5714285714285714,
+          "membership_comfortable": 0.42857142857142855,
+          "comfort_term": "Tight",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 133.13090037221195,
+          "selected_n2": true,
+          "f2_suitability": 71.86053936427659,
+          "selected_f2": true,
+          "f2_crisp_suitability": 63.289110792848014,
+          "selected_f2_crisp": true,
+          "n1_cost_minutes": 127.41661465792625,
+          "selected_n1": false,
+          "f1_suitability": 79.11138849106001,
+          "selected_f1": false
+        },
+        {
+          "route_id": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "planned_slack_seconds": 1680,
+          "predicted_risk": 0.0010901097160742933,
+          "prediction_supported": true,
+          "additional_time_minutes": 4.0,
+          "personal_slack_minutes": 25.0,
+          "meets_minimum": true,
+          "within_time_budget": false,
+          "context_eligible": false,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": null,
+          "n2_cost_minutes": null,
+          "selected_n2": false,
+          "f2_suitability": null,
+          "selected_f2": false,
+          "f2_crisp_suitability": null,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 125.54505485803715,
+          "selected_n1": true,
+          "f1_suitability": 93.60000000000001,
+          "selected_f1": true
+        }
+      ]
+    },
+    {
+      "scenario": "no_eligible_route",
+      "preference": "time_first",
+      "h_minutes": 6.001,
+      "c_minutes": 10,
+      "D_minutes": 3.999,
+      "eta_minutes": 10,
+      "alpha": 0.2,
+      "recommendations": {
+        "N2": null,
+        "F2": null,
+        "F2-Crisp": null,
+        "N1": "A",
+        "F1": "A"
+      },
+      "routes": [
+        {
+          "route_id": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "planned_slack_seconds": 360,
+          "predicted_risk": 0.012833229315852495,
+          "prediction_supported": true,
+          "additional_time_minutes": 0.0,
+          "personal_slack_minutes": -0.001000000000000334,
+          "meets_minimum": false,
+          "within_time_budget": true,
+          "context_eligible": false,
+          "membership_insufficient": 1.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 0.0,
+          "comfort_term": "Insufficient",
+          "pareto_dominated_3d": null,
+          "n2_cost_minutes": null,
+          "selected_n2": false,
+          "f2_suitability": null,
+          "selected_f2": false,
+          "f2_crisp_suitability": null,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 122.28332293158525,
+          "selected_n1": true,
+          "f1_suitability": 94.777847122765,
+          "selected_f1": true
+        },
+        {
+          "route_id": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "planned_slack_seconds": 1680,
+          "predicted_risk": 0.0010901097160742933,
+          "prediction_supported": true,
+          "additional_time_minutes": 4.0,
+          "personal_slack_minutes": 21.999,
+          "meets_minimum": true,
+          "within_time_budget": false,
+          "context_eligible": false,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": null,
+          "n2_cost_minutes": null,
+          "selected_n2": false,
+          "f2_suitability": null,
+          "selected_f2": false,
+          "f2_crisp_suitability": null,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 125.10901097160743,
+          "selected_n1": false,
+          "f1_suitability": 80.0,
+          "selected_f1": false
+        }
+      ]
+    },
+    {
+      "scenario": "no_eligible_route",
+      "preference": "balanced",
+      "h_minutes": 6.001,
+      "c_minutes": 10,
+      "D_minutes": 3.999,
+      "eta_minutes": 10,
+      "alpha": 0.2,
+      "recommendations": {
+        "N2": null,
+        "F2": null,
+        "F2-Crisp": null,
+        "N1": "A",
+        "F1": "B"
+      },
+      "routes": [
+        {
+          "route_id": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "planned_slack_seconds": 360,
+          "predicted_risk": 0.012833229315852495,
+          "prediction_supported": true,
+          "additional_time_minutes": 0.0,
+          "personal_slack_minutes": -0.001000000000000334,
+          "meets_minimum": false,
+          "within_time_budget": true,
+          "context_eligible": false,
+          "membership_insufficient": 1.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 0.0,
+          "comfort_term": "Insufficient",
+          "pareto_dominated_3d": null,
+          "n2_cost_minutes": null,
+          "selected_n2": false,
+          "f2_suitability": null,
+          "selected_f2": false,
+          "f2_crisp_suitability": null,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 124.84996879475575,
+          "selected_n1": true,
+          "f1_suitability": 86.9446178069125,
+          "selected_f1": false
+        },
+        {
+          "route_id": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "planned_slack_seconds": 1680,
+          "predicted_risk": 0.0010901097160742933,
+          "prediction_supported": true,
+          "additional_time_minutes": 4.0,
+          "personal_slack_minutes": 21.999,
+          "meets_minimum": true,
+          "within_time_budget": false,
+          "context_eligible": false,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": null,
+          "n2_cost_minutes": null,
+          "selected_n2": false,
+          "f2_suitability": null,
+          "selected_f2": false,
+          "f2_crisp_suitability": null,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 125.32703291482228,
+          "selected_n1": false,
+          "f1_suitability": 88.0,
+          "selected_f1": true
+        }
+      ]
+    },
+    {
+      "scenario": "no_eligible_route",
+      "preference": "reliability_first",
+      "h_minutes": 6.001,
+      "c_minutes": 10,
+      "D_minutes": 3.999,
+      "eta_minutes": 10,
+      "alpha": 0.2,
+      "recommendations": {
+        "N2": null,
+        "F2": null,
+        "F2-Crisp": null,
+        "N1": "B",
+        "F1": "B"
+      },
+      "routes": [
+        {
+          "route_id": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "planned_slack_seconds": 360,
+          "predicted_risk": 0.012833229315852495,
+          "prediction_supported": true,
+          "additional_time_minutes": 0.0,
+          "personal_slack_minutes": -0.001000000000000334,
+          "meets_minimum": false,
+          "within_time_budget": true,
+          "context_eligible": false,
+          "membership_insufficient": 1.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 0.0,
+          "comfort_term": "Insufficient",
+          "pareto_dominated_3d": null,
+          "n2_cost_minutes": null,
+          "selected_n2": false,
+          "f2_suitability": null,
+          "selected_f2": false,
+          "f2_crisp_suitability": null,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 127.41661465792625,
+          "selected_n1": false,
+          "f1_suitability": 79.11138849106001,
+          "selected_f1": false
+        },
+        {
+          "route_id": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "planned_slack_seconds": 1680,
+          "predicted_risk": 0.0010901097160742933,
+          "prediction_supported": true,
+          "additional_time_minutes": 4.0,
+          "personal_slack_minutes": 21.999,
+          "meets_minimum": true,
+          "within_time_budget": false,
+          "context_eligible": false,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": null,
+          "n2_cost_minutes": null,
+          "selected_n2": false,
+          "f2_suitability": null,
+          "selected_f2": false,
+          "f2_crisp_suitability": null,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 125.54505485803715,
+          "selected_n1": true,
+          "f1_suitability": 93.60000000000001,
+          "selected_f1": true
+        }
+      ]
+    },
+    {
+      "scenario": "inclusive_boundaries",
+      "preference": "time_first",
+      "h_minutes": 6,
+      "c_minutes": 10,
+      "D_minutes": 4,
+      "eta_minutes": 10,
+      "alpha": 0.2,
+      "recommendations": {
+        "N2": "B",
+        "F2": "B",
+        "F2-Crisp": "B",
+        "N1": "A",
+        "F1": "A"
+      },
+      "routes": [
+        {
+          "route_id": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "planned_slack_seconds": 360,
+          "predicted_risk": 0.012833229315852495,
+          "prediction_supported": true,
+          "additional_time_minutes": 0.0,
+          "personal_slack_minutes": 0.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 1.0,
+          "membership_comfortable": 0.0,
+          "comfort_term": "Tight",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 132.28332293158525,
+          "selected_n2": false,
+          "f2_suitability": 75.822277698212,
+          "selected_f2": false,
+          "f2_crisp_suitability": 75.822277698212,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 122.28332293158525,
+          "selected_n1": true,
+          "f1_suitability": 94.777847122765,
+          "selected_f1": true
+        },
+        {
+          "route_id": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "planned_slack_seconds": 1680,
+          "predicted_risk": 0.0010901097160742933,
+          "prediction_supported": true,
+          "additional_time_minutes": 4.0,
+          "personal_slack_minutes": 22.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 125.10901097160743,
+          "selected_n2": true,
+          "f2_suitability": 84.0,
+          "selected_f2": true,
+          "f2_crisp_suitability": 84.0,
+          "selected_f2_crisp": true,
+          "n1_cost_minutes": 125.10901097160743,
+          "selected_n1": false,
+          "f1_suitability": 80.0,
+          "selected_f1": false
+        }
+      ]
+    },
+    {
+      "scenario": "inclusive_boundaries",
+      "preference": "balanced",
+      "h_minutes": 6,
+      "c_minutes": 10,
+      "D_minutes": 4,
+      "eta_minutes": 10,
+      "alpha": 0.2,
+      "recommendations": {
+        "N2": "B",
+        "F2": "B",
+        "F2-Crisp": "B",
+        "N1": "A",
+        "F1": "B"
+      },
+      "routes": [
+        {
+          "route_id": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "planned_slack_seconds": 360,
+          "predicted_risk": 0.012833229315852495,
+          "prediction_supported": true,
+          "additional_time_minutes": 0.0,
+          "personal_slack_minutes": 0.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 1.0,
+          "membership_comfortable": 0.0,
+          "comfort_term": "Tight",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 134.84996879475574,
+          "selected_n2": false,
+          "f2_suitability": 69.55569424553,
+          "selected_f2": false,
+          "f2_crisp_suitability": 69.55569424553,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 124.84996879475575,
+          "selected_n1": true,
+          "f1_suitability": 86.9446178069125,
+          "selected_f1": false
+        },
+        {
+          "route_id": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "planned_slack_seconds": 1680,
+          "predicted_risk": 0.0010901097160742933,
+          "prediction_supported": true,
+          "additional_time_minutes": 4.0,
+          "personal_slack_minutes": 22.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 125.32703291482228,
+          "selected_n2": true,
+          "f2_suitability": 90.4,
+          "selected_f2": true,
+          "f2_crisp_suitability": 90.4,
+          "selected_f2_crisp": true,
+          "n1_cost_minutes": 125.32703291482228,
+          "selected_n1": false,
+          "f1_suitability": 88.0,
+          "selected_f1": true
+        }
+      ]
+    },
+    {
+      "scenario": "inclusive_boundaries",
+      "preference": "reliability_first",
+      "h_minutes": 6,
+      "c_minutes": 10,
+      "D_minutes": 4,
+      "eta_minutes": 10,
+      "alpha": 0.2,
+      "recommendations": {
+        "N2": "B",
+        "F2": "B",
+        "F2-Crisp": "B",
+        "N1": "B",
+        "F1": "B"
+      },
+      "routes": [
+        {
+          "route_id": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "planned_slack_seconds": 360,
+          "predicted_risk": 0.012833229315852495,
+          "prediction_supported": true,
+          "additional_time_minutes": 0.0,
+          "personal_slack_minutes": 0.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 1.0,
+          "membership_comfortable": 0.0,
+          "comfort_term": "Tight",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 137.41661465792623,
+          "selected_n2": false,
+          "f2_suitability": 63.289110792848014,
+          "selected_f2": false,
+          "f2_crisp_suitability": 63.289110792848014,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 127.41661465792625,
+          "selected_n1": false,
+          "f1_suitability": 79.11138849106001,
+          "selected_f1": false
+        },
+        {
+          "route_id": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "planned_slack_seconds": 1680,
+          "predicted_risk": 0.0010901097160742933,
+          "prediction_supported": true,
+          "additional_time_minutes": 4.0,
+          "personal_slack_minutes": 22.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 125.54505485803715,
+          "selected_n2": true,
+          "f2_suitability": 94.88000000000001,
+          "selected_f2": true,
+          "f2_crisp_suitability": 94.88000000000001,
+          "selected_f2_crisp": true,
+          "n1_cost_minutes": 125.54505485803715,
+          "selected_n1": true,
+          "f1_suitability": 93.60000000000001,
+          "selected_f1": true
+        }
+      ]
+    },
+    {
+      "scenario": "zero_weights",
+      "preference": "time_first",
+      "h_minutes": 3,
+      "c_minutes": 10,
+      "D_minutes": null,
+      "eta_minutes": 0,
+      "alpha": 0,
+      "recommendations": {
+        "N2": "A",
+        "F2": "A",
+        "F2-Crisp": "A",
+        "N1": "A",
+        "F1": "A"
+      },
+      "routes": [
+        {
+          "route_id": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "planned_slack_seconds": 360,
+          "predicted_risk": 0.012833229315852495,
+          "prediction_supported": true,
+          "additional_time_minutes": 0.0,
+          "personal_slack_minutes": 3.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.5714285714285714,
+          "membership_comfortable": 0.42857142857142855,
+          "comfort_term": "Tight",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 122.28332293158525,
+          "selected_n2": true,
+          "f2_suitability": 94.777847122765,
+          "selected_f2": true,
+          "f2_crisp_suitability": 94.777847122765,
+          "selected_f2_crisp": true,
+          "n1_cost_minutes": 122.28332293158525,
+          "selected_n1": true,
+          "f1_suitability": 94.777847122765,
+          "selected_f1": true
+        },
+        {
+          "route_id": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "planned_slack_seconds": 1680,
+          "predicted_risk": 0.0010901097160742933,
+          "prediction_supported": true,
+          "additional_time_minutes": 4.0,
+          "personal_slack_minutes": 25.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 125.10901097160743,
+          "selected_n2": false,
+          "f2_suitability": 80.0,
+          "selected_f2": false,
+          "f2_crisp_suitability": 80.0,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 125.10901097160743,
+          "selected_n1": false,
+          "f1_suitability": 80.0,
+          "selected_f1": false
+        }
+      ]
+    },
+    {
+      "scenario": "zero_weights",
+      "preference": "balanced",
+      "h_minutes": 3,
+      "c_minutes": 10,
+      "D_minutes": null,
+      "eta_minutes": 0,
+      "alpha": 0,
+      "recommendations": {
+        "N2": "A",
+        "F2": "B",
+        "F2-Crisp": "B",
+        "N1": "A",
+        "F1": "B"
+      },
+      "routes": [
+        {
+          "route_id": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "planned_slack_seconds": 360,
+          "predicted_risk": 0.012833229315852495,
+          "prediction_supported": true,
+          "additional_time_minutes": 0.0,
+          "personal_slack_minutes": 3.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.5714285714285714,
+          "membership_comfortable": 0.42857142857142855,
+          "comfort_term": "Tight",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 124.84996879475575,
+          "selected_n2": true,
+          "f2_suitability": 86.9446178069125,
+          "selected_f2": false,
+          "f2_crisp_suitability": 86.9446178069125,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 124.84996879475575,
+          "selected_n1": true,
+          "f1_suitability": 86.9446178069125,
+          "selected_f1": false
+        },
+        {
+          "route_id": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "planned_slack_seconds": 1680,
+          "predicted_risk": 0.0010901097160742933,
+          "prediction_supported": true,
+          "additional_time_minutes": 4.0,
+          "personal_slack_minutes": 25.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 125.32703291482228,
+          "selected_n2": false,
+          "f2_suitability": 88.0,
+          "selected_f2": true,
+          "f2_crisp_suitability": 88.0,
+          "selected_f2_crisp": true,
+          "n1_cost_minutes": 125.32703291482228,
+          "selected_n1": false,
+          "f1_suitability": 88.0,
+          "selected_f1": true
+        }
+      ]
+    },
+    {
+      "scenario": "zero_weights",
+      "preference": "reliability_first",
+      "h_minutes": 3,
+      "c_minutes": 10,
+      "D_minutes": null,
+      "eta_minutes": 0,
+      "alpha": 0,
+      "recommendations": {
+        "N2": "B",
+        "F2": "B",
+        "F2-Crisp": "B",
+        "N1": "B",
+        "F1": "B"
+      },
+      "routes": [
+        {
+          "route_id": "A",
+          "station": "Bern",
+          "travel_time_minutes": 121,
+          "planned_slack_seconds": 360,
+          "predicted_risk": 0.012833229315852495,
+          "prediction_supported": true,
+          "additional_time_minutes": 0.0,
+          "personal_slack_minutes": 3.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.5714285714285714,
+          "membership_comfortable": 0.42857142857142855,
+          "comfort_term": "Tight",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 127.41661465792625,
+          "selected_n2": false,
+          "f2_suitability": 79.11138849106001,
+          "selected_f2": false,
+          "f2_crisp_suitability": 79.11138849106001,
+          "selected_f2_crisp": false,
+          "n1_cost_minutes": 127.41661465792625,
+          "selected_n1": false,
+          "f1_suitability": 79.11138849106001,
+          "selected_f1": false
+        },
+        {
+          "route_id": "B",
+          "station": "Olten",
+          "travel_time_minutes": 125,
+          "planned_slack_seconds": 1680,
+          "predicted_risk": 0.0010901097160742933,
+          "prediction_supported": true,
+          "additional_time_minutes": 4.0,
+          "personal_slack_minutes": 25.0,
+          "meets_minimum": true,
+          "within_time_budget": true,
+          "context_eligible": true,
+          "membership_insufficient": 0.0,
+          "membership_tight": 0.0,
+          "membership_comfortable": 1.0,
+          "comfort_term": "Comfortable",
+          "pareto_dominated_3d": false,
+          "n2_cost_minutes": 125.54505485803715,
+          "selected_n2": true,
+          "f2_suitability": 93.60000000000001,
+          "selected_f2": true,
+          "f2_crisp_suitability": 93.60000000000001,
+          "selected_f2_crisp": true,
+          "n1_cost_minutes": 125.54505485803715,
+          "selected_n1": true,
+          "f1_suitability": 93.60000000000001,
+          "selected_f1": true
+        }
+      ]
+    }
+  ],
+  "controlled_comfort_boundary": [
+    {
+      "model": "F2",
+      "a_slack_minutes": 3.0,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 3.05,
+      "a_score": 75.96513484106914,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 3.1,
+      "a_score": 76.1079919839263,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 3.15,
+      "a_score": 76.25084912678344,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 3.2,
+      "a_score": 76.39370626964057,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 3.25,
+      "a_score": 76.53656341249771,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 3.3,
+      "a_score": 76.67942055535487,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 3.35,
+      "a_score": 76.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 3.4,
+      "a_score": 76.96513484106914,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 3.45,
+      "a_score": 77.1079919839263,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 3.5,
+      "a_score": 77.25084912678344,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 3.55,
+      "a_score": 77.39370626964057,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 3.6,
+      "a_score": 77.53656341249771,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 3.65,
+      "a_score": 77.67942055535487,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 3.7,
+      "a_score": 77.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 3.75,
+      "a_score": 77.96513484106914,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 3.8,
+      "a_score": 78.1079919839263,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 3.85,
+      "a_score": 78.25084912678344,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 3.9,
+      "a_score": 78.39370626964057,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 3.95,
+      "a_score": 78.53656341249771,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 4.0,
+      "a_score": 78.67942055535487,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 4.05,
+      "a_score": 78.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 4.1,
+      "a_score": 78.96513484106914,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 4.15,
+      "a_score": 79.1079919839263,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 4.2,
+      "a_score": 79.25084912678344,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 4.25,
+      "a_score": 79.39370626964057,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 4.3,
+      "a_score": 79.53656341249771,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 4.35,
+      "a_score": 79.67942055535487,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 4.4,
+      "a_score": 79.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 4.45,
+      "a_score": 79.96513484106914,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 4.5,
+      "a_score": 80.1079919839263,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 4.55,
+      "a_score": 80.25084912678344,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 4.6,
+      "a_score": 80.39370626964057,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 4.65,
+      "a_score": 80.53656341249771,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 4.7,
+      "a_score": 80.67942055535487,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 4.75,
+      "a_score": 80.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 4.8,
+      "a_score": 80.96513484106914,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 4.85,
+      "a_score": 81.1079919839263,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 4.9,
+      "a_score": 81.25084912678344,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 4.95,
+      "a_score": 81.39370626964057,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 5.0,
+      "a_score": 81.53656341249771,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 5.050000000000001,
+      "a_score": 81.67942055535487,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 5.1,
+      "a_score": 81.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 5.15,
+      "a_score": 81.96513484106914,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 5.2,
+      "a_score": 82.1079919839263,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 5.25,
+      "a_score": 82.25084912678344,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 5.300000000000001,
+      "a_score": 82.39370626964057,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 5.35,
+      "a_score": 82.53656341249771,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 5.4,
+      "a_score": 82.67942055535487,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 5.45,
+      "a_score": 82.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 5.5,
+      "a_score": 82.96513484106914,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 5.550000000000001,
+      "a_score": 83.1079919839263,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 5.6,
+      "a_score": 83.25084912678344,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 5.65,
+      "a_score": 83.39370626964057,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 5.7,
+      "a_score": 83.53656341249771,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 5.75,
+      "a_score": 83.67942055535487,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 5.800000000000001,
+      "a_score": 83.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 5.85,
+      "a_score": 83.96513484106914,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 5.9,
+      "a_score": 84.1079919839263,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 5.95,
+      "a_score": 84.25084912678344,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 6.0,
+      "a_score": 84.39370626964057,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 6.050000000000001,
+      "a_score": 84.53656341249773,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 6.1,
+      "a_score": 84.67942055535487,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 6.15,
+      "a_score": 84.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 6.2,
+      "a_score": 84.96513484106914,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 6.25,
+      "a_score": 85.1079919839263,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 6.300000000000001,
+      "a_score": 85.25084912678344,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 6.35,
+      "a_score": 85.39370626964057,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 6.4,
+      "a_score": 85.53656341249771,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 6.45,
+      "a_score": 85.67942055535487,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 6.5,
+      "a_score": 85.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 6.550000000000001,
+      "a_score": 85.96513484106914,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 6.6,
+      "a_score": 86.1079919839263,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 6.65,
+      "a_score": 86.25084912678344,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 6.7,
+      "a_score": 86.39370626964057,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 6.75,
+      "a_score": 86.53656341249771,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 6.800000000000001,
+      "a_score": 86.67942055535487,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 6.85,
+      "a_score": 86.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 6.9,
+      "a_score": 86.96513484106914,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 6.95,
+      "a_score": 87.1079919839263,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 7.0,
+      "a_score": 87.25084912678344,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 7.05,
+      "a_score": 87.39370626964057,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 7.1000000000000005,
+      "a_score": 87.53656341249771,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 7.15,
+      "a_score": 87.67942055535487,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 7.2,
+      "a_score": 87.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 7.25,
+      "a_score": 87.96513484106914,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 7.3,
+      "a_score": 88.1079919839263,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 7.3500000000000005,
+      "a_score": 88.25084912678344,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 7.4,
+      "a_score": 88.39370626964057,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 7.45,
+      "a_score": 88.53656341249771,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 7.5,
+      "a_score": 88.67942055535487,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 7.55,
+      "a_score": 88.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 7.6000000000000005,
+      "a_score": 88.96513484106916,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 7.65,
+      "a_score": 89.1079919839263,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 7.7,
+      "a_score": 89.25084912678344,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 7.75,
+      "a_score": 89.39370626964057,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 7.800000000000001,
+      "a_score": 89.53656341249773,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 7.8500000000000005,
+      "a_score": 89.67942055535487,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 7.9,
+      "a_score": 89.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 7.95,
+      "a_score": 89.96513484106914,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 8.0,
+      "a_score": 90.1079919839263,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 8.05,
+      "a_score": 90.25084912678344,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 8.100000000000001,
+      "a_score": 90.39370626964057,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 8.15,
+      "a_score": 90.53656341249771,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 8.2,
+      "a_score": 90.67942055535487,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 8.25,
+      "a_score": 90.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 8.3,
+      "a_score": 90.96513484106914,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 8.350000000000001,
+      "a_score": 91.1079919839263,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 8.4,
+      "a_score": 91.25084912678344,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 8.45,
+      "a_score": 91.39370626964057,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 8.5,
+      "a_score": 91.53656341249771,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 8.55,
+      "a_score": 91.67942055535487,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 8.600000000000001,
+      "a_score": 91.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 8.65,
+      "a_score": 91.96513484106914,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 8.7,
+      "a_score": 92.1079919839263,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 8.75,
+      "a_score": 92.25084912678344,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 8.8,
+      "a_score": 92.39370626964057,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 8.850000000000001,
+      "a_score": 92.53656341249773,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 8.9,
+      "a_score": 92.67942055535487,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 8.95,
+      "a_score": 92.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 9.0,
+      "a_score": 92.96513484106914,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 9.05,
+      "a_score": 93.1079919839263,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 9.100000000000001,
+      "a_score": 93.25084912678344,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 9.15,
+      "a_score": 93.39370626964057,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 9.2,
+      "a_score": 93.53656341249771,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 9.25,
+      "a_score": 93.67942055535487,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 9.3,
+      "a_score": 93.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 9.350000000000001,
+      "a_score": 93.96513484106916,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 9.4,
+      "a_score": 94.1079919839263,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 9.45,
+      "a_score": 94.25084912678344,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 9.5,
+      "a_score": 94.39370626964057,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 9.55,
+      "a_score": 94.53656341249771,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 9.600000000000001,
+      "a_score": 94.67942055535487,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 9.65,
+      "a_score": 94.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 9.7,
+      "a_score": 94.96513484106914,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 9.75,
+      "a_score": 95.1079919839263,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 9.8,
+      "a_score": 95.25084912678344,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 9.850000000000001,
+      "a_score": 95.39370626964057,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 9.9,
+      "a_score": 95.53656341249771,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 9.95,
+      "a_score": 95.67942055535485,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 9.999,
+      "a_score": 95.81942055535487,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 10.0,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 10.001,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 10.05,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 10.100000000000001,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 10.15,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 10.2,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 10.25,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 10.3,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 10.350000000000001,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 10.4,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 10.45,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 10.5,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 10.55,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 10.600000000000001,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 10.65,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 10.7,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 10.75,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 10.8,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 10.850000000000001,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 10.9,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 10.95,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 11.0,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 11.05,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 11.1,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 11.15,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 11.200000000000001,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 11.25,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 11.3,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 11.35,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 11.4,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 11.450000000000001,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 11.5,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 11.55,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 11.6,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 11.65,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 11.700000000000001,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 11.75,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 11.8,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 11.85,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 11.9,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 11.950000000000001,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2",
+      "a_slack_minutes": 12.0,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 3.0,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 3.05,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 3.1,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 3.15,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 3.2,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 3.25,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 3.3,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 3.35,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 3.4,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 3.45,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 3.5,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 3.55,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 3.6,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 3.65,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 3.7,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 3.75,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 3.8,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 3.85,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 3.9,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 3.95,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 4.0,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 4.05,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 4.1,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 4.15,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 4.2,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 4.25,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 4.3,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 4.35,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 4.4,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 4.45,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 4.5,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 4.55,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 4.6,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 4.65,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 4.7,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 4.75,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 4.8,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 4.85,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 4.9,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 4.95,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 5.0,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 5.050000000000001,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 5.1,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 5.15,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 5.2,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 5.25,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 5.300000000000001,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 5.35,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 5.4,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 5.45,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 5.5,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 5.550000000000001,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 5.6,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 5.65,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 5.7,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 5.75,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 5.800000000000001,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 5.85,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 5.9,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 5.95,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 6.0,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 6.050000000000001,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 6.1,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 6.15,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 6.2,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 6.25,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 6.300000000000001,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 6.35,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 6.4,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 6.45,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 6.5,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 6.550000000000001,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 6.6,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 6.65,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 6.7,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 6.75,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 6.800000000000001,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 6.85,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 6.9,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 6.95,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 7.0,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 7.05,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 7.1000000000000005,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 7.15,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 7.2,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 7.25,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 7.3,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 7.3500000000000005,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 7.4,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 7.45,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 7.5,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 7.55,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 7.6000000000000005,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 7.65,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 7.7,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 7.75,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 7.800000000000001,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 7.8500000000000005,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 7.9,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 7.95,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 8.0,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 8.05,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 8.100000000000001,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 8.15,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 8.2,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 8.25,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 8.3,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 8.350000000000001,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 8.4,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 8.45,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 8.5,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 8.55,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 8.600000000000001,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 8.65,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 8.7,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 8.75,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 8.8,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 8.850000000000001,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 8.9,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 8.95,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 9.0,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 9.05,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 9.100000000000001,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 9.15,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 9.2,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 9.25,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 9.3,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 9.350000000000001,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 9.4,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 9.45,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 9.5,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 9.55,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 9.600000000000001,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 9.65,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 9.7,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 9.75,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 9.8,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 9.850000000000001,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 9.9,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 9.95,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 9.999,
+      "a_score": 75.822277698212,
+      "b_score": 84.0,
+      "recommendation": "B"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 10.0,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 10.001,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 10.05,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 10.100000000000001,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 10.15,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 10.2,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 10.25,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 10.3,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 10.350000000000001,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 10.4,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 10.45,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 10.5,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 10.55,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 10.600000000000001,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 10.65,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 10.7,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 10.75,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 10.8,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 10.850000000000001,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 10.9,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 10.95,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 11.0,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 11.05,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 11.1,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 11.15,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 11.200000000000001,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 11.25,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 11.3,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 11.35,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 11.4,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 11.450000000000001,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 11.5,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 11.55,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 11.6,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 11.65,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 11.700000000000001,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 11.75,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 11.8,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 11.85,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 11.9,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 11.950000000000001,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    },
+    {
+      "model": "F2-Crisp",
+      "a_slack_minutes": 12.0,
+      "a_score": 95.822277698212,
+      "b_score": 84.0,
+      "recommendation": "A"
+    }
+  ]
+}
