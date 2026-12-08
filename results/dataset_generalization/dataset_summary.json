@@ -1,0 +1,932 @@
+{
+  "version": "dataset-generalization-v1",
+  "plan_sha256": "f87a0e127bfcd58dcf24bc6239d0447d145a1b89db855950864c889872658578",
+  "observed_through": "2026-12-05",
+  "complete": true,
+  "groups": {
+    "D-E1": {
+      "origin": "Biel/Bienne",
+      "start": "2026-11-16",
+      "end": "2026-11-22",
+      "role": "reference",
+      "observed_end": "2026-11-22",
+      "n_days": 7
+    },
+    "D-E2": {
+      "origin": "Biel/Bienne",
+      "start": "2026-11-23",
+      "end": "2026-12-05",
+      "role": "temporal",
+      "observed_end": "2026-12-05",
+      "n_days": 13
+    },
+    "D-E4": {
+      "origin": "Neuchâtel",
+      "start": "2026-11-23",
+      "end": "2026-12-05",
+      "role": "joint",
+      "observed_end": "2026-12-05",
+      "n_days": 13
+    },
+    "D-E3": {
+      "origin": "Neuchâtel",
+      "start": "2026-11-16",
+      "end": "2026-11-22",
+      "role": "spatial_diagnostic",
+      "observed_end": "2026-11-22",
+      "n_days": 7
+    }
+  },
+  "frozen_files": {
+    "configs/risk_model_v1.yaml": "43b5acea98add9c0defdef6cbf5be40405a694ad8dbb76b815f9ea25ef1be42d",
+    "configs/numeric_model_v1.yaml": "f4a91bb2a9dedb4e19ce5a9cdd391f0107e910516f567d3ad9cad0061ad3fc38",
+    "configs/fuzzy_model_v1.yaml": "6cef0aee9d601ac60f07fd6ae0c813c9d7517024e8ea5607633f7668c4241e93",
+    "results/risk_estimation/model_comparison.csv": "1032e6f99b6d07618d1ffb76ce2c25e7b2cec53014bf6b61b888ceffa0b790b1",
+    "experiments/configs/od_screening_v1.json": "da2f2757a6757dc24f86ae07e2da6c2f8bbb6234e5c2c5463f3960d5ef415703"
+  },
+  "case_thresholds": {
+    "clear_benefit_max_extra_minutes": 5,
+    "clear_benefit_min_risk_drop_pp": 1,
+    "high_cost_min_extra_minutes": 15,
+    "high_cost_max_risk_drop_pp": 0.5,
+    "numeric_budget_match_max_gap_minutes": 1
+  },
+  "risk_artifact_sha256": "ec631212947a31b26937c31d8c856d575eb718a59761bc87a15121dc5b1387a3",
+  "bootstrap": {
+    "draws": 1000,
+    "seed": 42
+  },
+  "unique_transfers_all_ods_and_days": 3342,
+  "shared_transfers_all_ods_and_days": 846,
+  "checks": {
+    "reference_reproduction": {
+      "matched": true,
+      "n_events": 1139,
+      "n_recommendations": 69377,
+      "n_requests": 6307,
+      "n_candidate_memberships": 64685
+    },
+    "D-E1": {
+      "preference_response": {
+        "F1": {
+          "endpoint_response": {
+            "n_comparable": 6307,
+            "n_changed": 5677,
+            "fraction_changed": 0.9001109877913429
+          },
+          "adjacent_switches_total": 7599,
+          "largest_adjacent_switch_count": 2408,
+          "requests_with_risk_increase": 0,
+          "requests_with_time_decrease": 0
+        },
+        "F0": {
+          "endpoint_response": {
+            "n_comparable": 6307,
+            "n_changed": 3038,
+            "fraction_changed": 0.4816870144284129
+          },
+          "adjacent_switches_total": 3038,
+          "largest_adjacent_switch_count": 2408,
+          "requests_with_risk_increase": 0,
+          "requests_with_time_decrease": 0
+        },
+        "N1": {
+          "n_requests_time_decreased_with_lambda": 0,
+          "n_requests_predicted_risk_increased_with_lambda": 0
+        }
+      },
+      "fuzzy_crisp_agreement": {
+        "time_first": {
+          "n_comparable": 6307,
+          "n_changed": 3269,
+          "fraction_changed": 0.5183129855715871
+        },
+        "balanced": {
+          "n_comparable": 6307,
+          "n_changed": 4330,
+          "fraction_changed": 0.6865387664499762
+        },
+        "reliability_first": {
+          "n_comparable": 6307,
+          "n_changed": 630,
+          "fraction_changed": 0.09988901220865705
+        }
+      },
+      "explanation_fidelity": {
+        "valid_scores": 194055,
+        "uncovered_scores": 0,
+        "max_weight_sum_error": 0.0,
+        "max_score_reconstruction_error": 1.4210854715202004e-14,
+        "verified_recommendation_explanations": 18921,
+        "activations_by_rule": {
+          "R01": 630,
+          "R02": 3668,
+          "R03": 6307,
+          "R04": 8767,
+          "R05": 7696,
+          "R06": 3892,
+          "R07": 51448,
+          "R08": 9919,
+          "R09": 6300,
+          "R10": 630,
+          "R11": 3668,
+          "R12": 6307,
+          "R13": 8767,
+          "R14": 7696,
+          "R15": 3892,
+          "R16": 51448,
+          "R17": 9919,
+          "R18": 6300,
+          "R19": 630,
+          "R20": 3668,
+          "R21": 6307,
+          "R22": 8767,
+          "R23": 7696,
+          "R24": 3892,
+          "R25": 51448,
+          "R26": 9919,
+          "R27": 6300
+        }
+      },
+      "history_linkage": {
+        "regenerated_itineraries": 1139,
+        "linked_itineraries": 1139,
+        "distinct_linked_transfers": 1139,
+        "frozen_test_transfers": 1139
+      }
+    },
+    "D-E2": {
+      "preference_response": {
+        "F1": {
+          "endpoint_response": {
+            "n_comparable": 11713,
+            "n_changed": 8921,
+            "fraction_changed": 0.7616323742849825
+          },
+          "adjacent_switches_total": 11796,
+          "largest_adjacent_switch_count": 3784,
+          "requests_with_risk_increase": 0,
+          "requests_with_time_decrease": 0
+        },
+        "F0": {
+          "endpoint_response": {
+            "n_comparable": 11713,
+            "n_changed": 6005,
+            "fraction_changed": 0.5126782207803295
+          },
+          "adjacent_switches_total": 6394,
+          "largest_adjacent_switch_count": 4173,
+          "requests_with_risk_increase": 0,
+          "requests_with_time_decrease": 0
+        },
+        "N1": {
+          "n_requests_time_decreased_with_lambda": 0,
+          "n_requests_predicted_risk_increased_with_lambda": 0
+        }
+      },
+      "fuzzy_crisp_agreement": {
+        "time_first": {
+          "n_comparable": 11713,
+          "n_changed": 4748,
+          "fraction_changed": 0.4053615640741057
+        },
+        "balanced": {
+          "n_comparable": 11713,
+          "n_changed": 6270,
+          "fraction_changed": 0.5353026551694698
+        },
+        "reliability_first": {
+          "n_comparable": 11713,
+          "n_changed": 1832,
+          "fraction_changed": 0.15640741056945273
+        }
+      },
+      "explanation_fidelity": {
+        "valid_scores": 318282,
+        "uncovered_scores": 0,
+        "max_weight_sum_error": 0.0,
+        "max_score_reconstruction_error": 1.4210854715202004e-14,
+        "verified_recommendation_explanations": 35139,
+        "activations_by_rule": {
+          "R01": 4652,
+          "R02": 7470,
+          "R03": 9815,
+          "R04": 13855,
+          "R05": 12308,
+          "R06": 6116,
+          "R07": 81631,
+          "R08": 16065,
+          "R09": 9996,
+          "R10": 4652,
+          "R11": 7470,
+          "R12": 9815,
+          "R13": 13855,
+          "R14": 12308,
+          "R15": 6116,
+          "R16": 81631,
+          "R17": 16065,
+          "R18": 9996,
+          "R19": 4652,
+          "R20": 7470,
+          "R21": 9815,
+          "R22": 13855,
+          "R23": 12308,
+          "R24": 6116,
+          "R25": 81631,
+          "R26": 16065,
+          "R27": 9996
+        }
+      },
+      "history_linkage": {
+        "regenerated_itineraries": 1867,
+        "linked_itineraries": 1867,
+        "distinct_linked_transfers": 1867,
+        "frozen_test_transfers": 1867
+      }
+    },
+    "D-E4": {
+      "preference_response": {
+        "F1": {
+          "endpoint_response": {
+            "n_comparable": 11689,
+            "n_changed": 8031,
+            "fraction_changed": 0.6870562066900505
+          },
+          "adjacent_switches_total": 8031,
+          "largest_adjacent_switch_count": 8031,
+          "requests_with_risk_increase": 0,
+          "requests_with_time_decrease": 0
+        },
+        "F0": {
+          "endpoint_response": {
+            "n_comparable": 11689,
+            "n_changed": 8031,
+            "fraction_changed": 0.6870562066900505
+          },
+          "adjacent_switches_total": 8031,
+          "largest_adjacent_switch_count": 8031,
+          "requests_with_risk_increase": 0,
+          "requests_with_time_decrease": 0
+        },
+        "N1": {
+          "n_requests_time_decreased_with_lambda": 0,
+          "n_requests_predicted_risk_increased_with_lambda": 0
+        }
+      },
+      "fuzzy_crisp_agreement": {
+        "time_first": {
+          "n_comparable": 11689,
+          "n_changed": 0,
+          "fraction_changed": 0.0
+        },
+        "balanced": {
+          "n_comparable": 11689,
+          "n_changed": 8031,
+          "fraction_changed": 0.6870562066900505
+        },
+        "reliability_first": {
+          "n_comparable": 11689,
+          "n_changed": 0,
+          "fraction_changed": 0.0
+        }
+      },
+      "explanation_fidelity": {
+        "valid_scores": 124470,
+        "uncovered_scores": 0,
+        "max_weight_sum_error": 0.0,
+        "max_score_reconstruction_error": 7.105427357601002e-15,
+        "verified_recommendation_explanations": 35067,
+        "activations_by_rule": {
+          "R01": 3762,
+          "R02": 9751,
+          "R03": 9751,
+          "R05": 1880,
+          "R06": 1880,
+          "R07": 27817,
+          "R08": 160,
+          "R09": 160,
+          "R10": 3762,
+          "R11": 9751,
+          "R12": 9751,
+          "R14": 1880,
+          "R15": 1880,
+          "R16": 27817,
+          "R17": 160,
+          "R18": 160,
+          "R19": 3762,
+          "R20": 9751,
+          "R21": 9751,
+          "R23": 1880,
+          "R24": 1880,
+          "R25": 27817,
+          "R26": 160,
+          "R27": 160
+        }
+      },
+      "history_linkage": {
+        "regenerated_itineraries": 734,
+        "linked_itineraries": 734,
+        "distinct_linked_transfers": 734,
+        "frozen_test_transfers": 734
+      }
+    },
+    "D-E3": {
+      "preference_response": {
+        "F1": {
+          "endpoint_response": {
+            "n_comparable": 6307,
+            "n_changed": 5137,
+            "fraction_changed": 0.8144918344696369
+          },
+          "adjacent_switches_total": 5137,
+          "largest_adjacent_switch_count": 5137,
+          "requests_with_risk_increase": 0,
+          "requests_with_time_decrease": 0
+        },
+        "F0": {
+          "endpoint_response": {
+            "n_comparable": 6307,
+            "n_changed": 5137,
+            "fraction_changed": 0.8144918344696369
+          },
+          "adjacent_switches_total": 5137,
+          "largest_adjacent_switch_count": 5137,
+          "requests_with_risk_increase": 0,
+          "requests_with_time_decrease": 0
+        },
+        "N1": {
+          "n_requests_time_decreased_with_lambda": 0,
+          "n_requests_predicted_risk_increased_with_lambda": 0
+        }
+      },
+      "fuzzy_crisp_agreement": {
+        "time_first": {
+          "n_comparable": 6307,
+          "n_changed": 0,
+          "fraction_changed": 0.0
+        },
+        "balanced": {
+          "n_comparable": 6307,
+          "n_changed": 5137,
+          "fraction_changed": 0.8144918344696369
+        },
+        "reliability_first": {
+          "n_comparable": 6307,
+          "n_changed": 0,
+          "fraction_changed": 0.0
+        }
+      },
+      "explanation_fidelity": {
+        "valid_scores": 75765,
+        "uncovered_scores": 0,
+        "max_weight_sum_error": 0.0,
+        "max_score_reconstruction_error": 7.105427357601002e-15,
+        "verified_recommendation_explanations": 18921,
+        "activations_by_rule": {
+          "R01": 1220,
+          "R02": 6307,
+          "R03": 6307,
+          "R05": 1170,
+          "R06": 1170,
+          "R07": 17728,
+          "R10": 1220,
+          "R11": 6307,
+          "R12": 6307,
+          "R14": 1170,
+          "R15": 1170,
+          "R16": 17728,
+          "R19": 1220,
+          "R20": 6307,
+          "R21": 6307,
+          "R23": 1170,
+          "R24": 1170,
+          "R25": 17728
+        }
+      },
+      "history_linkage": {
+        "regenerated_itineraries": 448,
+        "linked_itineraries": 448,
+        "distinct_linked_transfers": 448,
+        "frozen_test_transfers": 448
+      }
+    }
+  },
+  "inputs": [
+    {
+      "service_date": "2026-11-16",
+      "gtfs": {
+        "version": "20261111",
+        "published_at": "2026-11-12T10:00:54+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/b241d550-e213-4a88-9e60-501ad17ce538",
+        "sha256": {
+          "gtfs_fp2026_20261111.zip": "8c928b2c80ea6b01fe4140ceb8568c6a5b12bdacb1fcf265f47f4ac5ee74ab04"
+        }
+      },
+      "ist": {
+        "source": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+        "member": "2026-11-16_IstDaten.csv",
+        "sha256": "2b67581cec187b0d1207e023dd9e2e5f84d011d1d2f6c34ef0a8e13ecbd8726f"
+      },
+      "plan_sha256": "f87a0e127bfcd58dcf24bc6239d0447d145a1b89db855950864c889872658578",
+      "replay_code": {
+        "src/generalization/replay.py": "17948d4c118a682e80337ef98eafb41204aff6104999527ee50955fec994bd70",
+        "src/evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "src/evaluation/build_historical_transfer_window.py": "97c4a0ee09baa8fe3c5c4d5557d7b1223e99b05a7ce9e040203196589be39680",
+        "src/evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "src/routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      }
+    },
+    {
+      "service_date": "2026-11-17",
+      "gtfs": {
+        "version": "20261114",
+        "published_at": "2026-11-16T09:00:52+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/c19fcd23-d911-4a7d-8f61-2d7d4dff23d1",
+        "sha256": {
+          "gtfs_fp2026_20261114.zip": "c221979f0dc36df7c92d3fcd9af799c46140aa2865b271b284030183f0e2ae85"
+        }
+      },
+      "ist": {
+        "source": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+        "member": "2026-11-17_IstDaten.csv",
+        "sha256": "2b67581cec187b0d1207e023dd9e2e5f84d011d1d2f6c34ef0a8e13ecbd8726f"
+      },
+      "plan_sha256": "f87a0e127bfcd58dcf24bc6239d0447d145a1b89db855950864c889872658578",
+      "replay_code": {
+        "src/generalization/replay.py": "17948d4c118a682e80337ef98eafb41204aff6104999527ee50955fec994bd70",
+        "src/evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "src/evaluation/build_historical_transfer_window.py": "97c4a0ee09baa8fe3c5c4d5557d7b1223e99b05a7ce9e040203196589be39680",
+        "src/evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "src/routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      }
+    },
+    {
+      "service_date": "2026-11-18",
+      "gtfs": {
+        "version": "20261114",
+        "published_at": "2026-11-16T09:00:52+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/c19fcd23-d911-4a7d-8f61-2d7d4dff23d1",
+        "sha256": {
+          "gtfs_fp2026_20261114.zip": "c221979f0dc36df7c92d3fcd9af799c46140aa2865b271b284030183f0e2ae85"
+        }
+      },
+      "ist": {
+        "source": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+        "member": "2026-11-18_IstDaten.csv",
+        "sha256": "2b67581cec187b0d1207e023dd9e2e5f84d011d1d2f6c34ef0a8e13ecbd8726f"
+      },
+      "plan_sha256": "f87a0e127bfcd58dcf24bc6239d0447d145a1b89db855950864c889872658578",
+      "replay_code": {
+        "src/generalization/replay.py": "17948d4c118a682e80337ef98eafb41204aff6104999527ee50955fec994bd70",
+        "src/evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "src/evaluation/build_historical_transfer_window.py": "97c4a0ee09baa8fe3c5c4d5557d7b1223e99b05a7ce9e040203196589be39680",
+        "src/evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "src/routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      }
+    },
+    {
+      "service_date": "2026-11-19",
+      "gtfs": {
+        "version": "20261114",
+        "published_at": "2026-11-16T09:00:52+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/c19fcd23-d911-4a7d-8f61-2d7d4dff23d1",
+        "sha256": {
+          "gtfs_fp2026_20261114.zip": "c221979f0dc36df7c92d3fcd9af799c46140aa2865b271b284030183f0e2ae85"
+        }
+      },
+      "ist": {
+        "source": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+        "member": "2026-11-19_IstDaten.csv",
+        "sha256": "2b67581cec187b0d1207e023dd9e2e5f84d011d1d2f6c34ef0a8e13ecbd8726f"
+      },
+      "plan_sha256": "f87a0e127bfcd58dcf24bc6239d0447d145a1b89db855950864c889872658578",
+      "replay_code": {
+        "src/generalization/replay.py": "17948d4c118a682e80337ef98eafb41204aff6104999527ee50955fec994bd70",
+        "src/evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "src/evaluation/build_historical_transfer_window.py": "97c4a0ee09baa8fe3c5c4d5557d7b1223e99b05a7ce9e040203196589be39680",
+        "src/evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "src/routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      }
+    },
+    {
+      "service_date": "2026-11-20",
+      "gtfs": {
+        "version": "20261118",
+        "published_at": "2026-11-19T08:00:59+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/93e3ec2c-2260-41c3-bc3e-e3e899776cb3",
+        "sha256": {
+          "agency.txt": "f7c0d57a2fb5287f1511dd3659d0069263a18bc372f727e7f98de4e71daf9cbc",
+          "calendar.txt": "67b2e340cda78c520bdf78be2df7290501a90f3f5fff592876fc1177f1df487a",
+          "calendar_dates.txt": "5f55dbaac613918ab37d39de17c8166c1e26e74926ece7d2247518ff9591f1f0",
+          "feed_info.txt": "6328ec1a71031d7410ee0b21e504aaa8749b99c92408d08d94631be599568291",
+          "frequencies.txt": "e519b5e7506766b79f1f84a3e1bf39cd30c7a429e898579a429f598e7b0a964b",
+          "routes.txt": "2a316c23a9ae8d230697410aaecd761b1703cc2a8f1e665857b75d0ee0906d28",
+          "stop_times.txt": "2791f8be71aa191ae624420d4ba77545082ca4ab2c2aa072b8627f09a896a9fc",
+          "stops.txt": "8b304e6b13ab3f3164c5588cd0a4e435715a28a2b42ba7fa78b8c1bf11046b11",
+          "transfers.txt": "0cccde4973628fab6217d27ff8fe6da26d52ebb4c654577760ae7d843bbe77f9",
+          "trips.txt": "fa908919da7c96dba2b94a8525c27bf393703afccea2d284674a975966fddef2"
+        }
+      },
+      "ist": {
+        "source": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+        "member": "2026-11-20_IstDaten.csv",
+        "sha256": "2b67581cec187b0d1207e023dd9e2e5f84d011d1d2f6c34ef0a8e13ecbd8726f"
+      },
+      "plan_sha256": "f87a0e127bfcd58dcf24bc6239d0447d145a1b89db855950864c889872658578",
+      "replay_code": {
+        "src/generalization/replay.py": "17948d4c118a682e80337ef98eafb41204aff6104999527ee50955fec994bd70",
+        "src/evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "src/evaluation/build_historical_transfer_window.py": "97c4a0ee09baa8fe3c5c4d5557d7b1223e99b05a7ce9e040203196589be39680",
+        "src/evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "src/routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      }
+    },
+    {
+      "service_date": "2026-11-21",
+      "gtfs": {
+        "version": "20261118",
+        "published_at": "2026-11-19T08:00:59+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/93e3ec2c-2260-41c3-bc3e-e3e899776cb3",
+        "sha256": {
+          "agency.txt": "f7c0d57a2fb5287f1511dd3659d0069263a18bc372f727e7f98de4e71daf9cbc",
+          "calendar.txt": "67b2e340cda78c520bdf78be2df7290501a90f3f5fff592876fc1177f1df487a",
+          "calendar_dates.txt": "5f55dbaac613918ab37d39de17c8166c1e26e74926ece7d2247518ff9591f1f0",
+          "feed_info.txt": "6328ec1a71031d7410ee0b21e504aaa8749b99c92408d08d94631be599568291",
+          "frequencies.txt": "e519b5e7506766b79f1f84a3e1bf39cd30c7a429e898579a429f598e7b0a964b",
+          "routes.txt": "2a316c23a9ae8d230697410aaecd761b1703cc2a8f1e665857b75d0ee0906d28",
+          "stop_times.txt": "2791f8be71aa191ae624420d4ba77545082ca4ab2c2aa072b8627f09a896a9fc",
+          "stops.txt": "8b304e6b13ab3f3164c5588cd0a4e435715a28a2b42ba7fa78b8c1bf11046b11",
+          "transfers.txt": "0cccde4973628fab6217d27ff8fe6da26d52ebb4c654577760ae7d843bbe77f9",
+          "trips.txt": "fa908919da7c96dba2b94a8525c27bf393703afccea2d284674a975966fddef2"
+        }
+      },
+      "ist": {
+        "source": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+        "member": "2026-11-21_IstDaten.csv",
+        "sha256": "2b67581cec187b0d1207e023dd9e2e5f84d011d1d2f6c34ef0a8e13ecbd8726f"
+      },
+      "plan_sha256": "f87a0e127bfcd58dcf24bc6239d0447d145a1b89db855950864c889872658578",
+      "replay_code": {
+        "src/generalization/replay.py": "17948d4c118a682e80337ef98eafb41204aff6104999527ee50955fec994bd70",
+        "src/evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "src/evaluation/build_historical_transfer_window.py": "97c4a0ee09baa8fe3c5c4d5557d7b1223e99b05a7ce9e040203196589be39680",
+        "src/evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "src/routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      }
+    },
+    {
+      "service_date": "2026-11-22",
+      "gtfs": {
+        "version": "20261118",
+        "published_at": "2026-11-19T08:00:59+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/93e3ec2c-2260-41c3-bc3e-e3e899776cb3",
+        "sha256": {
+          "agency.txt": "f7c0d57a2fb5287f1511dd3659d0069263a18bc372f727e7f98de4e71daf9cbc",
+          "calendar.txt": "67b2e340cda78c520bdf78be2df7290501a90f3f5fff592876fc1177f1df487a",
+          "calendar_dates.txt": "5f55dbaac613918ab37d39de17c8166c1e26e74926ece7d2247518ff9591f1f0",
+          "feed_info.txt": "6328ec1a71031d7410ee0b21e504aaa8749b99c92408d08d94631be599568291",
+          "frequencies.txt": "e519b5e7506766b79f1f84a3e1bf39cd30c7a429e898579a429f598e7b0a964b",
+          "routes.txt": "2a316c23a9ae8d230697410aaecd761b1703cc2a8f1e665857b75d0ee0906d28",
+          "stop_times.txt": "2791f8be71aa191ae624420d4ba77545082ca4ab2c2aa072b8627f09a896a9fc",
+          "stops.txt": "8b304e6b13ab3f3164c5588cd0a4e435715a28a2b42ba7fa78b8c1bf11046b11",
+          "transfers.txt": "0cccde4973628fab6217d27ff8fe6da26d52ebb4c654577760ae7d843bbe77f9",
+          "trips.txt": "fa908919da7c96dba2b94a8525c27bf393703afccea2d284674a975966fddef2"
+        }
+      },
+      "ist": {
+        "source": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+        "member": "2026-11-22_IstDaten.csv",
+        "sha256": "2b67581cec187b0d1207e023dd9e2e5f84d011d1d2f6c34ef0a8e13ecbd8726f"
+      },
+      "plan_sha256": "f87a0e127bfcd58dcf24bc6239d0447d145a1b89db855950864c889872658578",
+      "replay_code": {
+        "src/generalization/replay.py": "17948d4c118a682e80337ef98eafb41204aff6104999527ee50955fec994bd70",
+        "src/evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "src/evaluation/build_historical_transfer_window.py": "97c4a0ee09baa8fe3c5c4d5557d7b1223e99b05a7ce9e040203196589be39680",
+        "src/evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "src/routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      }
+    },
+    {
+      "service_date": "2026-11-23",
+      "gtfs": {
+        "version": "20261118",
+        "published_at": "2026-11-19T08:00:59+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/93e3ec2c-2260-41c3-bc3e-e3e899776cb3",
+        "sha256": {
+          "agency.txt": "f7c0d57a2fb5287f1511dd3659d0069263a18bc372f727e7f98de4e71daf9cbc",
+          "calendar.txt": "67b2e340cda78c520bdf78be2df7290501a90f3f5fff592876fc1177f1df487a",
+          "calendar_dates.txt": "5f55dbaac613918ab37d39de17c8166c1e26e74926ece7d2247518ff9591f1f0",
+          "feed_info.txt": "6328ec1a71031d7410ee0b21e504aaa8749b99c92408d08d94631be599568291",
+          "frequencies.txt": "e519b5e7506766b79f1f84a3e1bf39cd30c7a429e898579a429f598e7b0a964b",
+          "routes.txt": "2a316c23a9ae8d230697410aaecd761b1703cc2a8f1e665857b75d0ee0906d28",
+          "stop_times.txt": "2791f8be71aa191ae624420d4ba77545082ca4ab2c2aa072b8627f09a896a9fc",
+          "stops.txt": "8b304e6b13ab3f3164c5588cd0a4e435715a28a2b42ba7fa78b8c1bf11046b11",
+          "transfers.txt": "0cccde4973628fab6217d27ff8fe6da26d52ebb4c654577760ae7d843bbe77f9",
+          "trips.txt": "fa908919da7c96dba2b94a8525c27bf393703afccea2d284674a975966fddef2"
+        }
+      },
+      "ist": {
+        "source": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+        "member": "2026-11-23_IstDaten.csv",
+        "sha256": "2b67581cec187b0d1207e023dd9e2e5f84d011d1d2f6c34ef0a8e13ecbd8726f"
+      },
+      "plan_sha256": "f87a0e127bfcd58dcf24bc6239d0447d145a1b89db855950864c889872658578",
+      "replay_code": {
+        "src/generalization/replay.py": "17948d4c118a682e80337ef98eafb41204aff6104999527ee50955fec994bd70",
+        "src/evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "src/evaluation/build_historical_transfer_window.py": "97c4a0ee09baa8fe3c5c4d5557d7b1223e99b05a7ce9e040203196589be39680",
+        "src/evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "src/routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      }
+    },
+    {
+      "service_date": "2026-11-24",
+      "gtfs": {
+        "version": "20261121",
+        "published_at": "2026-11-23T09:00:53+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/b4e5fba4-d00c-4fab-ab5e-8f379687e240",
+        "sha256": {
+          "gtfs_fp2026_20261121.zip": "f289e83c94c77b2a6031a191791b3448c4d626feef8d8019096a3df9957324ef"
+        }
+      },
+      "ist": {
+        "source": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+        "member": "2026-11-24_IstDaten.csv",
+        "sha256": "2b67581cec187b0d1207e023dd9e2e5f84d011d1d2f6c34ef0a8e13ecbd8726f"
+      },
+      "plan_sha256": "f87a0e127bfcd58dcf24bc6239d0447d145a1b89db855950864c889872658578",
+      "replay_code": {
+        "src/generalization/replay.py": "17948d4c118a682e80337ef98eafb41204aff6104999527ee50955fec994bd70",
+        "src/evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "src/evaluation/build_historical_transfer_window.py": "97c4a0ee09baa8fe3c5c4d5557d7b1223e99b05a7ce9e040203196589be39680",
+        "src/evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "src/routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      }
+    },
+    {
+      "service_date": "2026-11-25",
+      "gtfs": {
+        "version": "20261121",
+        "published_at": "2026-11-23T09:00:53+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/b4e5fba4-d00c-4fab-ab5e-8f379687e240",
+        "sha256": {
+          "gtfs_fp2026_20261121.zip": "f289e83c94c77b2a6031a191791b3448c4d626feef8d8019096a3df9957324ef"
+        }
+      },
+      "ist": {
+        "source": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+        "member": "2026-11-25_IstDaten.csv",
+        "sha256": "2b67581cec187b0d1207e023dd9e2e5f84d011d1d2f6c34ef0a8e13ecbd8726f"
+      },
+      "plan_sha256": "f87a0e127bfcd58dcf24bc6239d0447d145a1b89db855950864c889872658578",
+      "replay_code": {
+        "src/generalization/replay.py": "17948d4c118a682e80337ef98eafb41204aff6104999527ee50955fec994bd70",
+        "src/evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "src/evaluation/build_historical_transfer_window.py": "97c4a0ee09baa8fe3c5c4d5557d7b1223e99b05a7ce9e040203196589be39680",
+        "src/evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "src/routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      }
+    },
+    {
+      "service_date": "2026-11-26",
+      "gtfs": {
+        "version": "20261121",
+        "published_at": "2026-11-23T09:00:53+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/b4e5fba4-d00c-4fab-ab5e-8f379687e240",
+        "sha256": {
+          "gtfs_fp2026_20261121.zip": "f289e83c94c77b2a6031a191791b3448c4d626feef8d8019096a3df9957324ef"
+        }
+      },
+      "ist": {
+        "source": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+        "member": "2026-11-26_IstDaten.csv",
+        "sha256": "2b67581cec187b0d1207e023dd9e2e5f84d011d1d2f6c34ef0a8e13ecbd8726f"
+      },
+      "plan_sha256": "f87a0e127bfcd58dcf24bc6239d0447d145a1b89db855950864c889872658578",
+      "replay_code": {
+        "src/generalization/replay.py": "17948d4c118a682e80337ef98eafb41204aff6104999527ee50955fec994bd70",
+        "src/evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "src/evaluation/build_historical_transfer_window.py": "97c4a0ee09baa8fe3c5c4d5557d7b1223e99b05a7ce9e040203196589be39680",
+        "src/evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "src/routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      }
+    },
+    {
+      "service_date": "2026-11-27",
+      "gtfs": {
+        "version": "20261125",
+        "published_at": "2026-11-26T08:00:53+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/1567c1ba-c02e-4b94-a15f-865540b16ecd",
+        "sha256": {
+          "gtfs_fp2026_20261125.zip": "4dac716439c3ac10d43d71a85b3e4f0d7870f8580ed07a2aafdb27bb1fa6c0a6"
+        }
+      },
+      "ist": {
+        "source": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+        "member": "2026-11-27_IstDaten.csv",
+        "sha256": "2b67581cec187b0d1207e023dd9e2e5f84d011d1d2f6c34ef0a8e13ecbd8726f"
+      },
+      "plan_sha256": "f87a0e127bfcd58dcf24bc6239d0447d145a1b89db855950864c889872658578",
+      "replay_code": {
+        "src/generalization/replay.py": "17948d4c118a682e80337ef98eafb41204aff6104999527ee50955fec994bd70",
+        "src/evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "src/evaluation/build_historical_transfer_window.py": "97c4a0ee09baa8fe3c5c4d5557d7b1223e99b05a7ce9e040203196589be39680",
+        "src/evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "src/routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      }
+    },
+    {
+      "service_date": "2026-11-28",
+      "gtfs": {
+        "version": "20261125",
+        "published_at": "2026-11-26T08:00:53+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/1567c1ba-c02e-4b94-a15f-865540b16ecd",
+        "sha256": {
+          "gtfs_fp2026_20261125.zip": "4dac716439c3ac10d43d71a85b3e4f0d7870f8580ed07a2aafdb27bb1fa6c0a6"
+        }
+      },
+      "ist": {
+        "source": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+        "member": "2026-11-28_IstDaten.csv",
+        "sha256": "2b67581cec187b0d1207e023dd9e2e5f84d011d1d2f6c34ef0a8e13ecbd8726f"
+      },
+      "plan_sha256": "f87a0e127bfcd58dcf24bc6239d0447d145a1b89db855950864c889872658578",
+      "replay_code": {
+        "src/generalization/replay.py": "17948d4c118a682e80337ef98eafb41204aff6104999527ee50955fec994bd70",
+        "src/evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "src/evaluation/build_historical_transfer_window.py": "97c4a0ee09baa8fe3c5c4d5557d7b1223e99b05a7ce9e040203196589be39680",
+        "src/evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "src/routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      }
+    },
+    {
+      "service_date": "2026-11-29",
+      "gtfs": {
+        "version": "20261125",
+        "published_at": "2026-11-26T08:00:53+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/1567c1ba-c02e-4b94-a15f-865540b16ecd",
+        "sha256": {
+          "gtfs_fp2026_20261125.zip": "4dac716439c3ac10d43d71a85b3e4f0d7870f8580ed07a2aafdb27bb1fa6c0a6"
+        }
+      },
+      "ist": {
+        "source": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+        "member": "2026-11-29_IstDaten.csv",
+        "sha256": "2b67581cec187b0d1207e023dd9e2e5f84d011d1d2f6c34ef0a8e13ecbd8726f"
+      },
+      "plan_sha256": "f87a0e127bfcd58dcf24bc6239d0447d145a1b89db855950864c889872658578",
+      "replay_code": {
+        "src/generalization/replay.py": "17948d4c118a682e80337ef98eafb41204aff6104999527ee50955fec994bd70",
+        "src/evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "src/evaluation/build_historical_transfer_window.py": "97c4a0ee09baa8fe3c5c4d5557d7b1223e99b05a7ce9e040203196589be39680",
+        "src/evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "src/routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      }
+    },
+    {
+      "service_date": "2026-11-30",
+      "gtfs": {
+        "version": "20261125",
+        "published_at": "2026-11-26T08:00:53+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/1567c1ba-c02e-4b94-a15f-865540b16ecd",
+        "sha256": {
+          "gtfs_fp2026_20261125.zip": "4dac716439c3ac10d43d71a85b3e4f0d7870f8580ed07a2aafdb27bb1fa6c0a6"
+        }
+      },
+      "ist": {
+        "source": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+        "member": "2026-11-30_IstDaten.csv",
+        "sha256": "2b67581cec187b0d1207e023dd9e2e5f84d011d1d2f6c34ef0a8e13ecbd8726f"
+      },
+      "plan_sha256": "f87a0e127bfcd58dcf24bc6239d0447d145a1b89db855950864c889872658578",
+      "replay_code": {
+        "src/generalization/replay.py": "17948d4c118a682e80337ef98eafb41204aff6104999527ee50955fec994bd70",
+        "src/evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "src/evaluation/build_historical_transfer_window.py": "97c4a0ee09baa8fe3c5c4d5557d7b1223e99b05a7ce9e040203196589be39680",
+        "src/evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "src/routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      }
+    },
+    {
+      "service_date": "2026-12-01",
+      "gtfs": {
+        "version": "20261128",
+        "published_at": "2026-11-30T08:30:49+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/f45a5a2c-2f09-4bdb-adf0-28a1370e2b49",
+        "sha256": {
+          "gtfs_fp2026_20261128.zip": "ae94830d8b0af966a14fec448f0092973d1606249f297a3acdf18b60b0492acd"
+        }
+      },
+      "ist": {
+        "source": "https://data.opentransportdata.swiss/dataset/ist-daten-v2/resource/a060fbdd-5bf7-4c0c-9262-a3b9dda11a06",
+        "member": "2026-12-01_istdaten.csv",
+        "sha256": "135ca1f1ffc9ac0d974f400175e9eca845597243aa951aa0ad19a33e81036c2f"
+      },
+      "plan_sha256": "f87a0e127bfcd58dcf24bc6239d0447d145a1b89db855950864c889872658578",
+      "replay_code": {
+        "src/generalization/replay.py": "17948d4c118a682e80337ef98eafb41204aff6104999527ee50955fec994bd70",
+        "src/evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "src/evaluation/build_historical_transfer_window.py": "97c4a0ee09baa8fe3c5c4d5557d7b1223e99b05a7ce9e040203196589be39680",
+        "src/evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "src/routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      }
+    },
+    {
+      "service_date": "2026-12-02",
+      "gtfs": {
+        "version": "20261128",
+        "published_at": "2026-11-30T08:30:49+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/f45a5a2c-2f09-4bdb-adf0-28a1370e2b49",
+        "sha256": {
+          "gtfs_fp2026_20261128.zip": "ae94830d8b0af966a14fec448f0092973d1606249f297a3acdf18b60b0492acd"
+        }
+      },
+      "ist": {
+        "source": "https://data.opentransportdata.swiss/dataset/ist-daten-v2/resource/654f8433-a621-4870-9abf-986d723d3aea",
+        "member": "2026-12-02_istdaten.csv",
+        "sha256": "c5907818c18a8a6511e0d2988aa441610bad1d5c3de605d24930d2d1c71c140a"
+      },
+      "plan_sha256": "f87a0e127bfcd58dcf24bc6239d0447d145a1b89db855950864c889872658578",
+      "replay_code": {
+        "src/generalization/replay.py": "17948d4c118a682e80337ef98eafb41204aff6104999527ee50955fec994bd70",
+        "src/evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "src/evaluation/build_historical_transfer_window.py": "97c4a0ee09baa8fe3c5c4d5557d7b1223e99b05a7ce9e040203196589be39680",
+        "src/evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "src/routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      }
+    },
+    {
+      "service_date": "2026-12-03",
+      "gtfs": {
+        "version": "20261128",
+        "published_at": "2026-11-30T08:30:49+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/f45a5a2c-2f09-4bdb-adf0-28a1370e2b49",
+        "sha256": {
+          "gtfs_fp2026_20261128.zip": "ae94830d8b0af966a14fec448f0092973d1606249f297a3acdf18b60b0492acd"
+        }
+      },
+      "ist": {
+        "source": "https://data.opentransportdata.swiss/dataset/ist-daten-v2/resource/381bd550-3db8-4611-b9ac-4214180f02f7",
+        "member": "2026-12-03_istdaten.csv",
+        "sha256": "989ddd55d8052238bb3cc36cd454f43dbc5d57a97f32996e88e47d561ae43147"
+      },
+      "plan_sha256": "f87a0e127bfcd58dcf24bc6239d0447d145a1b89db855950864c889872658578",
+      "replay_code": {
+        "src/generalization/replay.py": "17948d4c118a682e80337ef98eafb41204aff6104999527ee50955fec994bd70",
+        "src/evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "src/evaluation/build_historical_transfer_window.py": "97c4a0ee09baa8fe3c5c4d5557d7b1223e99b05a7ce9e040203196589be39680",
+        "src/evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "src/routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      }
+    },
+    {
+      "service_date": "2026-12-04",
+      "gtfs": {
+        "version": "20261202",
+        "published_at": "2026-12-03T09:00:52+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/f93acb8c-f088-4063-9320-58bd56c84179",
+        "sha256": {
+          "gtfs_fp2026_20261202.zip": "416693e730b24e2622758ae18e4213e8d1789e9bd2ee3c6c035286df1d1d1f23"
+        }
+      },
+      "ist": {
+        "source": "https://data.opentransportdata.swiss/dataset/ist-daten-v2/resource/cff787d8-b8db-4909-aa93-b16c30f186eb",
+        "member": "2026-12-04_istdaten.csv",
+        "sha256": "58986ba439a6edc90efe000f330061af8ffdbc69b0a56d85754da03ab865da26"
+      },
+      "plan_sha256": "f87a0e127bfcd58dcf24bc6239d0447d145a1b89db855950864c889872658578",
+      "replay_code": {
+        "src/generalization/replay.py": "17948d4c118a682e80337ef98eafb41204aff6104999527ee50955fec994bd70",
+        "src/evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "src/evaluation/build_historical_transfer_window.py": "97c4a0ee09baa8fe3c5c4d5557d7b1223e99b05a7ce9e040203196589be39680",
+        "src/evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "src/routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      }
+    },
+    {
+      "service_date": "2026-12-05",
+      "gtfs": {
+        "version": "20261202",
+        "published_at": "2026-12-03T09:00:52+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/f93acb8c-f088-4063-9320-58bd56c84179",
+        "sha256": {
+          "gtfs_fp2026_20261202.zip": "416693e730b24e2622758ae18e4213e8d1789e9bd2ee3c6c035286df1d1d1f23"
+        }
+      },
+      "ist": {
+        "source": "https://data.opentransportdata.swiss/dataset/ist-daten-v2/resource/c29e9975-5db5-4f41-a574-f58e5060802a",
+        "member": "2026-12-05_istdaten.csv",
+        "sha256": "b39e539ca9e787a65e5b19171312db66c65118272b62a359796d69652de52f84"
+      },
+      "plan_sha256": "f87a0e127bfcd58dcf24bc6239d0447d145a1b89db855950864c889872658578",
+      "replay_code": {
+        "src/generalization/replay.py": "17948d4c118a682e80337ef98eafb41204aff6104999527ee50955fec994bd70",
+        "src/evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "src/evaluation/build_historical_transfer_window.py": "97c4a0ee09baa8fe3c5c4d5557d7b1223e99b05a7ce9e040203196589be39680",
+        "src/evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "src/routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      }
+    }
+  ]
+}

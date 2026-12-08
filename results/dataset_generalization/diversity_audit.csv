@@ -1,0 +1,99 @@
+axis,level,n_days,n_scheduled,n_matched,n_labelled,n_days_with_shortfall,n_feasible,n_insufficient_time,n_cancelled,n_not_stopping,n_unknown,n_prediction_supported,group,origin
+all,all,7,1139,1139,1124,5,1110,14,14,0,1,1139,D-E1,Biel/Bienne
+event_overlap,od_only,7,810,810,797,4,788,9,12,0,1,810,D-E1,Biel/Bienne
+event_overlap,shared,7,329,329,327,3,322,5,2,0,0,329,D-E1,Biel/Bienne
+station,Bern,7,481,481,468,1,467,1,12,0,1,481,D-E1,Biel/Bienne
+station,Olten,7,658,658,656,5,643,13,2,0,0,658,D-E1,Biel/Bienne
+service_date,2026-11-16 00:00:00,1,165,165,159,1,156,3,6,0,0,165,D-E1,Biel/Bienne
+service_date,2026-11-17 00:00:00,1,165,165,165,1,162,3,0,0,0,165,D-E1,Biel/Bienne
+service_date,2026-11-18 00:00:00,1,165,165,157,1,154,3,8,0,0,165,D-E1,Biel/Bienne
+service_date,2026-11-19 00:00:00,1,165,165,164,1,160,4,0,0,1,165,D-E1,Biel/Bienne
+service_date,2026-11-20 00:00:00,1,165,165,165,1,164,1,0,0,0,165,D-E1,Biel/Bienne
+service_date,2026-11-21 00:00:00,1,157,157,157,0,157,0,0,0,0,157,D-E1,Biel/Bienne
+service_date,2026-11-22 00:00:00,1,157,157,157,0,157,0,0,0,0,157,D-E1,Biel/Bienne
+day_type,weekday,5,825,825,810,5,796,14,14,0,1,825,D-E1,Biel/Bienne
+day_type,weekend,2,314,314,314,0,314,0,0,0,0,314,D-E1,Biel/Bienne
+time_band,06–09,7,127,127,121,3,117,4,6,0,0,127,D-E1,Biel/Bienne
+time_band,16–19,7,225,225,218,1,217,1,6,0,1,225,D-E1,Biel/Bienne
+time_band,other,7,787,787,785,5,776,9,2,0,0,787,D-E1,Biel/Bienne
+slack_band,0–<5,7,112,112,112,4,104,8,0,0,0,112,D-E1,Biel/Bienne
+slack_band,10–<20,5,20,20,18,0,18,0,2,0,0,20,D-E1,Biel/Bienne
+slack_band,20–<30,7,329,329,327,0,327,0,2,0,0,329,D-E1,Biel/Bienne
+slack_band,30+,7,454,454,446,0,446,0,7,0,1,454,D-E1,Biel/Bienne
+slack_band,5–<10,7,224,224,221,4,215,6,3,0,0,224,D-E1,Biel/Bienne
+all,all,13,1867,1867,1859,7,1847,12,6,0,2,1867,D-E2,Biel/Bienne
+event_overlap,od_only,13,1350,1350,1348,6,1338,10,0,0,2,1350,D-E2,Biel/Bienne
+event_overlap,shared,11,517,517,511,2,509,2,6,0,0,517,D-E2,Biel/Bienne
+station,Bern,13,833,833,831,0,831,0,0,0,2,833,D-E2,Biel/Bienne
+station,Olten,11,1034,1034,1028,7,1016,12,6,0,0,1034,D-E2,Biel/Bienne
+service_date,2026-11-23 00:00:00,1,165,165,162,1,158,4,3,0,0,165,D-E2,Biel/Bienne
+service_date,2026-11-24 00:00:00,1,165,165,165,1,163,2,0,0,0,165,D-E2,Biel/Bienne
+service_date,2026-11-25 00:00:00,1,165,165,165,1,164,1,0,0,0,165,D-E2,Biel/Bienne
+service_date,2026-11-26 00:00:00,1,165,165,165,1,164,1,0,0,0,165,D-E2,Biel/Bienne
+service_date,2026-11-27 00:00:00,1,164,164,164,1,163,1,0,0,0,164,D-E2,Biel/Bienne
+service_date,2026-11-28 00:00:00,1,47,47,47,0,47,0,0,0,0,47,D-E2,Biel/Bienne
+service_date,2026-11-29 00:00:00,1,47,47,47,0,47,0,0,0,0,47,D-E2,Biel/Bienne
+service_date,2026-11-30 00:00:00,1,164,164,164,1,162,2,0,0,0,164,D-E2,Biel/Bienne
+service_date,2026-12-01 00:00:00,1,165,165,162,0,162,0,3,0,0,165,D-E2,Biel/Bienne
+service_date,2026-12-02 00:00:00,1,165,165,165,0,165,0,0,0,0,165,D-E2,Biel/Bienne
+service_date,2026-12-03 00:00:00,1,165,165,165,0,165,0,0,0,0,165,D-E2,Biel/Bienne
+service_date,2026-12-04 00:00:00,1,165,165,165,1,164,1,0,0,0,165,D-E2,Biel/Bienne
+service_date,2026-12-05 00:00:00,1,125,125,123,0,123,0,0,0,2,125,D-E2,Biel/Bienne
+day_type,weekday,10,1648,1648,1642,7,1630,12,6,0,0,1648,D-E2,Biel/Bienne
+day_type,weekend,3,219,219,217,0,217,0,0,0,2,219,D-E2,Biel/Bienne
+time_band,06–09,13,212,212,212,2,210,2,0,0,0,212,D-E2,Biel/Bienne
+time_band,16–19,13,372,372,370,1,369,1,2,0,0,372,D-E2,Biel/Bienne
+time_band,other,13,1283,1283,1277,6,1268,9,4,0,2,1283,D-E2,Biel/Bienne
+slack_band,0–<5,11,176,176,176,6,166,10,0,0,0,176,D-E2,Biel/Bienne
+slack_band,10–<20,10,40,40,40,0,40,0,0,0,0,40,D-E2,Biel/Bienne
+slack_band,20–<30,13,532,532,530,0,530,0,2,0,0,532,D-E2,Biel/Bienne
+slack_band,30+,13,736,736,733,0,733,0,2,0,1,736,D-E2,Biel/Bienne
+slack_band,5–<10,13,383,383,380,2,378,2,2,0,1,383,D-E2,Biel/Bienne
+all,all,13,734,734,725,2,723,2,9,0,0,734,D-E4,Neuchâtel
+event_overlap,od_only,13,217,217,214,0,214,0,3,0,0,217,D-E4,Neuchâtel
+event_overlap,shared,11,517,517,511,2,509,2,6,0,0,517,D-E4,Neuchâtel
+station,Bern,13,217,217,214,0,214,0,3,0,0,217,D-E4,Neuchâtel
+station,Olten,11,517,517,511,2,509,2,6,0,0,517,D-E4,Neuchâtel
+service_date,2026-11-23 00:00:00,1,64,64,60,0,60,0,4,0,0,64,D-E4,Neuchâtel
+service_date,2026-11-24 00:00:00,1,64,64,64,0,64,0,0,0,0,64,D-E4,Neuchâtel
+service_date,2026-11-25 00:00:00,1,64,64,64,0,64,0,0,0,0,64,D-E4,Neuchâtel
+service_date,2026-11-26 00:00:00,1,64,64,64,1,63,1,0,0,0,64,D-E4,Neuchâtel
+service_date,2026-11-27 00:00:00,1,64,64,64,0,64,0,0,0,0,64,D-E4,Neuchâtel
+service_date,2026-11-28 00:00:00,1,17,17,17,0,17,0,0,0,0,17,D-E4,Neuchâtel
+service_date,2026-11-29 00:00:00,1,16,16,16,0,16,0,0,0,0,16,D-E4,Neuchâtel
+service_date,2026-11-30 00:00:00,1,64,64,64,1,63,1,0,0,0,64,D-E4,Neuchâtel
+service_date,2026-12-01 00:00:00,1,64,64,59,0,59,0,5,0,0,64,D-E4,Neuchâtel
+service_date,2026-12-02 00:00:00,1,64,64,64,0,64,0,0,0,0,64,D-E4,Neuchâtel
+service_date,2026-12-03 00:00:00,1,64,64,64,0,64,0,0,0,0,64,D-E4,Neuchâtel
+service_date,2026-12-04 00:00:00,1,64,64,64,0,64,0,0,0,0,64,D-E4,Neuchâtel
+service_date,2026-12-05 00:00:00,1,61,61,61,0,61,0,0,0,0,61,D-E4,Neuchâtel
+day_type,weekday,10,640,640,631,2,629,2,9,0,0,640,D-E4,Neuchâtel
+day_type,weekend,3,94,94,94,0,94,0,0,0,0,94,D-E4,Neuchâtel
+time_band,06–09,13,78,78,77,0,77,0,1,0,0,78,D-E4,Neuchâtel
+time_band,16–19,13,138,138,135,0,135,0,3,0,0,138,D-E4,Neuchâtel
+time_band,other,13,518,518,513,2,511,2,5,0,0,518,D-E4,Neuchâtel
+slack_band,10–<20,10,10,10,9,0,9,0,1,0,0,10,D-E4,Neuchâtel
+slack_band,20–<30,13,167,167,165,0,165,0,2,0,0,167,D-E4,Neuchâtel
+slack_band,30+,13,381,381,377,0,377,0,4,0,0,381,D-E4,Neuchâtel
+slack_band,5–<10,11,176,176,174,2,172,2,2,0,0,176,D-E4,Neuchâtel
+all,all,7,448,448,443,3,438,5,5,0,0,448,D-E3,Neuchâtel
+event_overlap,od_only,7,119,119,116,0,116,0,3,0,0,119,D-E3,Neuchâtel
+event_overlap,shared,7,329,329,327,3,322,5,2,0,0,329,D-E3,Neuchâtel
+station,Bern,7,119,119,116,0,116,0,3,0,0,119,D-E3,Neuchâtel
+station,Olten,7,329,329,327,3,322,5,2,0,0,329,D-E3,Neuchâtel
+service_date,2026-11-16 00:00:00,1,64,64,62,0,62,0,2,0,0,64,D-E3,Neuchâtel
+service_date,2026-11-17 00:00:00,1,64,64,64,1,62,2,0,0,0,64,D-E3,Neuchâtel
+service_date,2026-11-18 00:00:00,1,64,64,61,0,61,0,3,0,0,64,D-E3,Neuchâtel
+service_date,2026-11-19 00:00:00,1,64,64,64,1,62,2,0,0,0,64,D-E3,Neuchâtel
+service_date,2026-11-20 00:00:00,1,64,64,64,1,63,1,0,0,0,64,D-E3,Neuchâtel
+service_date,2026-11-21 00:00:00,1,64,64,64,0,64,0,0,0,0,64,D-E3,Neuchâtel
+service_date,2026-11-22 00:00:00,1,64,64,64,0,64,0,0,0,0,64,D-E3,Neuchâtel
+day_type,weekday,5,320,320,315,3,310,5,5,0,0,320,D-E3,Neuchâtel
+day_type,weekend,2,128,128,128,0,128,0,0,0,0,128,D-E3,Neuchâtel
+time_band,06–09,7,47,47,45,1,44,1,2,0,0,47,D-E3,Neuchâtel
+time_band,16–19,7,84,84,83,0,83,0,1,0,0,84,D-E3,Neuchâtel
+time_band,other,7,317,317,315,3,311,4,2,0,0,317,D-E3,Neuchâtel
+slack_band,10–<20,5,5,5,4,0,4,0,1,0,0,5,D-E3,Neuchâtel
+slack_band,20–<30,7,107,107,107,0,107,0,0,0,0,107,D-E3,Neuchâtel
+slack_band,30+,7,224,224,221,0,221,0,3,0,0,224,D-E3,Neuchâtel
+slack_band,5–<10,7,112,112,111,3,106,5,1,0,0,112,D-E3,Neuchâtel

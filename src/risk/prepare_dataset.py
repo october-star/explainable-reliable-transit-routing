@@ -42,6 +42,12 @@ def prepare_dataset(path, config):
             or not rows.origin.eq("Biel/Bienne").all() or not rows.destination.eq("Luzern").all()):
         raise ValueError("Historical identity, label counts or corridor differ from the V1 specification")
 
+    return validate_timing_labels(rows)
+
+
+def validate_timing_labels(rows):
+    """Reconstruct scheduled and realized slack for strict GTFS–IST pairs."""
+    rows = rows.copy()
     rows["service_date"] = pd.to_datetime(rows.service_date, format="%Y%m%d", errors="raise")
     if rows.service_date.isna().any() or rows.planned_slack_seconds.isna().any():
         raise ValueError("Operating day and scheduled slack are required")

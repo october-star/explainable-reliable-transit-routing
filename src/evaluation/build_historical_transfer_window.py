@@ -51,7 +51,7 @@ def archive_inputs(days, plan, archive_root):
     return {day: members[f'{day:%Y-%m-%d}_istdaten.csv'] for day in days}
 
 
-def schedule_feed(version, gtfs_root, days, config):
+def schedule_feed(version, gtfs_root, days, config, origin_names=("Biel/Bienne",), destination_name="Luzern"):
     with TemporaryDirectory(prefix=f'transit-{version}-') as directory:
         work = Path(directory)
         feed = gtfs_root / f'gtfs_fp2026_{version}'
@@ -60,7 +60,7 @@ def schedule_feed(version, gtfs_root, days, config):
                 archive.extractall(work / feed.name)
             feed = work / feed.name
         cache = {} if len(days) > 1 else None
-        stations = station_context(feed)
+        stations = station_context(feed, origin_names, destination_name)
         schedules = {day: schedule_day(day.strftime('%Y%m%d'), feed, config, cache, stations) for day in days}
         if {item[1] for item in schedules.values()} != {version}:
             raise ValueError(f'Feed version does not match publication plan: {version}')

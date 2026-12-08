@@ -1,0 +1,89 @@
+{
+  "version": "dataset-generalization-v1",
+  "destination": "Luzern",
+  "groups": {
+    "D-E1": {
+      "origin": "Biel/Bienne",
+      "start": "2026-11-16",
+      "end": "2026-11-22",
+      "role": "reference"
+    },
+    "D-E2": {
+      "origin": "Biel/Bienne",
+      "start": "2026-11-23",
+      "end": "2026-12-05",
+      "role": "temporal"
+    },
+    "D-E3": {
+      "origin": "Neuchâtel",
+      "start": "2026-11-16",
+      "end": "2026-11-22",
+      "role": "spatial_diagnostic"
+    },
+    "D-E4": {
+      "origin": "Neuchâtel",
+      "start": "2026-11-23",
+      "end": "2026-12-05",
+      "role": "joint"
+    }
+  },
+  "gtfs_publications": [
+    [
+      "20261111",
+      "2026-11-12T10:00:54+01:00",
+      "b241d550-e213-4a88-9e60-501ad17ce538"
+    ],
+    [
+      "20261114",
+      "2026-11-16T09:00:52+01:00",
+      "c19fcd23-d911-4a7d-8f61-2d7d4dff23d1"
+    ],
+    [
+      "20261118",
+      "2026-11-19T08:00:59+01:00",
+      "93e3ec2c-2260-41c3-bc3e-e3e899776cb3"
+    ],
+    [
+      "20261121",
+      "2026-11-23T09:00:53+01:00",
+      "b4e5fba4-d00c-4fab-ab5e-8f379687e240"
+    ],
+    [
+      "20261125",
+      "2026-11-26T08:00:53+01:00",
+      "1567c1ba-c02e-4b94-a15f-865540b16ecd"
+    ],
+    [
+      "20261128",
+      "2026-11-30T08:30:49+01:00",
+      "f45a5a2c-2f09-4bdb-adf0-28a1370e2b49"
+    ],
+    [
+      "20261202",
+      "2026-12-03T09:00:52+01:00",
+      "f93acb8c-f088-4063-9320-58bd56c84179"
+    ]
+  ],
+  "ist_november_archive": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+  "ist_daily_resources": {
+    "2026-12-01": "a060fbdd-5bf7-4c0c-9262-a3b9dda11a06",
+    "2026-12-02": "654f8433-a621-4870-9abf-986d723d3aea",
+    "2026-12-03": "381bd550-3db8-4611-b9ac-4214180f02f7",
+    "2026-12-04": "cff787d8-b8db-4909-aa93-b16c30f186eb",
+    "2026-12-05": "c29e9975-5db5-4f41-a574-f58e5060802a"
+  },
+  "frozen_files": {
+    "configs/risk_model_v1.yaml": "43b5acea98add9c0defdef6cbf5be40405a694ad8dbb76b815f9ea25ef1be42d",
+    "configs/numeric_model_v1.yaml": "f4a91bb2a9dedb4e19ce5a9cdd391f0107e910516f567d3ad9cad0061ad3fc38",
+    "configs/fuzzy_model_v1.yaml": "6cef0aee9d601ac60f07fd6ae0c813c9d7517024e8ea5607633f7668c4241e93",
+    "results/risk_estimation/model_comparison.csv": "1032e6f99b6d07618d1ffb76ce2c25e7b2cec53014bf6b61b888ceffa0b790b1",
+    "experiments/configs/od_screening_v1.json": "da2f2757a6757dc24f86ae07e2da6c2f8bbb6234e5c2c5463f3960d5ef415703"
+  },
+  "case_thresholds": {
+    "clear_benefit_max_extra_minutes": 5,
+    "clear_benefit_min_risk_drop_pp": 1,
+    "high_cost_min_extra_minutes": 15,
+    "high_cost_max_risk_drop_pp": 0.5,
+    "numeric_budget_match_max_gap_minutes": 1
+  }
+}

@@ -1,0 +1,9 @@
+kind,parameter,default_value,perturbed_value,profile,n_comparable_requests,n_risk_supported_requests,n_changed,request_switch_rate,supported_switch_rate,n_unique_transfer_pairs,n_timetable_pairs,top_timetable_pair_share,top_3_timetable_pairs_share,group,origin
+membership,additional_time_minutes[1],5.0,7.0,time_first,6307,6307,3269,0.5183129855715871,0.5183129855715871,342,50,0.047109207708779445,0.14132762312633834,D-E1,Biel/Bienne
+membership,risk_percent[2],5.0,4.0,balanced,6307,6307,2408,0.38179800221975585,0.38179800221975585,105,15,0.06686046511627906,0.2005813953488372,D-E1,Biel/Bienne
+membership,additional_time_minutes[1],5.0,7.0,time_first,11713,11713,5131,0.43806027490822164,0.43806027490822164,530,50,0.04755408302475151,0.14266224907425454,D-E2,Biel/Bienne
+membership,risk_percent[2],5.0,4.0,balanced,11713,11713,3784,0.3230598480321011,0.3230598480321011,165,15,0.06686046511627906,0.2005813953488372,D-E2,Biel/Bienne
+membership,additional_time_minutes[1],5.0,7.0,time_first,11689,11689,0,0.0,0.0,0,0,,,D-E4,Neuchâtel
+membership,risk_percent[2],5.0,4.0,balanced,11689,11689,8031,0.6870562066900505,0.6870562066900505,176,16,0.06848462208940356,0.2054538662682107,D-E4,Neuchâtel
+membership,additional_time_minutes[1],5.0,7.0,time_first,6307,6307,0,0.0,0.0,0,0,,,D-E3,Neuchâtel
+membership,risk_percent[2],5.0,4.0,balanced,6307,6307,5137,0.8144918344696369,0.8144918344696369,112,16,0.06813315164492895,0.20439945493478684,D-E3,Neuchâtel

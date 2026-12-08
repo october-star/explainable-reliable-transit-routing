@@ -63,20 +63,21 @@ def side_fields(visit, event, side):
     }
 
 
-def station_context(feed):
+def station_context(feed, origin_names=("Biel/Bienne",), destination_name="Luzern"):
     stops = {row['stop_id']: row for row in read_csv(feed / 'stops.txt')}
     roots, aliases = station_maps(stops)
-    origin, destination = (station_id({'name': name}, stops) for name in ('Biel/Bienne', 'Luzern'))
-    return stops, roots, aliases, origin, destination
+    origins = {station_id({'name': name}, stops) for name in origin_names}
+    destination = station_id({'name': destination_name}, stops)
+    return stops, roots, aliases, origins, destination
 
 
 def schedule_day(date, feed, config, cache=None, stations=None):
     day = datetime.strptime(date, '%Y%m%d')
     print(f'{date}: reading GTFS {feed.name}', flush=True)
-    stops, roots, aliases, origin, destination = stations if stations is not None else station_context(feed)
-    by_trip, active, info, _, _ = load_timetable(feed, day, config, stops, roots, {origin, destination}, cache)
+    stops, roots, aliases, origins, destination = stations if stations is not None else station_context(feed)
+    by_trip, active, info, _, _ = load_timetable(feed, day, config, stops, roots, origins | {destination}, cache)
     rules = TransferRules(feed, active, by_trip, roots)
-    candidates, _ = build_candidates(by_trip, {origin}, destination, rules,
+    candidates, _ = build_candidates(by_trip, origins, destination, rules,
                                      seconds(config['departure_start']),
                                      seconds(config['departure_end_exclusive']), config)
     candidates = [row for row in candidates if row['via'] in STATIONS]
@@ -137,8 +138,9 @@ def match_day(date, ist, schedule):
         )
         row.update(side_fields(arrival, arrive, 'arrival'))
         row.update(side_fields(departure, depart, 'departure'))
-        if rows.setdefault(key, row) != row:
-            raise ValueError(f'Conflicting duplicate transfer: {key}')
+        od_key = candidate['origin'], candidate['destination'], key
+        if rows.setdefault(od_key, row) != row:
+            raise ValueError(f'Conflicting duplicate transfer: {od_key}')
     return list(rows.values())
 
 
@@ -152,11 +154,15 @@ def sample_inputs():
             for date, version in SAMPLE_DAYS]
 
 
-def write_transfers(rows, output):
+def transfer_frame(rows):
     frame = pd.DataFrame(rows)
     frame = frame.astype({name: 'Int64' for name in frame if name.endswith('_source_line')
                           or name.endswith('_stop_sequence') or name.endswith('_seconds')})
-    frame = frame.sort_values(['service_date', 'station', 'planned_departure', 'transfer_id'])
+    return frame.sort_values(['service_date', 'station', 'planned_departure', 'transfer_id'])
+
+
+def write_transfers(rows, output):
+    frame = transfer_frame(rows)
     output.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=output.parent) as directory:
         temporary = Path(directory) / output.name

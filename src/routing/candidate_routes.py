@@ -50,13 +50,16 @@ def itinerary_rows(day, schedule):
         }
 
 
-def request_pools(itineraries, grid):
+def request_pools(itineraries, grid, *, service_dates=None):
     start, end = seconds(grid["start"]), seconds(grid["end_inclusive"])
     step, window = grid["step_seconds"], grid["departure_window_seconds"]
     if start is None or end is None or start > end or step <= 0 or window <= 0:
         raise ValueError("Invalid request grid")
     requests, batches = [], []
-    for day, group in itineraries.groupby("service_date", sort=True):
+    groups = dict(tuple(itineraries.groupby("service_date", sort=True)))
+    days = groups if service_dates is None else service_dates
+    for day in days:
+        group = groups.get(day, itineraries.iloc[:0])
         passages = group.sort_values("departure_seconds")
         departures = passages.departure_seconds.to_numpy()
         for earliest in range(start, end + 1, step):

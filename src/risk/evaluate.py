@@ -15,7 +15,7 @@ def probability_metrics(target, risk, clip):
     return {
         "brier_score": float(np.mean((risk - target) ** 2)),
         "log_loss": float(-np.mean(target * np.log(stable) + (1 - target) * np.log1p(-stable))),
-        "pr_auc_ap": float(average_precision_score(target, risk)),
+        "pr_auc_ap": float(average_precision_score(target, risk)) if target.any() else None,
         "mean_predicted_risk": float(risk.mean()),
         "observed_risk": float(target.mean()),
     }
