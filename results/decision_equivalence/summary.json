@@ -1,0 +1,92 @@
+{
+  "input_file": "survey_q8.json",
+  "input_sha256": "16c9c7ab209e8a63895cd93694871877343894fefaa2ae98d85e953875d3201e",
+  "frozen_config": "fuzzy_model_v1.yaml",
+  "frozen_config_sha256": "6cef0aee9d601ac60f07fd6ae0c813c9d7517024e8ea5607633f7668c4241e93",
+  "route_score_comparisons": 10,
+  "rule_activations": {
+    "F1": 28,
+    "F0": 10
+  },
+  "ranking_tie_tolerance": 1e-09,
+  "near_tie_threshold_points": 1.0,
+  "survey_unique_inputs": {
+    "comparisons": 5,
+    "score_mae": 6.940000000000002,
+    "mean_abs_margin_difference": 7.439999999999995,
+    "ranking_agreement_count": 5,
+    "ranking_agreement": 1.0,
+    "decision_agreement_count": 5,
+    "decision_agreement": 1.0,
+    "decision_divergence_count": 0,
+    "decision_divergence_rate": 0.0,
+    "fuzzy_near_tie_count": 1,
+    "fuzzy_near_tie_rate": 0.2,
+    "crisp_near_tie_count": 0,
+    "crisp_near_tie_rate": 0.0
+  },
+  "survey_choice_weighted": {
+    "comparisons": 56,
+    "score_mae": 7.04732142857143,
+    "mean_abs_margin_difference": 7.591071428571425,
+    "ranking_agreement_count": 56,
+    "ranking_agreement": 1.0,
+    "decision_agreement_count": 56,
+    "decision_agreement": 1.0,
+    "decision_divergence_count": 0,
+    "decision_divergence_rate": 0.0,
+    "fuzzy_near_tie_count": 25,
+    "fuzzy_near_tie_rate": 0.44642857142857145,
+    "crisp_near_tie_count": 0,
+    "crisp_near_tie_rate": 0.0
+  },
+  "survey_cohort": {
+    "submissions": 18,
+    "provisionally_unique_submissions": 17,
+    "explicit_a_or_b_choices": 57,
+    "explicit_choices_with_unmapped_preference": 1,
+    "evaluable_participants": 16
+  },
+  "human_choice_matches": {
+    "fuzzy": 38,
+    "crisp": 38
+  },
+  "preference_sweep": {
+    "u_step": 0.005,
+    "comparisons": 201,
+    "score_mae": 7.648875621890549,
+    "mean_abs_margin_difference": 10.838308457711443,
+    "ranking_agreement_count": 158,
+    "ranking_agreement": 0.7860696517412935,
+    "decision_agreement_count": 158,
+    "decision_agreement": 0.7860696517412935,
+    "decision_divergence_count": 43,
+    "decision_divergence_rate": 0.21393034825870647,
+    "fuzzy_near_tie_count": 13,
+    "fuzzy_near_tie_rate": 0.06467661691542288,
+    "crisp_near_tie_count": 0,
+    "crisp_near_tie_rate": 0.0,
+    "switch_points": {
+      "fuzzy": [
+        {
+          "from": "A",
+          "to": "B",
+          "last_grid_u_before": 0.465,
+          "first_grid_u_after": 0.47000000000000003,
+          "switch_u_estimate": 0.4683544304113926
+        }
+      ],
+      "crisp": [
+        {
+          "from": "A",
+          "to": "B",
+          "last_grid_u_before": 0.25,
+          "first_grid_u_after": 0.255,
+          "switch_u_estimate": 0.25000000000000006
+        }
+      ]
+    },
+    "divergent_grid_min_u": 0.255,
+    "divergent_grid_max_u": 0.465
+  }
+}

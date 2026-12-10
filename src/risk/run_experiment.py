@@ -140,7 +140,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT, help="New results directory")
+    parser.add_argument("--dataset-v2", type=Path, help="Check frozen M2b and M0 on this Dataset V2 directory")
     args = parser.parse_args()
+    if args.dataset_v2:
+        from src.generalization.dataset_v2_check import print_check
+
+        print_check(args.dataset_v2, "risk")
+        return
     if args.output.exists():
         parser.error(f"Choose a new output directory: {args.output}")
     args.output.parent.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,101 @@
+od,comparison_od,n_shared,jaccard
+Biel/Bienne → Luzern,Biel/Bienne → Luzern,1139,1.0
+Biel/Bienne → Luzern,Neuchâtel → Luzern,329,0.2615262321144674
+Biel/Bienne → Luzern,Thun → Aarau,0,0.0
+Biel/Bienne → Luzern,Burgdorf → Basel SBB,0,0.0
+Biel/Bienne → Luzern,Fribourg/Freiburg → Basel SBB,0,0.0
+Biel/Bienne → Luzern,Luzern → Biel/Bienne,0,0.0
+Biel/Bienne → Luzern,Thun → Luzern,0,0.0
+Biel/Bienne → Luzern,Solothurn → Thun,0,0.0
+Biel/Bienne → Luzern,Fribourg/Freiburg → Zürich HB,0,0.0
+Biel/Bienne → Luzern,Basel SBB → Burgdorf,0,0.0
+Neuchâtel → Luzern,Biel/Bienne → Luzern,329,0.2615262321144674
+Neuchâtel → Luzern,Neuchâtel → Luzern,448,1.0
+Neuchâtel → Luzern,Thun → Aarau,0,0.0
+Neuchâtel → Luzern,Burgdorf → Basel SBB,0,0.0
+Neuchâtel → Luzern,Fribourg/Freiburg → Basel SBB,0,0.0
+Neuchâtel → Luzern,Luzern → Biel/Bienne,0,0.0
+Neuchâtel → Luzern,Thun → Luzern,0,0.0
+Neuchâtel → Luzern,Solothurn → Thun,0,0.0
+Neuchâtel → Luzern,Fribourg/Freiburg → Zürich HB,0,0.0
+Neuchâtel → Luzern,Basel SBB → Burgdorf,0,0.0
+Thun → Aarau,Biel/Bienne → Luzern,0,0.0
+Thun → Aarau,Neuchâtel → Luzern,0,0.0
+Thun → Aarau,Thun → Aarau,1948,1.0
+Thun → Aarau,Burgdorf → Basel SBB,0,0.0
+Thun → Aarau,Fribourg/Freiburg → Basel SBB,0,0.0
+Thun → Aarau,Luzern → Biel/Bienne,0,0.0
+Thun → Aarau,Thun → Luzern,0,0.0
+Thun → Aarau,Solothurn → Thun,0,0.0
+Thun → Aarau,Fribourg/Freiburg → Zürich HB,0,0.0
+Thun → Aarau,Basel SBB → Burgdorf,0,0.0
+Burgdorf → Basel SBB,Biel/Bienne → Luzern,0,0.0
+Burgdorf → Basel SBB,Neuchâtel → Luzern,0,0.0
+Burgdorf → Basel SBB,Thun → Aarau,0,0.0
+Burgdorf → Basel SBB,Burgdorf → Basel SBB,1843,1.0
+Burgdorf → Basel SBB,Fribourg/Freiburg → Basel SBB,0,0.0
+Burgdorf → Basel SBB,Luzern → Biel/Bienne,0,0.0
+Burgdorf → Basel SBB,Thun → Luzern,0,0.0
+Burgdorf → Basel SBB,Solothurn → Thun,0,0.0
+Burgdorf → Basel SBB,Fribourg/Freiburg → Zürich HB,0,0.0
+Burgdorf → Basel SBB,Basel SBB → Burgdorf,0,0.0
+Fribourg/Freiburg → Basel SBB,Biel/Bienne → Luzern,0,0.0
+Fribourg/Freiburg → Basel SBB,Neuchâtel → Luzern,0,0.0
+Fribourg/Freiburg → Basel SBB,Thun → Aarau,0,0.0
+Fribourg/Freiburg → Basel SBB,Burgdorf → Basel SBB,0,0.0
+Fribourg/Freiburg → Basel SBB,Fribourg/Freiburg → Basel SBB,1072,1.0
+Fribourg/Freiburg → Basel SBB,Luzern → Biel/Bienne,0,0.0
+Fribourg/Freiburg → Basel SBB,Thun → Luzern,0,0.0
+Fribourg/Freiburg → Basel SBB,Solothurn → Thun,0,0.0
+Fribourg/Freiburg → Basel SBB,Fribourg/Freiburg → Zürich HB,0,0.0
+Fribourg/Freiburg → Basel SBB,Basel SBB → Burgdorf,0,0.0
+Luzern → Biel/Bienne,Biel/Bienne → Luzern,0,0.0
+Luzern → Biel/Bienne,Neuchâtel → Luzern,0,0.0
+Luzern → Biel/Bienne,Thun → Aarau,0,0.0
+Luzern → Biel/Bienne,Burgdorf → Basel SBB,0,0.0
+Luzern → Biel/Bienne,Fribourg/Freiburg → Basel SBB,0,0.0
+Luzern → Biel/Bienne,Luzern → Biel/Bienne,1150,1.0
+Luzern → Biel/Bienne,Thun → Luzern,0,0.0
+Luzern → Biel/Bienne,Solothurn → Thun,0,0.0
+Luzern → Biel/Bienne,Fribourg/Freiburg → Zürich HB,0,0.0
+Luzern → Biel/Bienne,Basel SBB → Burgdorf,0,0.0
+Thun → Luzern,Biel/Bienne → Luzern,0,0.0
+Thun → Luzern,Neuchâtel → Luzern,0,0.0
+Thun → Luzern,Thun → Aarau,0,0.0
+Thun → Luzern,Burgdorf → Basel SBB,0,0.0
+Thun → Luzern,Fribourg/Freiburg → Basel SBB,0,0.0
+Thun → Luzern,Luzern → Biel/Bienne,0,0.0
+Thun → Luzern,Thun → Luzern,1421,1.0
+Thun → Luzern,Solothurn → Thun,0,0.0
+Thun → Luzern,Fribourg/Freiburg → Zürich HB,0,0.0
+Thun → Luzern,Basel SBB → Burgdorf,0,0.0
+Solothurn → Thun,Biel/Bienne → Luzern,0,0.0
+Solothurn → Thun,Neuchâtel → Luzern,0,0.0
+Solothurn → Thun,Thun → Aarau,0,0.0
+Solothurn → Thun,Burgdorf → Basel SBB,0,0.0
+Solothurn → Thun,Fribourg/Freiburg → Basel SBB,0,0.0
+Solothurn → Thun,Luzern → Biel/Bienne,0,0.0
+Solothurn → Thun,Thun → Luzern,0,0.0
+Solothurn → Thun,Solothurn → Thun,3324,1.0
+Solothurn → Thun,Fribourg/Freiburg → Zürich HB,0,0.0
+Solothurn → Thun,Basel SBB → Burgdorf,0,0.0
+Fribourg/Freiburg → Zürich HB,Biel/Bienne → Luzern,0,0.0
+Fribourg/Freiburg → Zürich HB,Neuchâtel → Luzern,0,0.0
+Fribourg/Freiburg → Zürich HB,Thun → Aarau,0,0.0
+Fribourg/Freiburg → Zürich HB,Burgdorf → Basel SBB,0,0.0
+Fribourg/Freiburg → Zürich HB,Fribourg/Freiburg → Basel SBB,0,0.0
+Fribourg/Freiburg → Zürich HB,Luzern → Biel/Bienne,0,0.0
+Fribourg/Freiburg → Zürich HB,Thun → Luzern,0,0.0
+Fribourg/Freiburg → Zürich HB,Solothurn → Thun,0,0.0
+Fribourg/Freiburg → Zürich HB,Fribourg/Freiburg → Zürich HB,2001,1.0
+Fribourg/Freiburg → Zürich HB,Basel SBB → Burgdorf,0,0.0
+Basel SBB → Burgdorf,Biel/Bienne → Luzern,0,0.0
+Basel SBB → Burgdorf,Neuchâtel → Luzern,0,0.0
+Basel SBB → Burgdorf,Thun → Aarau,0,0.0
+Basel SBB → Burgdorf,Burgdorf → Basel SBB,0,0.0
+Basel SBB → Burgdorf,Fribourg/Freiburg → Basel SBB,0,0.0
+Basel SBB → Burgdorf,Luzern → Biel/Bienne,0,0.0
+Basel SBB → Burgdorf,Thun → Luzern,0,0.0
+Basel SBB → Burgdorf,Solothurn → Thun,0,0.0
+Basel SBB → Burgdorf,Fribourg/Freiburg → Zürich HB,0,0.0
+Basel SBB → Burgdorf,Basel SBB → Burgdorf,2199,1.0

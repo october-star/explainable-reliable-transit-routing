@@ -1,0 +1,22 @@
+{
+  "question": "Q8",
+  "source": "Common A/B route pair shown in all four questionnaire contexts. Probabilities use the displayed percentages.",
+  "routes": [
+    {"route_id": "A", "travel_time_minutes": 121, "planned_slack_seconds": 360, "predicted_risk": 0.0128},
+    {"route_id": "B", "travel_time_minutes": 125, "planned_slack_seconds": 1680, "predicted_risk": 0.0011}
+  ],
+  "survey_profiles": [
+    {"preference_u": 0.0, "preference_label": "Strongly prefer shorter travel time", "human_a": 4, "human_b": 5},
+    {"preference_u": 0.25, "preference_label": "Slightly prefer shorter travel time", "human_a": 1, "human_b": 6},
+    {"preference_u": 0.5, "preference_label": "Balance travel time and reliability", "human_a": 5, "human_b": 20},
+    {"preference_u": 0.75, "preference_label": "Slightly prefer higher reliability", "human_a": 1, "human_b": 7},
+    {"preference_u": 1.0, "preference_label": "Strongly prefer higher reliability", "human_a": 1, "human_b": 6}
+  ],
+  "survey_cohort": {
+    "submissions": 18,
+    "provisionally_unique_submissions": 17,
+    "explicit_a_or_b_choices": 57,
+    "explicit_choices_with_unmapped_preference": 1,
+    "evaluable_participants": 16
+  }
+}

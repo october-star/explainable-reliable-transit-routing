@@ -1,0 +1,70 @@
+{
+  "baseline_ods": [
+    [
+      "Biel/Bienne",
+      "Luzern"
+    ],
+    [
+      "Neuchâtel",
+      "Luzern"
+    ]
+  ],
+  "selected": [
+    {
+      "role": "risk",
+      "od": "Burgdorf → Basel SBB",
+      "n_events": 1843,
+      "n_unique_events": 1843,
+      "unique_ratio": 1.0,
+      "n_supported_events": 1738,
+      "prediction_coverage": 0.943027672273467,
+      "n_unique_supported_events": 1738,
+      "n_unique_supported_both_legs_new": 1738,
+      "n_unique_supported_tight_events": 439,
+      "n_days_with_unique_tight_events": 7,
+      "n_unique_supported_bern": 758,
+      "n_unique_supported_olten": 980,
+      "n_unique_tight_bern": 112,
+      "n_unique_tight_olten": 327,
+      "n_unique_timetable_patterns": 280,
+      "n_requests": 6307,
+      "requests_with_direct_rate": 0.0,
+      "requests_with_supported_transfer_rate": 1.0,
+      "requests_fully_supported_transfer_rate": 0.02441731409545,
+      "transfer_only_tradeoff_rate": 1.0,
+      "competitive_tradeoff_rate": 1.0,
+      "marginal_tradeoff_rate": 1.0,
+      "weekend_competitive_tradeoff_rate": 1.0,
+      "risk_gates_failed": "",
+      "decision_gates_failed": ""
+    },
+    {
+      "role": "decision",
+      "od": "Basel SBB → Burgdorf",
+      "n_events": 2199,
+      "n_unique_events": 2199,
+      "unique_ratio": 1.0,
+      "n_supported_events": 2073,
+      "prediction_coverage": 0.942701227830832,
+      "n_unique_supported_events": 2073,
+      "n_unique_supported_both_legs_new": 2073,
+      "n_unique_supported_tight_events": 226,
+      "n_days_with_unique_tight_events": 7,
+      "n_unique_supported_bern": 771,
+      "n_unique_supported_olten": 1302,
+      "n_unique_tight_bern": 110,
+      "n_unique_tight_olten": 116,
+      "n_unique_timetable_patterns": 349,
+      "n_requests": 6307,
+      "requests_with_direct_rate": 0.0,
+      "requests_with_supported_transfer_rate": 1.0,
+      "requests_fully_supported_transfer_rate": 0.0,
+      "transfer_only_tradeoff_rate": 1.0,
+      "competitive_tradeoff_rate": 1.0,
+      "marginal_tradeoff_rate": 1.0,
+      "weekend_competitive_tradeoff_rate": 1.0,
+      "risk_gates_failed": "",
+      "decision_gates_failed": ""
+    }
+  ]
+}

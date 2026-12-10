@@ -1,0 +1,19 @@
+{
+  "version": "dataset-v2",
+  "reference_test": {"start": "2026-11-16", "end": "2026-11-22"},
+  "external_test": {"start": "2026-11-23", "end": "2026-12-06"},
+  "fixed_ods": [
+    {"origin": "Biel/Bienne", "destination": "Luzern", "role": "original_reference"},
+    {"origin": "Neuchâtel", "destination": "Luzern", "role": "near_domain_generalization"},
+    {"origin": "Solothurn", "destination": "Thun", "role": "bern_risk_validation"}
+  ],
+  "stations": ["Bern", "Olten"],
+  "screening_config": "experiments/configs/od_screening_diversity_v1.json",
+  "screening_results": "results/od_screening/20261116_20261122",
+  "additional_gtfs_publications": [
+    ["20261205", "2026-12-07T09:19:09+01:00", "c844e13b-0a0c-4249-8b1e-68e7c4e538be"]
+  ],
+  "additional_ist_daily_resources": {
+    "2026-12-06": "fb0a36a1-b6d7-44ef-a32b-dbbeeb63d1b9"
+  }
+}

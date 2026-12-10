@@ -1,0 +1,11 @@
+route_id,travel_time_minutes,additional_time_minutes,predicted_risk,planned_slack_seconds,preference_u,fuzzy_score,crisp_score,fuzzy_minus_crisp,fuzzy_rank,crisp_rank,crisp_rule_id,fuzzy_active_rule_count,fuzzy_time_short,crisp_time_short,fuzzy_time_moderate,crisp_time_moderate,fuzzy_time_long,crisp_time_long,fuzzy_risk_low,crisp_risk_low,fuzzy_risk_medium,crisp_risk_medium,fuzzy_risk_high,crisp_risk_high,fuzzy_preference_time_first,crisp_preference_time_first,fuzzy_preference_balanced,crisp_preference_balanced,fuzzy_preference_reliability_first,crisp_preference_reliability_first
+A,121,0,0.0128,360,0,94.8,90,4.8,1,1,R02,2,1,1,0,0,0,0,0.48,0,0.52,1,0,0,1,1,0,0,0,0
+B,125,4,0.0011,1680,0,80,75,5,2,2,R04,2,0.2,0,0.8,1,0,0,1,1,0,0,0,0,1,1,0,0,0,0
+A,121,0,0.0128,360,0.25,90.9,90,0.9,1,1,R02,4,1,1,0,0,0,0,0.48,0,0.52,1,0,0,0.5,1,0.5,0,0,0
+B,125,4,0.0011,1680,0.25,84,75,9,2,2,R04,4,0.2,0,0.8,1,0,0,1,1,0,0,0,0,0.5,1,0.5,0,0,0
+A,121,0,0.0128,360,0.5,87,75,12,2,2,R11,2,1,1,0,0,0,0,0.48,0,0.52,1,0,0,0,0,1,1,0,0
+B,125,4,0.0011,1680,0.5,88,85,3,1,1,R13,2,0.2,0,0.8,1,0,0,1,1,0,0,0,0,0,0,1,1,0,0
+A,121,0,0.0128,360,0.75,83.1,75,8.1,2,2,R11,4,1,1,0,0,0,0,0.48,0,0.52,1,0,0,0,0,0.5,1,0.5,0
+B,125,4,0.0011,1680,0.75,90.8,85,5.8,1,1,R13,4,0.2,0,0.8,1,0,0,1,1,0,0,0,0,0,0,0.5,1,0.5,0
+A,121,0,0.0128,360,1,79.2,60,19.2,2,2,R20,2,1,1,0,0,0,0,0.48,0,0.52,1,0,0,0,0,0,0,1,1
+B,125,4,0.0011,1680,1,93.6,92,1.6,1,1,R22,2,0.2,0,0.8,1,0,0,1,1,0,0,0,0,0,0,0,0,1,1

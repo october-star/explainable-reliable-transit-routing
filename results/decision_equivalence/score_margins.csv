@@ -1,0 +1,6 @@
+preference_u,preference_label,human_a,human_b,fuzzy_score_a,fuzzy_rank_a,fuzzy_score_b,fuzzy_rank_b,fuzzy_margin,fuzzy_choice,crisp_score_a,crisp_rank_a,crisp_score_b,crisp_rank_b,crisp_margin,crisp_choice,abs_margin_difference,ranking_agreement,decision_agreement,explicit_choices,fuzzy_near_tie,crisp_near_tie
+0,Strongly prefer shorter travel time,4,5,94.8,1,80,2,-14.8,A,90,1,75,2,-15,A,0.2,True,True,9,False,False
+0.25,Slightly prefer shorter travel time,1,6,90.9,1,84,2,-6.9,A,90,1,75,2,-15,A,8.1,True,True,7,False,False
+0.5,Balance travel time and reliability,5,20,87,2,88,1,1,B,75,2,85,1,10,B,9,True,True,25,True,False
+0.75,Slightly prefer higher reliability,1,7,83.1,2,90.8,1,7.7,B,75,2,85,1,10,B,2.3,True,True,8,False,False
+1,Strongly prefer higher reliability,1,6,79.2,2,93.6,1,14.4,B,60,2,92,1,32,B,17.6,True,True,7,False,False

@@ -1,0 +1,93 @@
+{
+  "experiment_id": "od-diversity-screening-v1",
+  "config_sha256": "be87ebaa4d3ff4d16f53901a41c3c4c8f3ebddc2d7378ce70bad1fb165eafa9e",
+  "days": [
+    "20261116",
+    "20261117",
+    "20261118",
+    "20261119",
+    "20261120",
+    "20261121",
+    "20261122"
+  ],
+  "feeds": [
+    {
+      "version": "20261111",
+      "published_at": "2026-11-12T10:00:54+01:00",
+      "resource_id": "b241d550-e213-4a88-9e60-501ad17ce538",
+      "sha256": {
+        "gtfs_fp2026_20261111.zip": "8c928b2c80ea6b01fe4140ceb8568c6a5b12bdacb1fcf265f47f4ac5ee74ab04"
+      },
+      "days": [
+        "2026-11-16"
+      ],
+      "config_sha256": "be87ebaa4d3ff4d16f53901a41c3c4c8f3ebddc2d7378ce70bad1fb165eafa9e",
+      "routing_config_sha256": "da2f2757a6757dc24f86ae07e2da6c2f8bbb6234e5c2c5463f3960d5ef415703",
+      "code_sha256": {
+        "src/generalization/od_schedule.py": "795e2592880806673812a257e65ece18aae730904155e90c7357228fd1a06c30",
+        "src/evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "src/evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717"
+      }
+    },
+    {
+      "version": "20261114",
+      "published_at": "2026-11-16T09:00:52+01:00",
+      "resource_id": "c19fcd23-d911-4a7d-8f61-2d7d4dff23d1",
+      "sha256": {
+        "gtfs_fp2026_20261114.zip": "c221979f0dc36df7c92d3fcd9af799c46140aa2865b271b284030183f0e2ae85"
+      },
+      "days": [
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19"
+      ],
+      "config_sha256": "be87ebaa4d3ff4d16f53901a41c3c4c8f3ebddc2d7378ce70bad1fb165eafa9e",
+      "routing_config_sha256": "da2f2757a6757dc24f86ae07e2da6c2f8bbb6234e5c2c5463f3960d5ef415703",
+      "code_sha256": {
+        "src/generalization/od_schedule.py": "795e2592880806673812a257e65ece18aae730904155e90c7357228fd1a06c30",
+        "src/evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "src/evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717"
+      }
+    },
+    {
+      "version": "20261118",
+      "published_at": "2026-11-19T08:00:59+01:00",
+      "resource_id": "93e3ec2c-2260-41c3-bc3e-e3e899776cb3",
+      "sha256": {
+        "feed_info.txt": "6328ec1a71031d7410ee0b21e504aaa8749b99c92408d08d94631be599568291",
+        "stops.txt": "8b304e6b13ab3f3164c5588cd0a4e435715a28a2b42ba7fa78b8c1bf11046b11",
+        "trips.txt": "fa908919da7c96dba2b94a8525c27bf393703afccea2d284674a975966fddef2",
+        "routes.txt": "2a316c23a9ae8d230697410aaecd761b1703cc2a8f1e665857b75d0ee0906d28",
+        "calendar.txt": "67b2e340cda78c520bdf78be2df7290501a90f3f5fff592876fc1177f1df487a",
+        "calendar_dates.txt": "5f55dbaac613918ab37d39de17c8166c1e26e74926ece7d2247518ff9591f1f0",
+        "stop_times.txt": "2791f8be71aa191ae624420d4ba77545082ca4ab2c2aa072b8627f09a896a9fc",
+        "transfers.txt": "0cccde4973628fab6217d27ff8fe6da26d52ebb4c654577760ae7d843bbe77f9",
+        "frequencies.txt": "e519b5e7506766b79f1f84a3e1bf39cd30c7a429e898579a429f598e7b0a964b"
+      },
+      "days": [
+        "2026-11-20",
+        "2026-11-21",
+        "2026-11-22"
+      ],
+      "config_sha256": "be87ebaa4d3ff4d16f53901a41c3c4c8f3ebddc2d7378ce70bad1fb165eafa9e",
+      "routing_config_sha256": "da2f2757a6757dc24f86ae07e2da6c2f8bbb6234e5c2c5463f3960d5ef415703",
+      "code_sha256": {
+        "src/generalization/od_schedule.py": "795e2592880806673812a257e65ece18aae730904155e90c7357228fd1a06c30",
+        "src/evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "src/evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717"
+      }
+    }
+  ],
+  "frozen_files": {
+    "configs/risk_model_v1.yaml": "43b5acea98add9c0defdef6cbf5be40405a694ad8dbb76b815f9ea25ef1be42d",
+    "configs/numeric_model_v1.yaml": "f4a91bb2a9dedb4e19ce5a9cdd391f0107e910516f567d3ad9cad0061ad3fc38",
+    "configs/fuzzy_model_v1.yaml": "6cef0aee9d601ac60f07fd6ae0c813c9d7517024e8ea5607633f7668c4241e93",
+    "results/risk_estimation/model_comparison.csv": "1032e6f99b6d07618d1ffb76ce2c25e7b2cec53014bf6b61b888ceffa0b790b1",
+    "experiments/configs/od_screening_v1.json": "da2f2757a6757dc24f86ae07e2da6c2f8bbb6234e5c2c5463f3960d5ef415703"
+  },
+  "risk_artifact_sha256": "ec631212947a31b26937c31d8c856d575eb718a59761bc87a15121dc5b1387a3",
+  "analysis_code_sha256": {
+    "src/generalization/od_screening.py": "eed9e6e302223bb37a4c02562d29341766a189a3d448572f301fd3df11e1b5db",
+    "src/generalization/od_screening_report.py": "e3875a8162105488c38c928f9d804a7e53acb62693151b5b77add52a6cf693f1"
+  }
+}

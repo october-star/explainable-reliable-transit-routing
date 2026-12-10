@@ -1,0 +1,936 @@
+{
+  "version": "dataset-v2",
+  "config_sha256": "12c523cd2698866128b508561952e85afd1c24a804ae0be040721c400c1d13da",
+  "ods": [
+    {
+      "origin": "Biel/Bienne",
+      "destination": "Luzern",
+      "role": "original_reference",
+      "od_id": "Biel/Bienne → Luzern"
+    },
+    {
+      "origin": "Neuchâtel",
+      "destination": "Luzern",
+      "role": "near_domain_generalization",
+      "od_id": "Neuchâtel → Luzern"
+    },
+    {
+      "origin": "Solothurn",
+      "destination": "Thun",
+      "role": "bern_risk_validation",
+      "od_id": "Solothurn → Thun"
+    },
+    {
+      "origin": "Basel SBB",
+      "destination": "Burgdorf",
+      "od_id": "Basel SBB → Burgdorf",
+      "role": "decision_generalization"
+    }
+  ],
+  "models": {
+    "M2b": {
+      "path": "results/risk_estimation/model_v1.json",
+      "sha256": "ec631212947a31b26937c31d8c856d575eb718a59761bc87a15121dc5b1387a3",
+      "version": "timing-shortfall-v1",
+      "support_seconds": {
+        "Bern": [
+          360,
+          3240
+        ],
+        "Olten": [
+          60,
+          3060
+        ]
+      }
+    },
+    "M0": {
+      "probability": 0.015384615384615385,
+      "training_events": 5265,
+      "training_shortfalls": 81,
+      "verified_against": "results/risk_estimation/test_predictions.parquet",
+      "verified_against_sha256": "39055146cd7690bb9c27211147ebea682a90414732f24b1d1cc999ae09b07231"
+    }
+  },
+  "evaluation_periods": {
+    "reference_test": {
+      "start": "2026-11-16",
+      "end": "2026-11-22"
+    },
+    "external_test": {
+      "start": "2026-11-23",
+      "end": "2026-12-06"
+    }
+  },
+  "training_and_validation": {
+    "source": "data/processed/historical_transfers_20261012_20261122.parquet",
+    "sha256": "e405a189ed07768916e79b73fcf8281ad7aff7e6d6e5c6d98f46fab64a58efef",
+    "train": {
+      "start": "2026-10-12",
+      "end": "2026-11-08",
+      "labelled": 5265,
+      "failures": 81
+    },
+    "validation": {
+      "start": "2026-11-09",
+      "end": "2026-11-15",
+      "labelled": 1002,
+      "failures": 23
+    }
+  },
+  "frozen_config_sha256": {
+    "configs/risk_model_v1.yaml": "43b5acea98add9c0defdef6cbf5be40405a694ad8dbb76b815f9ea25ef1be42d",
+    "configs/numeric_model_v1.yaml": "f4a91bb2a9dedb4e19ce5a9cdd391f0107e910516f567d3ad9cad0061ad3fc38",
+    "configs/fuzzy_model_v1.yaml": "6cef0aee9d601ac60f07fd6ae0c813c9d7517024e8ea5607633f7668c4241e93",
+    "results/risk_estimation/model_comparison.csv": "1032e6f99b6d07618d1ffb76ce2c25e7b2cec53014bf6b61b888ceffa0b790b1",
+    "experiments/configs/od_screening_v1.json": "da2f2757a6757dc24f86ae07e2da6c2f8bbb6234e5c2c5463f3960d5ef415703"
+  },
+  "inputs": [
+    {
+      "service_date": "2026-11-16",
+      "gtfs": {
+        "version": "20261111",
+        "published_at": "2026-11-12T10:00:54+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/b241d550-e213-4a88-9e60-501ad17ce538",
+        "sha256": {
+          "gtfs_fp2026_20261111.zip": "8c928b2c80ea6b01fe4140ceb8568c6a5b12bdacb1fcf265f47f4ac5ee74ab04"
+        }
+      },
+      "ist": {
+        "source": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+        "member": "2026-11-16_IstDaten.csv",
+        "sha256": "2b67581cec187b0d1207e023dd9e2e5f84d011d1d2f6c34ef0a8e13ecbd8726f"
+      },
+      "ods": [
+        "Biel/Bienne → Luzern",
+        "Neuchâtel → Luzern",
+        "Solothurn → Thun",
+        "Basel SBB → Burgdorf"
+      ],
+      "config_sha256": "12c523cd2698866128b508561952e85afd1c24a804ae0be040721c400c1d13da",
+      "source_code_sha256": {
+        "generalization/dataset_v2_replay.py": "caaee9a6b4a56d7074b191c8c7344106bf3a419e24d0bbe2234767e4b23bad01",
+        "generalization/od_schedule.py": "0c904f4ec4b33cf90553ae09601b5d6bf94655311da74468d90407aea2bee015",
+        "evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      },
+      "routing_config_sha256": "da2f2757a6757dc24f86ae07e2da6c2f8bbb6234e5c2c5463f3960d5ef415703"
+    },
+    {
+      "service_date": "2026-11-17",
+      "gtfs": {
+        "version": "20261114",
+        "published_at": "2026-11-16T09:00:52+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/c19fcd23-d911-4a7d-8f61-2d7d4dff23d1",
+        "sha256": {
+          "gtfs_fp2026_20261114.zip": "c221979f0dc36df7c92d3fcd9af799c46140aa2865b271b284030183f0e2ae85"
+        }
+      },
+      "ist": {
+        "source": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+        "member": "2026-11-17_IstDaten.csv",
+        "sha256": "2b67581cec187b0d1207e023dd9e2e5f84d011d1d2f6c34ef0a8e13ecbd8726f"
+      },
+      "ods": [
+        "Biel/Bienne → Luzern",
+        "Neuchâtel → Luzern",
+        "Solothurn → Thun",
+        "Basel SBB → Burgdorf"
+      ],
+      "config_sha256": "12c523cd2698866128b508561952e85afd1c24a804ae0be040721c400c1d13da",
+      "source_code_sha256": {
+        "generalization/dataset_v2_replay.py": "caaee9a6b4a56d7074b191c8c7344106bf3a419e24d0bbe2234767e4b23bad01",
+        "generalization/od_schedule.py": "0c904f4ec4b33cf90553ae09601b5d6bf94655311da74468d90407aea2bee015",
+        "evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      },
+      "routing_config_sha256": "da2f2757a6757dc24f86ae07e2da6c2f8bbb6234e5c2c5463f3960d5ef415703"
+    },
+    {
+      "service_date": "2026-11-18",
+      "gtfs": {
+        "version": "20261114",
+        "published_at": "2026-11-16T09:00:52+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/c19fcd23-d911-4a7d-8f61-2d7d4dff23d1",
+        "sha256": {
+          "gtfs_fp2026_20261114.zip": "c221979f0dc36df7c92d3fcd9af799c46140aa2865b271b284030183f0e2ae85"
+        }
+      },
+      "ist": {
+        "source": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+        "member": "2026-11-18_IstDaten.csv",
+        "sha256": "2b67581cec187b0d1207e023dd9e2e5f84d011d1d2f6c34ef0a8e13ecbd8726f"
+      },
+      "ods": [
+        "Biel/Bienne → Luzern",
+        "Neuchâtel → Luzern",
+        "Solothurn → Thun",
+        "Basel SBB → Burgdorf"
+      ],
+      "config_sha256": "12c523cd2698866128b508561952e85afd1c24a804ae0be040721c400c1d13da",
+      "source_code_sha256": {
+        "generalization/dataset_v2_replay.py": "caaee9a6b4a56d7074b191c8c7344106bf3a419e24d0bbe2234767e4b23bad01",
+        "generalization/od_schedule.py": "0c904f4ec4b33cf90553ae09601b5d6bf94655311da74468d90407aea2bee015",
+        "evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      },
+      "routing_config_sha256": "da2f2757a6757dc24f86ae07e2da6c2f8bbb6234e5c2c5463f3960d5ef415703"
+    },
+    {
+      "service_date": "2026-11-19",
+      "gtfs": {
+        "version": "20261114",
+        "published_at": "2026-11-16T09:00:52+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/c19fcd23-d911-4a7d-8f61-2d7d4dff23d1",
+        "sha256": {
+          "gtfs_fp2026_20261114.zip": "c221979f0dc36df7c92d3fcd9af799c46140aa2865b271b284030183f0e2ae85"
+        }
+      },
+      "ist": {
+        "source": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+        "member": "2026-11-19_IstDaten.csv",
+        "sha256": "2b67581cec187b0d1207e023dd9e2e5f84d011d1d2f6c34ef0a8e13ecbd8726f"
+      },
+      "ods": [
+        "Biel/Bienne → Luzern",
+        "Neuchâtel → Luzern",
+        "Solothurn → Thun",
+        "Basel SBB → Burgdorf"
+      ],
+      "config_sha256": "12c523cd2698866128b508561952e85afd1c24a804ae0be040721c400c1d13da",
+      "source_code_sha256": {
+        "generalization/dataset_v2_replay.py": "caaee9a6b4a56d7074b191c8c7344106bf3a419e24d0bbe2234767e4b23bad01",
+        "generalization/od_schedule.py": "0c904f4ec4b33cf90553ae09601b5d6bf94655311da74468d90407aea2bee015",
+        "evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      },
+      "routing_config_sha256": "da2f2757a6757dc24f86ae07e2da6c2f8bbb6234e5c2c5463f3960d5ef415703"
+    },
+    {
+      "service_date": "2026-11-20",
+      "gtfs": {
+        "version": "20261118",
+        "published_at": "2026-11-19T08:00:59+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/93e3ec2c-2260-41c3-bc3e-e3e899776cb3",
+        "sha256": {
+          "agency.txt": "f7c0d57a2fb5287f1511dd3659d0069263a18bc372f727e7f98de4e71daf9cbc",
+          "calendar.txt": "67b2e340cda78c520bdf78be2df7290501a90f3f5fff592876fc1177f1df487a",
+          "calendar_dates.txt": "5f55dbaac613918ab37d39de17c8166c1e26e74926ece7d2247518ff9591f1f0",
+          "feed_info.txt": "6328ec1a71031d7410ee0b21e504aaa8749b99c92408d08d94631be599568291",
+          "frequencies.txt": "e519b5e7506766b79f1f84a3e1bf39cd30c7a429e898579a429f598e7b0a964b",
+          "routes.txt": "2a316c23a9ae8d230697410aaecd761b1703cc2a8f1e665857b75d0ee0906d28",
+          "stop_times.txt": "2791f8be71aa191ae624420d4ba77545082ca4ab2c2aa072b8627f09a896a9fc",
+          "stops.txt": "8b304e6b13ab3f3164c5588cd0a4e435715a28a2b42ba7fa78b8c1bf11046b11",
+          "transfers.txt": "0cccde4973628fab6217d27ff8fe6da26d52ebb4c654577760ae7d843bbe77f9",
+          "trips.txt": "fa908919da7c96dba2b94a8525c27bf393703afccea2d284674a975966fddef2"
+        }
+      },
+      "ist": {
+        "source": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+        "member": "2026-11-20_IstDaten.csv",
+        "sha256": "2b67581cec187b0d1207e023dd9e2e5f84d011d1d2f6c34ef0a8e13ecbd8726f"
+      },
+      "ods": [
+        "Biel/Bienne → Luzern",
+        "Neuchâtel → Luzern",
+        "Solothurn → Thun",
+        "Basel SBB → Burgdorf"
+      ],
+      "config_sha256": "12c523cd2698866128b508561952e85afd1c24a804ae0be040721c400c1d13da",
+      "source_code_sha256": {
+        "generalization/dataset_v2_replay.py": "caaee9a6b4a56d7074b191c8c7344106bf3a419e24d0bbe2234767e4b23bad01",
+        "generalization/od_schedule.py": "0c904f4ec4b33cf90553ae09601b5d6bf94655311da74468d90407aea2bee015",
+        "evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      },
+      "routing_config_sha256": "da2f2757a6757dc24f86ae07e2da6c2f8bbb6234e5c2c5463f3960d5ef415703"
+    },
+    {
+      "service_date": "2026-11-21",
+      "gtfs": {
+        "version": "20261118",
+        "published_at": "2026-11-19T08:00:59+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/93e3ec2c-2260-41c3-bc3e-e3e899776cb3",
+        "sha256": {
+          "agency.txt": "f7c0d57a2fb5287f1511dd3659d0069263a18bc372f727e7f98de4e71daf9cbc",
+          "calendar.txt": "67b2e340cda78c520bdf78be2df7290501a90f3f5fff592876fc1177f1df487a",
+          "calendar_dates.txt": "5f55dbaac613918ab37d39de17c8166c1e26e74926ece7d2247518ff9591f1f0",
+          "feed_info.txt": "6328ec1a71031d7410ee0b21e504aaa8749b99c92408d08d94631be599568291",
+          "frequencies.txt": "e519b5e7506766b79f1f84a3e1bf39cd30c7a429e898579a429f598e7b0a964b",
+          "routes.txt": "2a316c23a9ae8d230697410aaecd761b1703cc2a8f1e665857b75d0ee0906d28",
+          "stop_times.txt": "2791f8be71aa191ae624420d4ba77545082ca4ab2c2aa072b8627f09a896a9fc",
+          "stops.txt": "8b304e6b13ab3f3164c5588cd0a4e435715a28a2b42ba7fa78b8c1bf11046b11",
+          "transfers.txt": "0cccde4973628fab6217d27ff8fe6da26d52ebb4c654577760ae7d843bbe77f9",
+          "trips.txt": "fa908919da7c96dba2b94a8525c27bf393703afccea2d284674a975966fddef2"
+        }
+      },
+      "ist": {
+        "source": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+        "member": "2026-11-21_IstDaten.csv",
+        "sha256": "2b67581cec187b0d1207e023dd9e2e5f84d011d1d2f6c34ef0a8e13ecbd8726f"
+      },
+      "ods": [
+        "Biel/Bienne → Luzern",
+        "Neuchâtel → Luzern",
+        "Solothurn → Thun",
+        "Basel SBB → Burgdorf"
+      ],
+      "config_sha256": "12c523cd2698866128b508561952e85afd1c24a804ae0be040721c400c1d13da",
+      "source_code_sha256": {
+        "generalization/dataset_v2_replay.py": "caaee9a6b4a56d7074b191c8c7344106bf3a419e24d0bbe2234767e4b23bad01",
+        "generalization/od_schedule.py": "0c904f4ec4b33cf90553ae09601b5d6bf94655311da74468d90407aea2bee015",
+        "evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      },
+      "routing_config_sha256": "da2f2757a6757dc24f86ae07e2da6c2f8bbb6234e5c2c5463f3960d5ef415703"
+    },
+    {
+      "service_date": "2026-11-22",
+      "gtfs": {
+        "version": "20261118",
+        "published_at": "2026-11-19T08:00:59+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/93e3ec2c-2260-41c3-bc3e-e3e899776cb3",
+        "sha256": {
+          "agency.txt": "f7c0d57a2fb5287f1511dd3659d0069263a18bc372f727e7f98de4e71daf9cbc",
+          "calendar.txt": "67b2e340cda78c520bdf78be2df7290501a90f3f5fff592876fc1177f1df487a",
+          "calendar_dates.txt": "5f55dbaac613918ab37d39de17c8166c1e26e74926ece7d2247518ff9591f1f0",
+          "feed_info.txt": "6328ec1a71031d7410ee0b21e504aaa8749b99c92408d08d94631be599568291",
+          "frequencies.txt": "e519b5e7506766b79f1f84a3e1bf39cd30c7a429e898579a429f598e7b0a964b",
+          "routes.txt": "2a316c23a9ae8d230697410aaecd761b1703cc2a8f1e665857b75d0ee0906d28",
+          "stop_times.txt": "2791f8be71aa191ae624420d4ba77545082ca4ab2c2aa072b8627f09a896a9fc",
+          "stops.txt": "8b304e6b13ab3f3164c5588cd0a4e435715a28a2b42ba7fa78b8c1bf11046b11",
+          "transfers.txt": "0cccde4973628fab6217d27ff8fe6da26d52ebb4c654577760ae7d843bbe77f9",
+          "trips.txt": "fa908919da7c96dba2b94a8525c27bf393703afccea2d284674a975966fddef2"
+        }
+      },
+      "ist": {
+        "source": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+        "member": "2026-11-22_IstDaten.csv",
+        "sha256": "2b67581cec187b0d1207e023dd9e2e5f84d011d1d2f6c34ef0a8e13ecbd8726f"
+      },
+      "ods": [
+        "Biel/Bienne → Luzern",
+        "Neuchâtel → Luzern",
+        "Solothurn → Thun",
+        "Basel SBB → Burgdorf"
+      ],
+      "config_sha256": "12c523cd2698866128b508561952e85afd1c24a804ae0be040721c400c1d13da",
+      "source_code_sha256": {
+        "generalization/dataset_v2_replay.py": "caaee9a6b4a56d7074b191c8c7344106bf3a419e24d0bbe2234767e4b23bad01",
+        "generalization/od_schedule.py": "0c904f4ec4b33cf90553ae09601b5d6bf94655311da74468d90407aea2bee015",
+        "evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      },
+      "routing_config_sha256": "da2f2757a6757dc24f86ae07e2da6c2f8bbb6234e5c2c5463f3960d5ef415703"
+    },
+    {
+      "service_date": "2026-11-23",
+      "gtfs": {
+        "version": "20261118",
+        "published_at": "2026-11-19T08:00:59+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/93e3ec2c-2260-41c3-bc3e-e3e899776cb3",
+        "sha256": {
+          "agency.txt": "f7c0d57a2fb5287f1511dd3659d0069263a18bc372f727e7f98de4e71daf9cbc",
+          "calendar.txt": "67b2e340cda78c520bdf78be2df7290501a90f3f5fff592876fc1177f1df487a",
+          "calendar_dates.txt": "5f55dbaac613918ab37d39de17c8166c1e26e74926ece7d2247518ff9591f1f0",
+          "feed_info.txt": "6328ec1a71031d7410ee0b21e504aaa8749b99c92408d08d94631be599568291",
+          "frequencies.txt": "e519b5e7506766b79f1f84a3e1bf39cd30c7a429e898579a429f598e7b0a964b",
+          "routes.txt": "2a316c23a9ae8d230697410aaecd761b1703cc2a8f1e665857b75d0ee0906d28",
+          "stop_times.txt": "2791f8be71aa191ae624420d4ba77545082ca4ab2c2aa072b8627f09a896a9fc",
+          "stops.txt": "8b304e6b13ab3f3164c5588cd0a4e435715a28a2b42ba7fa78b8c1bf11046b11",
+          "transfers.txt": "0cccde4973628fab6217d27ff8fe6da26d52ebb4c654577760ae7d843bbe77f9",
+          "trips.txt": "fa908919da7c96dba2b94a8525c27bf393703afccea2d284674a975966fddef2"
+        }
+      },
+      "ist": {
+        "source": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+        "member": "2026-11-23_IstDaten.csv",
+        "sha256": "2b67581cec187b0d1207e023dd9e2e5f84d011d1d2f6c34ef0a8e13ecbd8726f"
+      },
+      "ods": [
+        "Biel/Bienne → Luzern",
+        "Neuchâtel → Luzern",
+        "Solothurn → Thun",
+        "Basel SBB → Burgdorf"
+      ],
+      "config_sha256": "12c523cd2698866128b508561952e85afd1c24a804ae0be040721c400c1d13da",
+      "source_code_sha256": {
+        "generalization/dataset_v2_replay.py": "caaee9a6b4a56d7074b191c8c7344106bf3a419e24d0bbe2234767e4b23bad01",
+        "generalization/od_schedule.py": "0c904f4ec4b33cf90553ae09601b5d6bf94655311da74468d90407aea2bee015",
+        "evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      },
+      "routing_config_sha256": "da2f2757a6757dc24f86ae07e2da6c2f8bbb6234e5c2c5463f3960d5ef415703"
+    },
+    {
+      "service_date": "2026-11-24",
+      "gtfs": {
+        "version": "20261121",
+        "published_at": "2026-11-23T09:00:53+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/b4e5fba4-d00c-4fab-ab5e-8f379687e240",
+        "sha256": {
+          "gtfs_fp2026_20261121.zip": "f289e83c94c77b2a6031a191791b3448c4d626feef8d8019096a3df9957324ef"
+        }
+      },
+      "ist": {
+        "source": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+        "member": "2026-11-24_IstDaten.csv",
+        "sha256": "2b67581cec187b0d1207e023dd9e2e5f84d011d1d2f6c34ef0a8e13ecbd8726f"
+      },
+      "ods": [
+        "Biel/Bienne → Luzern",
+        "Neuchâtel → Luzern",
+        "Solothurn → Thun",
+        "Basel SBB → Burgdorf"
+      ],
+      "config_sha256": "12c523cd2698866128b508561952e85afd1c24a804ae0be040721c400c1d13da",
+      "source_code_sha256": {
+        "generalization/dataset_v2_replay.py": "caaee9a6b4a56d7074b191c8c7344106bf3a419e24d0bbe2234767e4b23bad01",
+        "generalization/od_schedule.py": "0c904f4ec4b33cf90553ae09601b5d6bf94655311da74468d90407aea2bee015",
+        "evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      },
+      "routing_config_sha256": "da2f2757a6757dc24f86ae07e2da6c2f8bbb6234e5c2c5463f3960d5ef415703"
+    },
+    {
+      "service_date": "2026-11-25",
+      "gtfs": {
+        "version": "20261121",
+        "published_at": "2026-11-23T09:00:53+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/b4e5fba4-d00c-4fab-ab5e-8f379687e240",
+        "sha256": {
+          "gtfs_fp2026_20261121.zip": "f289e83c94c77b2a6031a191791b3448c4d626feef8d8019096a3df9957324ef"
+        }
+      },
+      "ist": {
+        "source": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+        "member": "2026-11-25_IstDaten.csv",
+        "sha256": "2b67581cec187b0d1207e023dd9e2e5f84d011d1d2f6c34ef0a8e13ecbd8726f"
+      },
+      "ods": [
+        "Biel/Bienne → Luzern",
+        "Neuchâtel → Luzern",
+        "Solothurn → Thun",
+        "Basel SBB → Burgdorf"
+      ],
+      "config_sha256": "12c523cd2698866128b508561952e85afd1c24a804ae0be040721c400c1d13da",
+      "source_code_sha256": {
+        "generalization/dataset_v2_replay.py": "caaee9a6b4a56d7074b191c8c7344106bf3a419e24d0bbe2234767e4b23bad01",
+        "generalization/od_schedule.py": "0c904f4ec4b33cf90553ae09601b5d6bf94655311da74468d90407aea2bee015",
+        "evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      },
+      "routing_config_sha256": "da2f2757a6757dc24f86ae07e2da6c2f8bbb6234e5c2c5463f3960d5ef415703"
+    },
+    {
+      "service_date": "2026-11-26",
+      "gtfs": {
+        "version": "20261121",
+        "published_at": "2026-11-23T09:00:53+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/b4e5fba4-d00c-4fab-ab5e-8f379687e240",
+        "sha256": {
+          "gtfs_fp2026_20261121.zip": "f289e83c94c77b2a6031a191791b3448c4d626feef8d8019096a3df9957324ef"
+        }
+      },
+      "ist": {
+        "source": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+        "member": "2026-11-26_IstDaten.csv",
+        "sha256": "2b67581cec187b0d1207e023dd9e2e5f84d011d1d2f6c34ef0a8e13ecbd8726f"
+      },
+      "ods": [
+        "Biel/Bienne → Luzern",
+        "Neuchâtel → Luzern",
+        "Solothurn → Thun",
+        "Basel SBB → Burgdorf"
+      ],
+      "config_sha256": "12c523cd2698866128b508561952e85afd1c24a804ae0be040721c400c1d13da",
+      "source_code_sha256": {
+        "generalization/dataset_v2_replay.py": "caaee9a6b4a56d7074b191c8c7344106bf3a419e24d0bbe2234767e4b23bad01",
+        "generalization/od_schedule.py": "0c904f4ec4b33cf90553ae09601b5d6bf94655311da74468d90407aea2bee015",
+        "evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      },
+      "routing_config_sha256": "da2f2757a6757dc24f86ae07e2da6c2f8bbb6234e5c2c5463f3960d5ef415703"
+    },
+    {
+      "service_date": "2026-11-27",
+      "gtfs": {
+        "version": "20261125",
+        "published_at": "2026-11-26T08:00:53+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/1567c1ba-c02e-4b94-a15f-865540b16ecd",
+        "sha256": {
+          "gtfs_fp2026_20261125.zip": "4dac716439c3ac10d43d71a85b3e4f0d7870f8580ed07a2aafdb27bb1fa6c0a6"
+        }
+      },
+      "ist": {
+        "source": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+        "member": "2026-11-27_IstDaten.csv",
+        "sha256": "2b67581cec187b0d1207e023dd9e2e5f84d011d1d2f6c34ef0a8e13ecbd8726f"
+      },
+      "ods": [
+        "Biel/Bienne → Luzern",
+        "Neuchâtel → Luzern",
+        "Solothurn → Thun",
+        "Basel SBB → Burgdorf"
+      ],
+      "config_sha256": "12c523cd2698866128b508561952e85afd1c24a804ae0be040721c400c1d13da",
+      "source_code_sha256": {
+        "generalization/dataset_v2_replay.py": "caaee9a6b4a56d7074b191c8c7344106bf3a419e24d0bbe2234767e4b23bad01",
+        "generalization/od_schedule.py": "0c904f4ec4b33cf90553ae09601b5d6bf94655311da74468d90407aea2bee015",
+        "evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      },
+      "routing_config_sha256": "da2f2757a6757dc24f86ae07e2da6c2f8bbb6234e5c2c5463f3960d5ef415703"
+    },
+    {
+      "service_date": "2026-11-28",
+      "gtfs": {
+        "version": "20261125",
+        "published_at": "2026-11-26T08:00:53+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/1567c1ba-c02e-4b94-a15f-865540b16ecd",
+        "sha256": {
+          "gtfs_fp2026_20261125.zip": "4dac716439c3ac10d43d71a85b3e4f0d7870f8580ed07a2aafdb27bb1fa6c0a6"
+        }
+      },
+      "ist": {
+        "source": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+        "member": "2026-11-28_IstDaten.csv",
+        "sha256": "2b67581cec187b0d1207e023dd9e2e5f84d011d1d2f6c34ef0a8e13ecbd8726f"
+      },
+      "ods": [
+        "Biel/Bienne → Luzern",
+        "Neuchâtel → Luzern",
+        "Solothurn → Thun",
+        "Basel SBB → Burgdorf"
+      ],
+      "config_sha256": "12c523cd2698866128b508561952e85afd1c24a804ae0be040721c400c1d13da",
+      "source_code_sha256": {
+        "generalization/dataset_v2_replay.py": "caaee9a6b4a56d7074b191c8c7344106bf3a419e24d0bbe2234767e4b23bad01",
+        "generalization/od_schedule.py": "0c904f4ec4b33cf90553ae09601b5d6bf94655311da74468d90407aea2bee015",
+        "evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      },
+      "routing_config_sha256": "da2f2757a6757dc24f86ae07e2da6c2f8bbb6234e5c2c5463f3960d5ef415703"
+    },
+    {
+      "service_date": "2026-11-29",
+      "gtfs": {
+        "version": "20261125",
+        "published_at": "2026-11-26T08:00:53+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/1567c1ba-c02e-4b94-a15f-865540b16ecd",
+        "sha256": {
+          "gtfs_fp2026_20261125.zip": "4dac716439c3ac10d43d71a85b3e4f0d7870f8580ed07a2aafdb27bb1fa6c0a6"
+        }
+      },
+      "ist": {
+        "source": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+        "member": "2026-11-29_IstDaten.csv",
+        "sha256": "2b67581cec187b0d1207e023dd9e2e5f84d011d1d2f6c34ef0a8e13ecbd8726f"
+      },
+      "ods": [
+        "Biel/Bienne → Luzern",
+        "Neuchâtel → Luzern",
+        "Solothurn → Thun",
+        "Basel SBB → Burgdorf"
+      ],
+      "config_sha256": "12c523cd2698866128b508561952e85afd1c24a804ae0be040721c400c1d13da",
+      "source_code_sha256": {
+        "generalization/dataset_v2_replay.py": "caaee9a6b4a56d7074b191c8c7344106bf3a419e24d0bbe2234767e4b23bad01",
+        "generalization/od_schedule.py": "0c904f4ec4b33cf90553ae09601b5d6bf94655311da74468d90407aea2bee015",
+        "evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      },
+      "routing_config_sha256": "da2f2757a6757dc24f86ae07e2da6c2f8bbb6234e5c2c5463f3960d5ef415703"
+    },
+    {
+      "service_date": "2026-11-30",
+      "gtfs": {
+        "version": "20261125",
+        "published_at": "2026-11-26T08:00:53+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/1567c1ba-c02e-4b94-a15f-865540b16ecd",
+        "sha256": {
+          "gtfs_fp2026_20261125.zip": "4dac716439c3ac10d43d71a85b3e4f0d7870f8580ed07a2aafdb27bb1fa6c0a6"
+        }
+      },
+      "ist": {
+        "source": "https://archive.opentransportdata.swiss/istdaten/2026/ist-daten-v2-2026-11.zip",
+        "member": "2026-11-30_IstDaten.csv",
+        "sha256": "2b67581cec187b0d1207e023dd9e2e5f84d011d1d2f6c34ef0a8e13ecbd8726f"
+      },
+      "ods": [
+        "Biel/Bienne → Luzern",
+        "Neuchâtel → Luzern",
+        "Solothurn → Thun",
+        "Basel SBB → Burgdorf"
+      ],
+      "config_sha256": "12c523cd2698866128b508561952e85afd1c24a804ae0be040721c400c1d13da",
+      "source_code_sha256": {
+        "generalization/dataset_v2_replay.py": "caaee9a6b4a56d7074b191c8c7344106bf3a419e24d0bbe2234767e4b23bad01",
+        "generalization/od_schedule.py": "0c904f4ec4b33cf90553ae09601b5d6bf94655311da74468d90407aea2bee015",
+        "evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      },
+      "routing_config_sha256": "da2f2757a6757dc24f86ae07e2da6c2f8bbb6234e5c2c5463f3960d5ef415703"
+    },
+    {
+      "service_date": "2026-12-01",
+      "gtfs": {
+        "version": "20261128",
+        "published_at": "2026-11-30T08:30:49+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/f45a5a2c-2f09-4bdb-adf0-28a1370e2b49",
+        "sha256": {
+          "gtfs_fp2026_20261128.zip": "ae94830d8b0af966a14fec448f0092973d1606249f297a3acdf18b60b0492acd"
+        }
+      },
+      "ist": {
+        "source": "https://data.opentransportdata.swiss/dataset/ist-daten-v2/resource/a060fbdd-5bf7-4c0c-9262-a3b9dda11a06",
+        "member": "2026-12-01_istdaten.csv",
+        "sha256": "135ca1f1ffc9ac0d974f400175e9eca845597243aa951aa0ad19a33e81036c2f"
+      },
+      "ods": [
+        "Biel/Bienne → Luzern",
+        "Neuchâtel → Luzern",
+        "Solothurn → Thun",
+        "Basel SBB → Burgdorf"
+      ],
+      "config_sha256": "12c523cd2698866128b508561952e85afd1c24a804ae0be040721c400c1d13da",
+      "source_code_sha256": {
+        "generalization/dataset_v2_replay.py": "caaee9a6b4a56d7074b191c8c7344106bf3a419e24d0bbe2234767e4b23bad01",
+        "generalization/od_schedule.py": "0c904f4ec4b33cf90553ae09601b5d6bf94655311da74468d90407aea2bee015",
+        "evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      },
+      "routing_config_sha256": "da2f2757a6757dc24f86ae07e2da6c2f8bbb6234e5c2c5463f3960d5ef415703"
+    },
+    {
+      "service_date": "2026-12-02",
+      "gtfs": {
+        "version": "20261128",
+        "published_at": "2026-11-30T08:30:49+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/f45a5a2c-2f09-4bdb-adf0-28a1370e2b49",
+        "sha256": {
+          "gtfs_fp2026_20261128.zip": "ae94830d8b0af966a14fec448f0092973d1606249f297a3acdf18b60b0492acd"
+        }
+      },
+      "ist": {
+        "source": "https://data.opentransportdata.swiss/dataset/ist-daten-v2/resource/654f8433-a621-4870-9abf-986d723d3aea",
+        "member": "2026-12-02_istdaten.csv",
+        "sha256": "c5907818c18a8a6511e0d2988aa441610bad1d5c3de605d24930d2d1c71c140a"
+      },
+      "ods": [
+        "Biel/Bienne → Luzern",
+        "Neuchâtel → Luzern",
+        "Solothurn → Thun",
+        "Basel SBB → Burgdorf"
+      ],
+      "config_sha256": "12c523cd2698866128b508561952e85afd1c24a804ae0be040721c400c1d13da",
+      "source_code_sha256": {
+        "generalization/dataset_v2_replay.py": "caaee9a6b4a56d7074b191c8c7344106bf3a419e24d0bbe2234767e4b23bad01",
+        "generalization/od_schedule.py": "0c904f4ec4b33cf90553ae09601b5d6bf94655311da74468d90407aea2bee015",
+        "evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      },
+      "routing_config_sha256": "da2f2757a6757dc24f86ae07e2da6c2f8bbb6234e5c2c5463f3960d5ef415703"
+    },
+    {
+      "service_date": "2026-12-03",
+      "gtfs": {
+        "version": "20261128",
+        "published_at": "2026-11-30T08:30:49+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/f45a5a2c-2f09-4bdb-adf0-28a1370e2b49",
+        "sha256": {
+          "gtfs_fp2026_20261128.zip": "ae94830d8b0af966a14fec448f0092973d1606249f297a3acdf18b60b0492acd"
+        }
+      },
+      "ist": {
+        "source": "https://data.opentransportdata.swiss/dataset/ist-daten-v2/resource/381bd550-3db8-4611-b9ac-4214180f02f7",
+        "member": "2026-12-03_istdaten.csv",
+        "sha256": "989ddd55d8052238bb3cc36cd454f43dbc5d57a97f32996e88e47d561ae43147"
+      },
+      "ods": [
+        "Biel/Bienne → Luzern",
+        "Neuchâtel → Luzern",
+        "Solothurn → Thun",
+        "Basel SBB → Burgdorf"
+      ],
+      "config_sha256": "12c523cd2698866128b508561952e85afd1c24a804ae0be040721c400c1d13da",
+      "source_code_sha256": {
+        "generalization/dataset_v2_replay.py": "caaee9a6b4a56d7074b191c8c7344106bf3a419e24d0bbe2234767e4b23bad01",
+        "generalization/od_schedule.py": "0c904f4ec4b33cf90553ae09601b5d6bf94655311da74468d90407aea2bee015",
+        "evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      },
+      "routing_config_sha256": "da2f2757a6757dc24f86ae07e2da6c2f8bbb6234e5c2c5463f3960d5ef415703"
+    },
+    {
+      "service_date": "2026-12-04",
+      "gtfs": {
+        "version": "20261202",
+        "published_at": "2026-12-03T09:00:52+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/f93acb8c-f088-4063-9320-58bd56c84179",
+        "sha256": {
+          "gtfs_fp2026_20261202.zip": "416693e730b24e2622758ae18e4213e8d1789e9bd2ee3c6c035286df1d1d1f23"
+        }
+      },
+      "ist": {
+        "source": "https://data.opentransportdata.swiss/dataset/ist-daten-v2/resource/cff787d8-b8db-4909-aa93-b16c30f186eb",
+        "member": "2026-12-04_istdaten.csv",
+        "sha256": "58986ba439a6edc90efe000f330061af8ffdbc69b0a56d85754da03ab865da26"
+      },
+      "ods": [
+        "Biel/Bienne → Luzern",
+        "Neuchâtel → Luzern",
+        "Solothurn → Thun",
+        "Basel SBB → Burgdorf"
+      ],
+      "config_sha256": "12c523cd2698866128b508561952e85afd1c24a804ae0be040721c400c1d13da",
+      "source_code_sha256": {
+        "generalization/dataset_v2_replay.py": "caaee9a6b4a56d7074b191c8c7344106bf3a419e24d0bbe2234767e4b23bad01",
+        "generalization/od_schedule.py": "0c904f4ec4b33cf90553ae09601b5d6bf94655311da74468d90407aea2bee015",
+        "evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      },
+      "routing_config_sha256": "da2f2757a6757dc24f86ae07e2da6c2f8bbb6234e5c2c5463f3960d5ef415703"
+    },
+    {
+      "service_date": "2026-12-05",
+      "gtfs": {
+        "version": "20261202",
+        "published_at": "2026-12-03T09:00:52+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/f93acb8c-f088-4063-9320-58bd56c84179",
+        "sha256": {
+          "gtfs_fp2026_20261202.zip": "416693e730b24e2622758ae18e4213e8d1789e9bd2ee3c6c035286df1d1d1f23"
+        }
+      },
+      "ist": {
+        "source": "https://data.opentransportdata.swiss/dataset/ist-daten-v2/resource/c29e9975-5db5-4f41-a574-f58e5060802a",
+        "member": "2026-12-05_istdaten.csv",
+        "sha256": "b39e539ca9e787a65e5b19171312db66c65118272b62a359796d69652de52f84"
+      },
+      "ods": [
+        "Biel/Bienne → Luzern",
+        "Neuchâtel → Luzern",
+        "Solothurn → Thun",
+        "Basel SBB → Burgdorf"
+      ],
+      "config_sha256": "12c523cd2698866128b508561952e85afd1c24a804ae0be040721c400c1d13da",
+      "source_code_sha256": {
+        "generalization/dataset_v2_replay.py": "caaee9a6b4a56d7074b191c8c7344106bf3a419e24d0bbe2234767e4b23bad01",
+        "generalization/od_schedule.py": "0c904f4ec4b33cf90553ae09601b5d6bf94655311da74468d90407aea2bee015",
+        "evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      },
+      "routing_config_sha256": "da2f2757a6757dc24f86ae07e2da6c2f8bbb6234e5c2c5463f3960d5ef415703"
+    },
+    {
+      "service_date": "2026-12-06",
+      "gtfs": {
+        "version": "20261202",
+        "published_at": "2026-12-03T09:00:52+01:00",
+        "source": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020/resource/f93acb8c-f088-4063-9320-58bd56c84179",
+        "sha256": {
+          "gtfs_fp2026_20261202.zip": "416693e730b24e2622758ae18e4213e8d1789e9bd2ee3c6c035286df1d1d1f23"
+        }
+      },
+      "ist": {
+        "source": "https://data.opentransportdata.swiss/dataset/ist-daten-v2/resource/fb0a36a1-b6d7-44ef-a32b-dbbeeb63d1b9",
+        "member": "2026-12-06_istdaten.csv",
+        "sha256": "108d7058e1ca719286aee9811a332c95592feb03697951bf3ac62a86ae56e9f4"
+      },
+      "ods": [
+        "Biel/Bienne → Luzern",
+        "Neuchâtel → Luzern",
+        "Solothurn → Thun",
+        "Basel SBB → Burgdorf"
+      ],
+      "config_sha256": "12c523cd2698866128b508561952e85afd1c24a804ae0be040721c400c1d13da",
+      "source_code_sha256": {
+        "generalization/dataset_v2_replay.py": "caaee9a6b4a56d7074b191c8c7344106bf3a419e24d0bbe2234767e4b23bad01",
+        "generalization/od_schedule.py": "0c904f4ec4b33cf90553ae09601b5d6bf94655311da74468d90407aea2bee015",
+        "evaluation/screen_routing_ods.py": "010a315e007aa63abd5c8d61974cf388a584924fbdad69660a184460bbe89149",
+        "evaluation/build_historical_transfer_sample.py": "249c3773180032f02955ea22ab50070ace6dceef14ff35de6758b6b81b5a9717",
+        "routing/candidate_routes.py": "085cfdbae507b45cf78fd8f666803f7808ed12839936cf705c6ac64d37e1f2b2"
+      },
+      "routing_config_sha256": "da2f2757a6757dc24f86ae07e2da6c2f8bbb6234e5c2c5463f3960d5ef415703"
+    }
+  ],
+  "request_grid": {
+    "start": "06:00:00",
+    "end_inclusive": "21:00:00",
+    "step_seconds": 60,
+    "departure_window_seconds": 3600
+  },
+  "integration_code_sha256": {
+    "dataset_v2.py": "31aae10808235756fe357782fc37e3b7fda8b04d801f5af4ca3e124c0a02d234",
+    "dataset_v2_selection.py": "b4c3fc79159984e7b6967dcae57f40e7c314b035588fc6c1414fca5015f8ee7c",
+    "dataset_v2_metrics.py": "bd78d37ee1afb68d17b3741007d26b026377d46d8a40bf5664e3463ec7a9fd5d",
+    "dataset_v2_check.py": "4fa63a83df77be4b02beab2dc3f3717bc7c102c4528f54bfeaa560a3f7dce475",
+    "dataset_v2_report.py": "df167444c22bef3aabddfe8209ddf63c9811daad47dde2d2cac841c62e291784"
+  },
+  "candidate_columns": [
+    "service_date",
+    "gtfs_feed_version",
+    "route_id",
+    "origin",
+    "destination",
+    "transfer_id",
+    "station",
+    "planned_slack_seconds",
+    "min_transfer_seconds",
+    "departure_seconds",
+    "arrival_seconds",
+    "origin_departure",
+    "destination_arrival",
+    "planned_arrival",
+    "planned_departure",
+    "incoming_trip_id",
+    "outgoing_trip_id",
+    "incoming_stop_sequence",
+    "outgoing_stop_sequence",
+    "od_id",
+    "split",
+    "predicted_risk",
+    "prediction_supported",
+    "prediction_support_reason",
+    "risk_model",
+    "risk_model_version",
+    "request_id",
+    "request_time",
+    "initial_wait_seconds",
+    "travel_time_seconds",
+    "travel_time_minutes"
+  ],
+  "historical_labels": [
+    "feasible",
+    "insufficient_time",
+    "cancelled",
+    "skipped_stop",
+    "unknown"
+  ],
+  "reference_events_reproduced": 1139,
+  "training_validation_overlap": 0,
+  "table_rows": {
+    "requests.parquet": 75684,
+    "candidate_routes.parquet": 1175283,
+    "planned_transfers.parquet": 19852,
+    "historical_transfers.parquet": 19852,
+    "od_transfer_mapping.parquet": 20745
+  },
+  "files": {
+    "requests.parquet": {
+      "sha256": "936f042c2e53a499c4fd93628ac089bce77ac0312b34eb0f5f63a07fcb9589a3",
+      "size_bytes": 558294
+    },
+    "candidate_routes.parquet": {
+      "sha256": "8e7665bfb9505ae91bcf7e88b2d02f5b408405896e2fd96c5e4bed36e94e4215",
+      "size_bytes": 8016706
+    },
+    "planned_transfers.parquet": {
+      "sha256": "40457f623a146c942ea8ec80c5c9ac44fda3deccb880915a0556f5b34146689c",
+      "size_bytes": 1482168
+    },
+    "historical_transfers.parquet": {
+      "sha256": "15ce7643020e92dd09665b9da6647a59a3a8c3717f182e429d8a55d2cb021bac",
+      "size_bytes": 2378812
+    },
+    "od_transfer_mapping.parquet": {
+      "sha256": "ca967747479dfe8544818f3c55a37f9a8c96cbeb8a2dc40b2f2a539a5b3e3ef8",
+      "size_bytes": 1297943
+    },
+    "prediction_support_summary.csv": {
+      "sha256": "fb6a3cc859cfaf362e8901decff0d2553cc5bf2ba5e2137cf140320df336f521",
+      "size_bytes": 7817
+    },
+    "label_distribution.csv": {
+      "sha256": "40957baf3f3b2572119a0732d4a83ae76bb6ec6f97e36acd2f83a65c3eafd030",
+      "size_bytes": 5752
+    },
+    "selected_od_pairs.json": {
+      "sha256": "ad9c8923851ad01885c55026519a10dd53b8724ec8c0a5f78eb3223f385ddfae",
+      "size_bytes": 13140
+    },
+    "dataset_v2_summary.md": {
+      "sha256": "4a54493c7d95e6e5088cadfe4778144f86a38730dbff2045bd524e514cf8c815",
+      "size_bytes": 5214
+    }
+  },
+  "checks": {
+    "risk": {
+      "model": "M2b",
+      "checked_predictions": 19852,
+      "shared_support_m0_probability": 0.015384615384615385,
+      "brier_score": [
+        {
+          "split": "all",
+          "n_common_events": 17952,
+          "n_insufficient_time": 79,
+          "M0": 0.004501906464576148,
+          "M2b": 0.0043934638998745015
+        },
+        {
+          "split": "reference_test",
+          "n_common_events": 6170,
+          "n_insufficient_time": 44,
+          "M0": 0.007148542767542893,
+          "M2b": 0.006996168571316795
+        },
+        {
+          "split": "external_test",
+          "n_common_events": 11782,
+          "n_insufficient_time": 35,
+          "M0": 0.003115915462258645,
+          "M2b": 0.003030479022706029
+        }
+      ]
+    },
+    "numeric": {
+      "model": "numeric",
+      "n_dataset_requests": 75684,
+      "n_checked_requests": 87,
+      "n_checked_candidates": 1434,
+      "n_policy_rows": 435,
+      "n_recommendations_linked": 430,
+      "linkage": {
+        "regenerated_itineraries": 1433,
+        "linked_itineraries": 1433,
+        "distinct_linked_transfers": 1376,
+        "frozen_test_transfers": 1376
+      },
+      "sampling": "first request per OD, operating date and coverage status"
+    },
+    "fuzzy": {
+      "model": "fuzzy",
+      "n_dataset_requests": 75684,
+      "n_checked_requests": 87,
+      "n_checked_candidates": 1434,
+      "n_policy_rows": 522,
+      "n_recommendations_linked": 516,
+      "linkage": {
+        "regenerated_itineraries": 1433,
+        "linked_itineraries": 1433,
+        "distinct_linked_transfers": 1376,
+        "frozen_test_transfers": 1376
+      },
+      "sampling": "first request per OD, operating date and coverage status"
+    }
+  }
+}

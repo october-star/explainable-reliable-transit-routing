@@ -1,0 +1,101 @@
+dimension,band,n_events,od
+additional_minutes,0,322,Biel/Bienne → Luzern
+additional_minutes,>0–<5,0,Biel/Bienne → Luzern
+additional_minutes,5–<15,454,Biel/Bienne → Luzern
+additional_minutes,15+,554,Biel/Bienne → Luzern
+predicted_risk,0–<0.5%,776,Biel/Bienne → Luzern
+predicted_risk,0.5–<2%,132,Biel/Bienne → Luzern
+predicted_risk,2–<5%,105,Biel/Bienne → Luzern
+predicted_risk,5%+,112,Biel/Bienne → Luzern
+additional_minutes,overlapping_memberships,454,Biel/Bienne → Luzern
+predicted_risk,overlapping_memberships,237,Biel/Bienne → Luzern
+additional_minutes,0,117,Neuchâtel → Luzern
+additional_minutes,>0–<5,0,Neuchâtel → Luzern
+additional_minutes,5–<15,0,Neuchâtel → Luzern
+additional_minutes,15+,329,Neuchâtel → Luzern
+predicted_risk,0–<0.5%,334,Neuchâtel → Luzern
+predicted_risk,0.5–<2%,0,Neuchâtel → Luzern
+predicted_risk,2–<5%,112,Neuchâtel → Luzern
+predicted_risk,5%+,0,Neuchâtel → Luzern
+additional_minutes,overlapping_memberships,0,Neuchâtel → Luzern
+predicted_risk,overlapping_memberships,112,Neuchâtel → Luzern
+additional_minutes,0,219,Thun → Aarau
+additional_minutes,>0–<5,0,Thun → Aarau
+additional_minutes,5–<15,190,Thun → Aarau
+additional_minutes,15+,930,Thun → Aarau
+predicted_risk,0–<0.5%,819,Thun → Aarau
+predicted_risk,0.5–<2%,413,Thun → Aarau
+predicted_risk,2–<5%,0,Thun → Aarau
+predicted_risk,5%+,105,Thun → Aarau
+additional_minutes,overlapping_memberships,115,Thun → Aarau
+predicted_risk,overlapping_memberships,413,Thun → Aarau
+additional_minutes,0,322,Burgdorf → Basel SBB
+additional_minutes,>0–<5,0,Burgdorf → Basel SBB
+additional_minutes,5–<15,105,Burgdorf → Basel SBB
+additional_minutes,15+,1145,Burgdorf → Basel SBB
+predicted_risk,0–<0.5%,1033,Burgdorf → Basel SBB
+predicted_risk,0.5–<2%,224,Burgdorf → Basel SBB
+predicted_risk,2–<5%,2,Burgdorf → Basel SBB
+predicted_risk,5%+,313,Burgdorf → Basel SBB
+additional_minutes,overlapping_memberships,0,Burgdorf → Basel SBB
+predicted_risk,overlapping_memberships,226,Burgdorf → Basel SBB
+additional_minutes,0,313,Fribourg/Freiburg → Basel SBB
+additional_minutes,>0–<5,0,Fribourg/Freiburg → Basel SBB
+additional_minutes,5–<15,0,Fribourg/Freiburg → Basel SBB
+additional_minutes,15+,328,Fribourg/Freiburg → Basel SBB
+predicted_risk,0–<0.5%,528,Fribourg/Freiburg → Basel SBB
+predicted_risk,0.5–<2%,103,Fribourg/Freiburg → Basel SBB
+predicted_risk,2–<5%,0,Fribourg/Freiburg → Basel SBB
+predicted_risk,5%+,5,Fribourg/Freiburg → Basel SBB
+additional_minutes,overlapping_memberships,0,Fribourg/Freiburg → Basel SBB
+predicted_risk,overlapping_memberships,103,Fribourg/Freiburg → Basel SBB
+additional_minutes,0,427,Luzern → Biel/Bienne
+additional_minutes,>0–<5,0,Luzern → Biel/Bienne
+additional_minutes,5–<15,15,Luzern → Biel/Bienne
+additional_minutes,15+,764,Luzern → Biel/Bienne
+predicted_risk,0–<0.5%,764,Luzern → Biel/Bienne
+predicted_risk,0.5–<2%,127,Luzern → Biel/Bienne
+predicted_risk,2–<5%,105,Luzern → Biel/Bienne
+predicted_risk,5%+,105,Luzern → Biel/Bienne
+additional_minutes,overlapping_memberships,15,Luzern → Biel/Bienne
+predicted_risk,overlapping_memberships,232,Luzern → Biel/Bienne
+additional_minutes,0,325,Thun → Luzern
+additional_minutes,>0–<5,0,Thun → Luzern
+additional_minutes,5–<15,309,Thun → Luzern
+additional_minutes,15+,425,Thun → Luzern
+predicted_risk,0–<0.5%,530,Thun → Luzern
+predicted_risk,0.5–<2%,210,Thun → Luzern
+predicted_risk,2–<5%,1,Thun → Luzern
+predicted_risk,5%+,109,Thun → Luzern
+additional_minutes,overlapping_memberships,309,Thun → Luzern
+predicted_risk,overlapping_memberships,211,Thun → Luzern
+additional_minutes,0,214,Solothurn → Thun
+additional_minutes,>0–<5,101,Solothurn → Thun
+additional_minutes,5–<15,156,Solothurn → Thun
+additional_minutes,15+,901,Solothurn → Thun
+predicted_risk,0–<0.5%,966,Solothurn → Thun
+predicted_risk,0.5–<2%,406,Solothurn → Thun
+predicted_risk,2–<5%,0,Solothurn → Thun
+predicted_risk,5%+,0,Solothurn → Thun
+additional_minutes,overlapping_memberships,192,Solothurn → Thun
+predicted_risk,overlapping_memberships,406,Solothurn → Thun
+additional_minutes,0,15,Fribourg/Freiburg → Zürich HB
+additional_minutes,>0–<5,0,Fribourg/Freiburg → Zürich HB
+additional_minutes,5–<15,15,Fribourg/Freiburg → Zürich HB
+additional_minutes,15+,0,Fribourg/Freiburg → Zürich HB
+predicted_risk,0–<0.5%,30,Fribourg/Freiburg → Zürich HB
+predicted_risk,0.5–<2%,0,Fribourg/Freiburg → Zürich HB
+predicted_risk,2–<5%,0,Fribourg/Freiburg → Zürich HB
+predicted_risk,5%+,0,Fribourg/Freiburg → Zürich HB
+additional_minutes,overlapping_memberships,15,Fribourg/Freiburg → Zürich HB
+predicted_risk,overlapping_memberships,0,Fribourg/Freiburg → Zürich HB
+additional_minutes,0,427,Basel SBB → Burgdorf
+additional_minutes,>0–<5,0,Basel SBB → Burgdorf
+additional_minutes,5–<15,0,Basel SBB → Burgdorf
+additional_minutes,15+,1181,Basel SBB → Burgdorf
+predicted_risk,0–<0.5%,1071,Basel SBB → Burgdorf
+predicted_risk,0.5–<2%,215,Basel SBB → Burgdorf
+predicted_risk,2–<5%,210,Basel SBB → Burgdorf
+predicted_risk,5%+,112,Basel SBB → Burgdorf
+additional_minutes,overlapping_memberships,0,Basel SBB → Burgdorf
+predicted_risk,overlapping_memberships,425,Basel SBB → Burgdorf

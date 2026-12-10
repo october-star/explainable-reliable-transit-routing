@@ -1,0 +1,71 @@
+od,service_date,n_requests,n_with_direct,n_with_supported_transfer,n_transfer_only_tradeoff,n_competitive_tradeoff
+Basel SBB → Burgdorf,20261116,901,0,901,901,901
+Basel SBB → Burgdorf,20261117,901,0,901,901,901
+Basel SBB → Burgdorf,20261118,901,0,901,901,901
+Basel SBB → Burgdorf,20261119,901,0,901,901,901
+Basel SBB → Burgdorf,20261120,901,0,901,901,901
+Basel SBB → Burgdorf,20261121,901,0,901,901,901
+Basel SBB → Burgdorf,20261122,901,0,901,901,901
+Biel/Bienne → Luzern,20261116,901,0,901,901,901
+Biel/Bienne → Luzern,20261117,901,0,901,901,901
+Biel/Bienne → Luzern,20261118,901,0,901,901,901
+Biel/Bienne → Luzern,20261119,901,0,901,901,901
+Biel/Bienne → Luzern,20261120,901,0,901,901,901
+Biel/Bienne → Luzern,20261121,901,0,901,901,901
+Biel/Bienne → Luzern,20261122,901,0,901,901,901
+Burgdorf → Basel SBB,20261116,901,0,901,901,901
+Burgdorf → Basel SBB,20261117,901,0,901,901,901
+Burgdorf → Basel SBB,20261118,901,0,901,901,901
+Burgdorf → Basel SBB,20261119,901,0,901,901,901
+Burgdorf → Basel SBB,20261120,901,0,901,901,901
+Burgdorf → Basel SBB,20261121,901,0,901,901,901
+Burgdorf → Basel SBB,20261122,901,0,901,901,901
+Fribourg/Freiburg → Basel SBB,20261116,901,0,901,488,488
+Fribourg/Freiburg → Basel SBB,20261117,901,0,901,488,488
+Fribourg/Freiburg → Basel SBB,20261118,901,0,901,488,488
+Fribourg/Freiburg → Basel SBB,20261119,901,0,901,488,488
+Fribourg/Freiburg → Basel SBB,20261120,901,0,901,470,470
+Fribourg/Freiburg → Basel SBB,20261121,901,0,901,466,466
+Fribourg/Freiburg → Basel SBB,20261122,901,0,901,484,484
+Fribourg/Freiburg → Zürich HB,20261116,901,901,901,351,27
+Fribourg/Freiburg → Zürich HB,20261117,901,901,901,351,27
+Fribourg/Freiburg → Zürich HB,20261118,901,901,901,351,27
+Fribourg/Freiburg → Zürich HB,20261119,901,901,901,351,27
+Fribourg/Freiburg → Zürich HB,20261120,901,901,901,333,27
+Fribourg/Freiburg → Zürich HB,20261121,901,901,901,270,0
+Fribourg/Freiburg → Zürich HB,20261122,901,901,901,288,0
+Luzern → Biel/Bienne,20261116,901,0,901,901,901
+Luzern → Biel/Bienne,20261117,901,0,901,901,901
+Luzern → Biel/Bienne,20261118,901,0,901,901,901
+Luzern → Biel/Bienne,20261119,901,0,901,901,901
+Luzern → Biel/Bienne,20261120,901,0,901,901,901
+Luzern → Biel/Bienne,20261121,901,0,901,901,901
+Luzern → Biel/Bienne,20261122,901,0,901,901,901
+Neuchâtel → Luzern,20261116,901,0,901,751,751
+Neuchâtel → Luzern,20261117,901,0,901,751,751
+Neuchâtel → Luzern,20261118,901,0,901,751,751
+Neuchâtel → Luzern,20261119,901,0,901,751,751
+Neuchâtel → Luzern,20261120,901,0,901,751,751
+Neuchâtel → Luzern,20261121,901,0,901,751,751
+Neuchâtel → Luzern,20261122,901,0,901,751,751
+Solothurn → Thun,20261116,901,901,901,901,706
+Solothurn → Thun,20261117,901,901,901,901,706
+Solothurn → Thun,20261118,901,901,901,901,706
+Solothurn → Thun,20261119,901,901,901,901,706
+Solothurn → Thun,20261120,901,901,901,901,706
+Solothurn → Thun,20261121,901,901,901,901,901
+Solothurn → Thun,20261122,901,901,901,901,901
+Thun → Aarau,20261116,901,0,901,896,896
+Thun → Aarau,20261117,901,0,901,896,896
+Thun → Aarau,20261118,901,0,901,896,896
+Thun → Aarau,20261119,901,0,901,896,896
+Thun → Aarau,20261120,901,0,901,896,896
+Thun → Aarau,20261121,901,0,901,901,901
+Thun → Aarau,20261122,901,60,901,901,868
+Thun → Luzern,20261116,901,0,901,901,901
+Thun → Luzern,20261117,901,0,901,901,901
+Thun → Luzern,20261118,901,0,901,901,901
+Thun → Luzern,20261119,901,0,901,901,901
+Thun → Luzern,20261120,901,0,901,901,901
+Thun → Luzern,20261121,901,0,901,868,868
+Thun → Luzern,20261122,901,0,901,868,868
